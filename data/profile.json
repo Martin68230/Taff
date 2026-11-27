@@ -14,5 +14,20 @@
  "formation": "Master Mechanical and Smart Manufacturing Engineering, Arts et Métiers (alternance), 2024-2027, 1er sur 24",
  "projets": [
   "Modèle industriel de l'usine L'Oréal de Gauchy (projet d'école à deux) : transmettre la connaissance d'une machine pour la régler et vérifier les réglages, à partir de sa mécanique et des dimensions des emballages (méthode de la boîte grise)."
+ ],
+ "competences_confirmees": [
+  "Lean manufacturing (cours)",
+  "Management (cours)",
+  "Soudage / WPS (Hager)",
+  "SolidWorks, Abaqus, Python, Scilab"
+ ],
+ "a_verifier": [
+  "PFMEA / AMDEC",
+  "SPC / MSP",
+  "DOE / plans d'expériences",
+  "8D / 5 pourquoi / Ishikawa",
+  "Six Sigma / DMAIC",
+  "Minitab / JMP",
+  "MES / SAP"
  ]
 }

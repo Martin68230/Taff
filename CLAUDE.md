@@ -26,3 +26,7 @@ Profil : français natif, anglais B2 (TOEIC). Cible : offres à l'étranger, VIE
 - Études en cours (master Arts et Métiers 2024-2027), fin en juin 2027. TOEIC 905. Le CV complet arrivera après le choix du sujet de PFE (une mission de fin d'études manque encore : ne pas inventer, laisser un emplacement « PFE à compléter »).
 - Contrat d'alternance possible jusqu'à début septembre, rompable avant si une offre est intéressante : indiquer une disponibilité « juin, ou plus tôt sous préavis » et ne pas présumer d'une date ferme dans les lettres.
 - Les offres à démarrage en juin-septembre sont à privilégier ; signaler les offres qui exigent un démarrage plus tôt.
+
+## Compétences : ne jamais affirmer ce qui n'est pas confirmé
+- Confirmées : voir `competences_confirmees` dans data/profile.json (lean manufacturing et management en cours, etc.).
+- `a_verifier` : n'apparaissent dans aucun CV ni lettre tant que l'utilisateur ne les a pas confirmées (souvent vues en cours sous un autre nom : AMDEC, MSP, plans d'expériences, QRQC).
