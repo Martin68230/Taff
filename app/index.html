@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Taff</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f1115">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#14171c;--mu:#667085;--bd:#e3e6eb;--ac:#2f6df6;--ok:#15803d;--wa:#b45309;--er:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b21;--tx:#e8eaee;--mu:#9aa3b2;--bd:#2a2f38;--ac:#6b9bff;--ok:#4ade80;--wa:#fbbf24;--er:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,sans-serif;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+header{padding:calc(12px + env(safe-area-inset-top)) 16px 4px;font-weight:700;font-size:20px}
+main{padding:8px 16px;max-width:900px;margin:auto}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-height:56px;border:0;background:none;color:var(--mu);font:inherit;font-size:13px}
+nav button[aria-current=true]{color:var(--ac);font-weight:700}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:10px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,textarea,button{font:inherit;font-size:16px;color:var(--tx)}
+input,select,textarea{background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:10px;min-height:44px;width:100%}
+textarea{min-height:120px}
+label{display:block;font-size:13px;color:var(--mu);margin:8px 0 2px}
+.b{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--bd);background:var(--card);cursor:pointer}
+.b.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.b.s{min-height:36px;padding:0 10px;font-size:14px}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--bg);border:1px solid var(--bd);color:var(--mu)}
+.sc{font-weight:700;font-size:18px}
+.mu{color:var(--mu);font-size:14px}.due{color:var(--wa);font-weight:600}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+h2{font-size:17px;margin:14px 0 4px}
+dialog{border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);width:min(680px,94vw);max-height:90vh}
+a{color:var(--ac)}
+</style>
+</head>
+<body>
+<header>Taff <span class="mu" id="count"></span></header>
+<main id="v"></main>
+<nav id="nav"></nav>
+<dialog id="dlg"></dialog>
+<script>
+'use strict';
+const ST=['new','saved','applied','interview','offer','rejected','hidden'];
+const STL={new:'Nouvelle',saved:'À candidater',applied:'Envoyée',interview:'Entretien',offer:'Offre reçue',rejected:'Refus',hidden:'Masquée'};
+const TYPES=['CDI','CDD','VIE','VIA','Stage','Alternance','Freelance','Autre'];
+const KEY='taff.v1';
+let S={profile:{cv:'',cherche:''},searches:[],offers:[],settings:{followUpDays:14}};
+let view='offers',F={q:'',country:'',type:'',status:'',minScore:0,minSal:0,sort:'score'};
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,10);
+const today=()=>new Date().toISOString().slice(0,10);
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}}
+function normOffer(o){return{id:String(o.id||o.url||uid()),title:o.title||'Sans titre',company:o.company||'',country:o.country||'',city:o.city||'',url:/^https?:\/\//.test(o.url||'')?o.url:'',source:o.source||'',type:o.type||'Autre',salaryMin:+o.salaryMin||0,salaryMax:+o.salaryMax||0,currency:o.currency||'',remote:o.remote||'',lang:o.lang||'',postedAt:o.postedAt||'',score:Math.max(0,Math.min(100,+o.score||0)),scoreWhy:o.scoreWhy||'',missing:Array.isArray(o.missing)?o.missing.map(String):[],status:ST.includes(o.status)?o.status:'new',appliedAt:o.appliedAt||'',followUpAt:o.followUpAt||'',notes:o.notes||'',cvDoc:o.cvDoc||'',letterDoc:o.letterDoc||''}}
+function mergeOffers(list){let n=0;for(const raw of list){const o=normOffer(raw);const ex=S.offers.find(x=>x.id===o.id||(o.url&&x.url===o.url));
+ if(ex){for(const k of ['score','scoreWhy','missing','salaryMin','salaryMax'])if(o[k])ex[k]=o[k]}else{S.offers.push(o);n++}}save();return n}
+
+/* ---------- vues ---------- */
+function setView(v){view=v;render()}
+function render(){
+ const N=[['offers','Offres'],['track','Suivi'],['searches','Recherches'],['profile','Profil'],['data','Données']];
+ $('#nav').innerHTML=N.map(([k,l])=>`<button data-v="${k}" aria-current="${k===view}">${l}</button>`).join('');
+ $('#nav').onclick=e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)};
+ const due=S.offers.filter(isDue).length;$('#count').textContent=due?`· ${due} relance(s)`:'';
+ $('#v').innerHTML=({offers:vOffers,track:vTrack,searches:vSearches,profile:vProfile,data:vData})[view]();
+ bind();
+}
+function isDue(o){return o.status==='applied'&&o.followUpAt&&o.followUpAt<=today()}
+function sal(o){if(!o.salaryMin&&!o.salaryMax)return'';const f=n=>n.toLocaleString('fr-FR');return `${f(o.salaryMin||o.salaryMax)}${o.salaryMax&&o.salaryMax!==o.salaryMin?'–'+f(o.salaryMax):''} ${esc(o.currency)}`}
+function filtered(){let L=S.offers.filter(o=>{
+ if(F.status?o.status!==F.status:o.status==='hidden')return false;
+ if(F.country&&o.country!==F.country)return false;if(F.type&&o.type!==F.type)return false;
+ if(o.score<F.minScore)return false;if(F.minSal&&(o.salaryMax||o.salaryMin)<F.minSal)return false;
+ if(F.q){const h=(o.title+' '+o.company+' '+o.city+' '+o.notes).toLowerCase();if(!F.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}return true});
+ L.sort((a,b)=>F.sort==='score'?b.score-a.score:F.sort==='sal'?(b.salaryMax||b.salaryMin)-(a.salaryMax||a.salaryMin):(b.postedAt||'').localeCompare(a.postedAt||''));return L}
+function card(o){return `<div class="card"><div class="row"><span class="sc">${o.score||'–'}</span><div style="flex:1;min-width:0"><b>${esc(o.title)}</b><div class="mu">${esc(o.company)} · ${esc([o.city,o.country].filter(Boolean).join(', '))}</div></div></div>
+ <div class="row" style="margin:6px 0"><span class="tag">${esc(o.type)}</span>${sal(o)?`<span class="tag">${sal(o)}</span>`:''}${o.remote?`<span class="tag">${esc(o.remote)}</span>`:''}${o.lang?`<span class="tag">${esc(o.lang)}</span>`:''}<span class="tag">${STL[o.status]}</span>${isDue(o)?'<span class="due">Relance à faire</span>':''}</div>
+ ${o.scoreWhy?`<div class="mu">${esc(o.scoreWhy)}</div>`:''}${o.missing.length?`<div class="mu">Mots-clés manquants : ${o.missing.map(esc).join(', ')}</div>`:''}
+ <div class="row" style="margin-top:8px"><button class="b s p" data-open="${esc(o.id)}">Ouvrir</button>${o.url?`<a class="b s" style="display:inline-flex;align-items:center" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Voir l'offre</a>`:''}</div></div>`}
+function vOffers(){
+ const cs=[...new Set(S.offers.map(o=>o.country).filter(Boolean))].sort();
+ const L=filtered();
+ return `<div class="card"><input id="fq" placeholder="Rechercher (titre, entreprise, ville)" value="${esc(F.q)}">
+ <div class="g"><div><label>Pays</label><select id="fc"><option value="">Tous</option>${cs.map(c=>`<option ${F.country===c?'selected':''}>${esc(c)}</option>`).join('')}</select></div>
+ <div><label>Type</label><select id="ft"><option value="">Tous</option>${TYPES.map(c=>`<option ${F.type===c?'selected':''}>${c}</option>`).join('')}</select></div>
+ <div><label>Statut</label><select id="fs"><option value="">Actives</option>${ST.map(c=>`<option value="${c}" ${F.status===c?'selected':''}>${STL[c]}</option>`).join('')}</select></div>
+ <div><label>Tri</label><select id="fo"><option value="score" ${F.sort==='score'?'selected':''}>Score</option><option value="sal" ${F.sort==='sal'?'selected':''}>Salaire</option><option value="date" ${F.sort==='date'?'selected':''}>Date</option></select></div>
+ <div><label>Score min.</label><input id="fm" type="number" inputmode="numeric" min="0" max="100" value="${F.minScore||''}"></div>
+ <div><label>Salaire min. (annuel)</label><input id="fl" type="number" inputmode="numeric" min="0" value="${F.minSal||''}"></div></div></div>
+ <div class="mu">${L.length} offre(s)</div>${L.map(card).join('')||'<div class="card mu">Aucune offre. Demande à Claude de chercher (onglet Recherches) puis importe le résultat (onglet Données).</div>'}`}
+function vTrack(){
+ const cols=['saved','applied','interview','offer','rejected'];
+ return cols.map(s=>{const L=S.offers.filter(o=>o.status===s);return `<h2>${STL[s]} (${L.length})</h2>${L.map(card).join('')||'<div class="mu">Rien ici.</div>'}`}).join('')}
+function vSearches(){
+ return `<h2>Profils de recherche</h2><div class="mu">Chaque profil génère une consigne à coller dans Claude (Claude Code ou claude.ai).</div>
+ ${S.searches.map(s=>`<div class="card"><b>${esc(s.name)}</b><div class="mu">${esc(s.titles)} · ${esc(s.countries)} · min ${esc(s.salaryMin||'—')} ${esc(s.currency)} · ${esc(s.types)}</div>
+ <div class="row" style="margin-top:8px"><button class="b s p" data-sp="${s.id}">Copier la consigne</button><button class="b s" data-se="${s.id}">Modifier</button><button class="b s" data-sd="${s.id}">Supprimer</button></div></div>`).join('')||'<div class="card mu">Aucun profil.</div>'}
+ <button class="b p" id="sn">Nouveau profil de recherche</button>`}
+function vProfile(){
+ return `<h2>Mon profil</h2><div class="card"><label>Mon CV (texte collé)</label><textarea id="pcv" style="min-height:240px">${esc(S.profile.cv)}</textarea>
+ <label>Ce que je cherche (secteur, ambitions, contraintes)</label><textarea id="pch">${esc(S.profile.cherche)}</textarea>
+ <label>Délai de relance (jours)</label><input id="pfu" type="number" inputmode="numeric" min="1" value="${S.settings.followUpDays}">
+ <div class="row" style="margin-top:10px"><button class="b p" id="psv">Enregistrer</button></div></div>
+ <div class="mu">Langues : français natif, anglais B2 (TOEIC). Le CV reste sur cet appareil.</div>`}
+function vData(){
+ return `<h2>Données</h2><div class="card"><div class="mu">Claude te rend un fichier ou un bloc JSON d'offres : colle-le ici.</div>
+ <label>Coller du JSON d'offres</label><textarea id="dj" placeholder='[{"title":"...","company":"...","country":"..."}]'></textarea>
+ <div class="row" style="margin-top:8px"><button class="b p" id="di">Importer</button><label class="b" style="margin:0">Fichier…<input type="file" id="df" accept=".json" hidden></label></div></div>
+ <div class="card"><button class="b" id="de">Exporter tout (sauvegarde)</button> <button class="b" id="dr">Tout effacer</button></div>`}
+
+/* ---------- consignes pour Claude ---------- */
+const HUMAN=`Règles d'écriture humaine : phrases de longueur variée, concrètes, avec des faits et chiffres issus du CV ; pas de formules creuses (« passionné », « dynamique », « force de proposition », « je me permets », « fort de »), pas de tirets cadratins en rafale, pas de triplets systématiques, pas de « non seulement… mais aussi », pas de conclusion qui répète l'intro. Ton direct, naturel, adapté au pays (CV et lettre au format local). Ne rien inventer qui ne soit pas dans le CV.`;
+function searchPrompt(s){return `Cherche sur le web des offres d'emploi réelles et actuelles correspondant à mon CV.
+Critères : titres = ${s.titles||'au choix selon mon CV'} ; pays = ${s.countries||'tous'} ; salaire minimum annuel = ${s.salaryMin||'non précisé'} ${s.currency||''} ; types = ${s.types||'tous'} ; télétravail = ${s.remote||'indifférent'} ; langues = ${s.langs||'français ou anglais'} ; mots-clés = ${s.keywords||'—'} ; à exclure = ${s.exclude||'—'}. ${s.extra||''}
+Sources : agrégateurs, sites officiels (dont Business France pour VIE/VIA, EURES), sites d'entreprise. Ne retiens que des offres dont tu as vu la page.
+Pour chaque offre, donne un score 0-100 d'adéquation avec mon CV, une phrase de justification (scoreWhy) et les mots-clés absents de mon CV (missing).
+Réponds UNIQUEMENT par un tableau JSON d'objets : id, title, company, country, city, url, source, type (CDI/CDD/VIE/VIA/Stage/Alternance/Freelance/Autre), salaryMin, salaryMax, currency, remote, lang, postedAt (AAAA-MM-JJ), score, scoreWhy, missing[].
+Mon profil : français natif, anglais B2 (TOEIC).
+Mon CV :
+${S.profile.cv||'[colle ton CV dans l’onglet Profil]'}`}
+function docPrompt(o){return `Prépare mon dossier de candidature pour cette offre.
+Offre : ${o.title} — ${o.company} (${o.city} ${o.country}) ${o.url}
+Pourquoi elle me va / manque : ${o.scoreWhy} ${o.missing.length?'Manque : '+o.missing.join(', '):''}
+1) CV adapté à l'offre et au format du pays (ordre, longueur, photo ou non), sans rien inventer.
+2) Lettre de motivation, ${o.lang==='en'?'en anglais':'dans la langue de l’offre'}, 250 à 300 mots.
+${HUMAN}
+Mon CV :
+${S.profile.cv||'[colle ton CV dans l’onglet Profil]'}`}
+function copy(t){navigator.clipboard?.writeText(t).then(()=>alert('Copié. Colle-le dans Claude.'),()=>prompt('Copie ce texte :',t))}
+
+/* ---------- dialogues ---------- */
+function openOffer(id){const o=S.offers.find(x=>x.id===id);if(!o)return;const d=$('#dlg');
+ d.innerHTML=`<h2 style="margin-top:0">${esc(o.title)}</h2><div class="mu">${esc(o.company)} · ${esc(o.country)}</div>
+ <label>Statut</label><select id="os">${ST.map(s=>`<option value="${s}" ${o.status===s?'selected':''}>${STL[s]}</option>`).join('')}</select>
+ <label>Candidature envoyée le</label><input id="oa" type="date" value="${esc(o.appliedAt)}">
+ <label>Prochaine relance</label><input id="of" type="date" value="${esc(o.followUpAt)}">
+ <label>Notes</label><textarea id="on">${esc(o.notes)}</textarea>
+ <label>CV adapté</label><textarea id="oc">${esc(o.cvDoc)}</textarea>
+ <label>Lettre de motivation</label><textarea id="ol">${esc(o.letterDoc)}</textarea>
+ <div class="row" style="margin-top:10px"><button class="b p" id="osv">Enregistrer</button><button class="b" id="opr">Copier la consigne CV + lettre</button><button class="b" id="ocl">Fermer</button></div>`;
+ d.showModal();$('#ocl').onclick=()=>d.close();$('#opr').onclick=()=>copy(docPrompt(o));
+ $('#os').onchange=e=>{if(e.target.value==='applied'&&!$('#oa').value){$('#oa').value=today();$('#of').value=addDays(today(),S.settings.followUpDays)}};
+ $('#osv').onclick=()=>{o.status=$('#os').value;o.appliedAt=$('#oa').value;o.followUpAt=$('#of').value;o.notes=$('#on').value;o.cvDoc=$('#oc').value;o.letterDoc=$('#ol').value;save();d.close();render()}}
+function editSearch(id){const s=S.searches.find(x=>x.id===id)||{id:uid(),name:'',titles:'',countries:'',salaryMin:'',currency:'EUR',types:'',remote:'',langs:'français, anglais',keywords:'',exclude:'',extra:''};
+ const f=[['name','Nom du profil'],['titles','Titres de poste (séparés par des virgules)'],['countries','Pays'],['salaryMin','Salaire annuel minimum'],['currency','Devise'],['types','Types (CDI, VIE, Stage…)'],['remote','Télétravail (sur place / hybride / remote)'],['langs','Langues'],['keywords','Mots-clés'],['exclude','À exclure'],['extra','Autre consigne libre']];
+ const d=$('#dlg');d.innerHTML=`<h2 style="margin-top:0">Profil de recherche</h2>${f.map(([k,l])=>`<label>${l}</label><input data-k="${k}" value="${esc(s[k])}">`).join('')}
+ <div class="row" style="margin-top:10px"><button class="b p" id="ssv">Enregistrer</button><button class="b" id="scl">Annuler</button></div>`;d.showModal();
+ $('#scl').onclick=()=>d.close();$('#ssv').onclick=()=>{d.querySelectorAll('[data-k]').forEach(i=>s[i.dataset.k]=i.value);if(!S.searches.includes(s))S.searches.push(s);save();d.close();render()}}
+
+function bind(){
+ const on=(id,ev,fn)=>{const e=$(id);if(e)e[ev]=fn};
+ on('#fq','oninput',e=>{F.q=e.target.value;const p=e.target.selectionStart;render();const n=$('#fq');n.focus();n.setSelectionRange(p,p)});
+ on('#fc','onchange',e=>{F.country=e.target.value;render()});on('#ft','onchange',e=>{F.type=e.target.value;render()});
+ on('#fs','onchange',e=>{F.status=e.target.value;render()});on('#fo','onchange',e=>{F.sort=e.target.value;render()});
+ on('#fm','onchange',e=>{F.minScore=+e.target.value||0;render()});on('#fl','onchange',e=>{F.minSal=+e.target.value||0;render()});
+ document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openOffer(b.dataset.open));
+ document.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>copy(searchPrompt(S.searches.find(x=>x.id===b.dataset.sp))));
+ document.querySelectorAll('[data-se]').forEach(b=>b.onclick=()=>editSearch(b.dataset.se));
+ document.querySelectorAll('[data-sd]').forEach(b=>b.onclick=()=>{if(confirm('Supprimer ce profil ?')){S.searches=S.searches.filter(x=>x.id!==b.dataset.sd);save();render()}});
+ on('#sn','onclick',()=>editSearch());
+ on('#psv','onclick',()=>{S.profile.cv=$('#pcv').value;S.profile.cherche=$('#pch').value;S.settings.followUpDays=Math.max(1,+$('#pfu').value||14);save();alert('Enregistré.')});
+ const imp=t=>{try{let j=JSON.parse(t);if(!Array.isArray(j))j=j.offers||[j];alert(mergeOffers(j)+' nouvelle(s) offre(s).');render()}catch(e){alert('JSON invalide.')}};
+ on('#di','onclick',()=>imp($('#dj').value));
+ on('#df','onchange',e=>{const f=e.target.files[0];if(f)f.text().then(imp)});
+ on('#de','onclick',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'}));a.download='taff-sauvegarde.json';a.click()});
+ on('#dr','onclick',()=>{if(confirm('Tout effacer sur cet appareil ?')){localStorage.removeItem(KEY);location.reload()}});
+}
+load();render();
+fetch('../data/offers.json').then(r=>r.ok?r.json():[]).then(j=>{if(Array.isArray(j)&&j.length&&mergeOffers(j))render()}).catch(()=>{});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
