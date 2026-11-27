@@ -55,7 +55,7 @@ const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x.toIS
 
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function load(){try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}}
-function normOffer(o){return{id:String(o.id||o.url||uid()),title:o.title||'Sans titre',company:o.company||'',country:o.country||'',city:o.city||'',url:/^https?:\/\//.test(o.url||'')?o.url:'',source:o.source||'',type:o.type||'Autre',salaryMin:+o.salaryMin||0,salaryMax:+o.salaryMax||0,currency:o.currency||'',remote:o.remote||'',lang:o.lang||'',postedAt:o.postedAt||'',score:Math.max(0,Math.min(100,+o.score||0)),scoreWhy:o.scoreWhy||'',missing:Array.isArray(o.missing)?o.missing.map(String):[],status:ST.includes(o.status)?o.status:'new',appliedAt:o.appliedAt||'',followUpAt:o.followUpAt||'',notes:o.notes||'',cvDoc:o.cvDoc||'',letterDoc:o.letterDoc||''}}
+function normOffer(o){return{id:String(o.id||o.url||uid()),title:o.title||'Sans titre',company:o.company||'',country:o.country||'',city:o.city||'',url:/^https?:\/\//.test(o.url||'')?o.url:'',source:o.source||'',type:o.type||'Autre',salaryMin:+o.salaryMin||0,salaryMax:+o.salaryMax||0,currency:o.currency||'',remote:o.remote||'',lang:o.lang||'',postedAt:o.postedAt||'',score:Math.max(0,Math.min(100,+o.score||0)),scoreWhy:o.scoreWhy||'',missing:Array.isArray(o.missing)?o.missing.map(String):[],status:ST.includes(o.status)?o.status:'new',appliedAt:o.appliedAt||'',followUpAt:o.followUpAt||'',benefits:o.benefits||'',notes:o.notes||'',cvDoc:o.cvDoc||'',letterDoc:o.letterDoc||''}}
 function mergeOffers(list){let n=0;for(const raw of list){const o=normOffer(raw);const ex=S.offers.find(x=>x.id===o.id||(o.url&&x.url===o.url));
  if(ex){for(const k of ['score','scoreWhy','missing','salaryMin','salaryMax'])if(o[k])ex[k]=o[k]}else{S.offers.push(o);n++}}save();return n}
 
@@ -79,7 +79,7 @@ function filtered(){let L=S.offers.filter(o=>{
  L.sort((a,b)=>F.sort==='score'?b.score-a.score:F.sort==='sal'?(b.salaryMax||b.salaryMin)-(a.salaryMax||a.salaryMin):(b.postedAt||'').localeCompare(a.postedAt||''));return L}
 function card(o){return `<div class="card"><div class="row"><span class="sc">${o.score||'–'}</span><div style="flex:1;min-width:0"><b>${esc(o.title)}</b><div class="mu">${esc(o.company)} · ${esc([o.city,o.country].filter(Boolean).join(', '))}</div></div></div>
  <div class="row" style="margin:6px 0"><span class="tag">${esc(o.type)}</span>${sal(o)?`<span class="tag">${sal(o)}</span>`:''}${o.remote?`<span class="tag">${esc(o.remote)}</span>`:''}${o.lang?`<span class="tag">${esc(o.lang)}</span>`:''}<span class="tag">${STL[o.status]}</span>${isDue(o)?'<span class="due">Relance à faire</span>':''}</div>
- ${o.scoreWhy?`<div class="mu">${esc(o.scoreWhy)}</div>`:''}${o.missing.length?`<div class="mu">Mots-clés manquants : ${o.missing.map(esc).join(', ')}</div>`:''}
+ ${o.scoreWhy?`<div class="mu">${esc(o.scoreWhy)}</div>`:''}${o.benefits?`<div class="mu">Avantages : ${esc(o.benefits)}</div>`:''}${o.missing.length?`<div class="mu">Mots-clés manquants : ${o.missing.map(esc).join(', ')}</div>`:''}
  <div class="row" style="margin-top:8px"><button class="b s p" data-open="${esc(o.id)}">Ouvrir</button>${o.url?`<a class="b s" style="display:inline-flex;align-items:center" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Voir l'offre</a>`:''}</div></div>`}
 function vOffers(){
  const cs=[...new Set(S.offers.map(o=>o.country).filter(Boolean))].sort();
