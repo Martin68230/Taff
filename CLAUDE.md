@@ -21,3 +21,8 @@ Profil : français natif, anglais B2 (TOEIC). Cible : offres à l'étranger, VIE
 ## Règles
 - Rien d'inventé : une offre sans page lue n'est pas listée. Salaire absent = 0, pas d'estimation.
 - Données personnelles (CV) : jamais envoyées à un service tiers.
+
+## Situation de l'utilisateur (à respecter dans les recherches et les lettres)
+- Études en cours, fin en juin. Le CV complet arrivera après le choix du sujet de PFE (une mission de fin d'études manque encore : ne pas inventer, laisser un emplacement « PFE à compléter »).
+- Contrat d'alternance possible jusqu'à début septembre, rompable avant si une offre est intéressante : indiquer une disponibilité « juin, ou plus tôt sous préavis » et ne pas présumer d'une date ferme dans les lettres.
+- Les offres à démarrage en juin-septembre sont à privilégier ; signaler les offres qui exigent un démarrage plus tôt.
