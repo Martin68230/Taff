@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "id": "indeed-staffking-r22107578",
+  "title": "Manufacturing Process Engineer (Electrical/Mechanical) – Entry/Junior",
+  "company": "StaffKing (recruteur, client non nommé)",
+  "country": "Singapour",
+  "city": "MacPherson",
+  "url": "https://to.indeed.com/aaqbnqp9rd9s",
+  "source": "Indeed",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 4000,
+  "currency": "SGD/mois (base jusqu'à)",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-11-01",
+  "score": 78,
+  "scoreWhy": "Débutants acceptés, formation fournie ; standardisation des procédés usine et automatisation, proche de ton poste chez Hager. Poste à pourvoir maintenant, pas en juin 2027.",
+  "missing": [
+   "switchgear (tu as le disjoncteur Hager, à mettre en avant)",
+   "automatisation"
+  ]
+ },
+ {
+  "id": "indeed-thales-sg-2026-10",
+  "title": "Process Engineer (Manufacturing Technology)",
+  "company": "Thales",
+  "country": "Singapour",
+  "city": "Singapour",
+  "url": "https://to.indeed.com/aam6njggd4ps",
+  "source": "Indeed",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-10-15",
+  "score": 45,
+  "scoreWhy": "Contenu très proche (PFMEA, plans de contrôle, SPC, DOE) mais 3 ans d'expérience demandés ; bon repère pour après quelques années.",
+  "missing": [
+   "Minitab/JMP",
+   "DOE",
+   "SPC",
+   "8D"
+  ]
+ },
+ {
+  "id": "indeed-molex-sg-2026-11",
+  "title": "Manufacturing Process Engineer",
+  "company": "Molex (Koch)",
+  "country": "Singapour",
+  "city": "Singapour",
+  "url": "https://to.indeed.com/aayqhmgbjrwc",
+  "source": "Indeed",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-11-20",
+  "score": 25,
+  "scoreWhy": "5 ans d'expérience et encadrement d'équipe exigés : hors de portée aujourd'hui, utile pour voir le vocabulaire attendu.",
+  "missing": [
+   "5 ans d'expérience",
+   "MES/SAP",
+   "Lean Six Sigma",
+   "Minitab"
+  ]
+ }
+]

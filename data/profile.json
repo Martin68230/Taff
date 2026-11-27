@@ -1,1 +1,18 @@
-{"langues":[{"langue":"français","niveau":"natif"},{"langue":"anglais","niveau":"B2 (TOEIC certifié)"}],"cv":"","cherche":""}
+{
+ "langues": [
+  {
+   "langue": "français",
+   "niveau": "natif"
+  },
+  {
+   "langue": "anglais",
+   "niveau": "B2, TOEIC 905"
+  }
+ ],
+ "cv": "",
+ "cherche": "Process / méthodes / industrialisation / production, VIE ou junior, Amérique du Sud ou Asie du Sud-Est, démarrage juin-septembre 2027.",
+ "formation": "Master Mechanical and Smart Manufacturing Engineering, Arts et Métiers (alternance), 2024-2027, 1er sur 24",
+ "projets": [
+  "Modèle industriel de l'usine L'Oréal de Gauchy (projet d'école à deux) : transmettre la connaissance d'une machine pour la régler et vérifier les réglages, à partir de sa mécanique et des dimensions des emballages (méthode de la boîte grise)."
+ ]
+}
