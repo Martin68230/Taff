@@ -29,5 +29,58 @@
   "Six Sigma / DMAIC",
   "Minitab / JMP",
   "MES / SAP"
- ]
+ ],
+ "formation_cours": {
+  "source": "Règlement pédagogique 2024-2025, annexe 6 (Mécanique, Châlons, CFA AMTalents), pages 46-50 ; la maquette de la promo peut différer",
+  "S5-S6": [
+   "CAO",
+   "technologie des machines",
+   "électrotechnique",
+   "robotique et cobotique",
+   "usinage",
+   "fonderie",
+   "soudage",
+   "thermodynamique",
+   "plasturgie",
+   "méthodes de production",
+   "statistiques et contrôle",
+   "informatique industrielle",
+   "santé et sécurité au travail"
+  ],
+  "S7": [
+   "probabilités et statistiques",
+   "algorithmique",
+   "programmation",
+   "IA et cybersécurité",
+   "automatique",
+   "mécanique des fluides",
+   "déformation plastique et fabrication additive",
+   "composites",
+   "CND et métrologie",
+   "gestion de production",
+   "logistique",
+   "qualité",
+   "usine du futur"
+  ],
+  "S8": [
+   "projet encadré",
+   "gestion de projet",
+   "usinage FAO",
+   "fatigue et rupture",
+   "dimensionnement des liaisons",
+   "transferts thermiques",
+   "caractérisation mécanique",
+   "lean manufacturing",
+   "gestion financière"
+  ],
+  "S9": [
+   "projet d'ingénierie",
+   "recherche et entrepreneuriat",
+   "mobilité internationale (5 ECTS)"
+  ],
+  "S10": [
+   "PFE de 4 mois en entreprise"
+  ]
+ },
+ "mobilite_internationale": "Obligatoire pour être diplômé (apprentis), validée par l'école et le CFA ; à confirmer avec le CFA si une mission à l'étranger avant juin 2027 peut la valider."
 }
