@@ -82,5 +82,20 @@
    "PFE de 4 mois en entreprise"
   ]
  },
- "mobilite_internationale": "Validée : mission en Inde (Dwarka Jewels, Jaipur, août-novembre 2026). Plus aucune obligation de partir à l'étranger avant le diplôme."
+ "mobilite_internationale": "Validée : mission en Inde (Dwarka Jewels, Jaipur, août-novembre 2026). Plus aucune obligation de partir à l'étranger avant le diplôme.",
+ "experience_inde": {
+  "source": "Abstract de la mobilité (docx fourni par l'utilisateur)",
+  "entreprise": "Dwarka Jewel (orthographe de l'abstract ; le CV écrit « Jewels »), Jaipur, Inde, août-novembre 2026",
+  "contexte": "Fabricant et exportateur de bijoux fantaisie (laiton, argent 925), environ 200 employés, deux usines ; l'export fait le chiffre d'affaires. Mission avec un collègue (Valentin), rattachés directement au PDG, hors de tout service.",
+  "faits_confirmes": [
+   "Application de prospection : gère environ 3 500 prospects (nombre croissant) ; rédige des emails personnalisés avec photos produits, envoi en masse, relances automatiques après quelques jours, tri des réponses (réalisée à deux)",
+   "Guide de recherche (conçu par l'utilisateur) : génère des kits de recherche avec consignes personnalisées et prospects déjà en base, pour que des chatbots IA trouvent de nouveaux prospects (fichiers douaniers, salons de bijouterie, écoles pour stages)",
+   "Email Organizer (construit par l'utilisateur) : tableau de bord partagé de plusieurs boîtes Gmail ; classement standard/commande/problème, attribution à un employé, notes et échéances, suivi des commandes, droits personnalisables, mises à jour en direct, rapport d'activité",
+   "Refonte de l'application Finder (recherche d'articles similaires, lente) : glisser-déposer, export PowerPoint des résultats, pages de couverture automatiques",
+   "Hub réunissant les trois applications ; accès par identifiant et mot de passe donnés par l'administrateur",
+   "Visite des usines : propositions d'amélioration sécurité et santé ; la direction de l'usine ne les a pas retenues à cause du coût",
+   "Résultat annoncé : les applications sont utilisées et font gagner au moins 2 heures par jour au PDG et aux employés"
+  ],
+  "a_ne_pas_mettre_dans_les_lettres": "L'amertume sur la direction de l'usine ; en entretien, la raconter comme un constat sur le coût de la sécurité, sans critiquer."
+ }
 }
