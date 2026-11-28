@@ -24,3 +24,7 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 ## Passage auto 2026-11-28
 - Lues via Civiweb (voir data/runs/20261128-1200.json). Pistes Safran (403 proxy), Valeo/Forvia JobTeaser (404), myjob.mu (bloqué), iagora Mexique : non lues, à relancer.
 - Écartées : Acaly Qualité Bruxelles (3-4 ans), Ceva Verona (3 ans projets capex), Esport Newco NY (profil top école + 1-3 ans, hors ingénierie industrielle), Industrial Controller SLP (finance), DevOps Barcelone, Schneider Bangalore (logiciel, 2-3 ans).
+
+## Passage auto 2026-11-28 (2)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : toujours non lues (hôtes bloqués ou non joignables).
+- Civiweb « qualité, maintenance, méthodes » lues : 2 offres Arabelle (Bridgwater, UK) ajoutées dans data/runs/20261128-1500.json. Écartées : Extia Bruxelles process (2-8 ans) et maintenance (expérience), Ikos CBTC NY (2 ans rail), Egis Brisbane (business), Bouygues HK (1-3 ans réseaux OT).

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "civiweb-248750",
+  "title": "Support technique turbine & alternateur (VIE)",
+  "company": "Arabelle Solutions France",
+  "country": "Royaume-Uni",
+  "city": "Bridgwater",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248750",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32787.12,
+  "salaryMax": 32787.12,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2732.26 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-27",
+  "score": 58,
+  "scoreWhy": "Interface chantier/bureau d'études, non-conformités, PLM, lecture de plans, CAO 3D; 2732 EUR/mois, 12 mois; démarrage mars 2027 = AVANT juin 2027 (à signaler, préavis alternance); aucune expérience exigée; site nucléaire UK (habilitation possible); hors cœur process/soudage",
+  "missing": [
+   "Catia/Solidworks à confirmer",
+   "nucléaire"
+  ]
+ },
+ {
+  "id": "civiweb-248748",
+  "title": "Support technique échangeur thermique (VIE)",
+  "company": "Arabelle Solutions France",
+  "country": "Royaume-Uni",
+  "city": "Bridgwater",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248748",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32787.12,
+  "salaryMax": 32787.12,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2732.26 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-27",
+  "score": 58,
+  "scoreWhy": "Gestion TQ/FSI/NCR chantier, équipes multiculturelles; 2732 EUR/mois, 12 mois; démarrage mars 2027 = AVANT juin 2027 (à signaler); aucune expérience exigée; plus gestion documentaire que production",
+  "missing": [
+   "nucléaire",
+   "PLM"
+  ]
+ }
+]

@@ -20,7 +20,19 @@
   {
    "source": "civiweb",
    "query": "manufacturing engineer"
+  },
+  {
+   "source": "civiweb",
+   "query": "qualité"
+  },
+  {
+   "source": "civiweb",
+   "query": "maintenance"
+  },
+  {
+   "source": "civiweb",
+   "query": "méthodes"
   }
  ],
- "notes": "Hôtes bloqués: www.safran-group.com, www.linkedin.com, sg.indeed.com, www.indeed.com, myjob.mu, careers.valeo.com; jobteaser pistes Valeo 404. update_environment indisponible."
+ "notes": "Hôtes bloqués: www.safran-group.com, www.linkedin.com, sg.indeed.com, www.indeed.com, myjob.mu, careers.valeo.com; jobteaser pistes Valeo 404. update_environment indisponible. Passage 2: Civiweb OK (Chromium). www.civiweb.com 301, myjob.mu DNS, au/mx.indeed.com DNS, br.indeed.com 403; update_environment non disponible. Cartes Civiweb: écartées Extia Bruxelles process (2-8 ans) et maintenance (expérience significative), Ikos CBTC New York (2 ans rail), Egis Brisbane (business), Bouygues HK OT network (1-3 ans réseaux), contrôleurs de gestion."
 }
