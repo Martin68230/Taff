@@ -40,3 +40,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-28 (6)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (403/bloquées). Civiweb automatisme/mécanique/amélioration continue : 2 offres dans data/runs/20261129-0900.json (Alstef NZ, Wheelabrator Chine, démarrage mars-avril 2027).
+
+## Passage auto 2026-11-29 (7)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb Inde/Japon/Corée/Pologne/Maroc/Taïwan : 5 offres dans data/runs/20261129-1200.json (Hutchinson Lodz en tête). Écartées : Airbus Tianjin (achats), SII Bangalore (IT), Dunasys (commercial), Biolandes Japon (commercial).

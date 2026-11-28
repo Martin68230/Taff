@@ -1,0 +1,123 @@
+[
+ {
+  "id": "civiweb-248448",
+  "title": "Industrialization Engineer (VIE)",
+  "company": "Hutchinson",
+  "country": "Pologne",
+  "city": "Lodz",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248448",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32662.92,
+  "salaryMax": 32662.92,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2721.91 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-18",
+  "score": 62,
+  "scoreWhy": "Industrialisation de nouveaux projets antivibratoires (moyens, séries initiales, instructions de travail, formation opérateurs); 2721.91 EUR/mois, 24 mois; début février 2027 = AVANT juin 2027 (préavis alternance); expire 18/12/2026; anglais courant; CAD et gestion de projet demandés; nombreux voyages France-Pologne",
+  "missing": [
+   "démarrage avant juin 2027",
+   "CAO/dessin technique à confirmer",
+   "gestion de projet à confirmer",
+   "mission 24 mois"
+  ]
+ },
+ {
+  "id": "civiweb-245735",
+  "title": "Ingénieur méthodes & industrialisation (VIE)",
+  "company": "Defta Service",
+  "country": "Maroc",
+  "city": "Tanger",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/245735",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 23552.52,
+  "salaryMax": 23552.52,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 1962.71 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-13",
+  "score": 58,
+  "scoreWhy": "Industrialisation, méthodes, lean, flux/temps de cycle, ramp-up d'un site en croissance (20 à 90 personnes); 1962.71 EUR/mois (plus bas), 12 mois; début avril 2027 = AVANT juin 2027; expire 13/12/2026; français et anglais; première expérience industrielle appréciée (alternance OK)",
+  "missing": [
+   "démarrage avant juin 2027",
+   "indemnité plus faible"
+  ]
+ },
+ {
+  "id": "civiweb-247330",
+  "title": "Coordinateur ingénierie et qualité site (VIE)",
+  "company": "Grid Solutions (GE Vernova)",
+  "country": "Corée du Sud",
+  "city": "Séoul",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247330",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 30004.44,
+  "salaryMax": 30004.44,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2500.37 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "en",
+  "postedAt": "2026-11-27",
+  "score": 50,
+  "scoreWhy": "Chantier HVDC: coordination conception et qualité site, audits, non-conformités; 2500.37 EUR/mois, 24 mois; début février 2027 = AVANT juin 2027; expire 27/12/2026; anglais professionnel; diplôme idéalement génie électrique (profil mécanique moins adapté); assurance qualité à confirmer",
+  "missing": [
+   "démarrage avant juin 2027",
+   "génie électrique idéal",
+   "AQ/audits non confirmés",
+   "mission 24 mois"
+  ]
+ },
+ {
+  "id": "civiweb-246318",
+  "title": "Ingénieur support technique (VIE)",
+  "company": "Sumitomo (SHI) Material Solutions Europe",
+  "country": "Taïwan",
+  "city": "Taichung",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/246318",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 27789.72,
+  "salaryMax": 27789.72,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2315.81 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-13",
+  "score": 42,
+  "scoreWhy": "Support technique client (lasers UV pour semi-conducteurs); début 1er juin 2027 = dans la fenêtre; 2315.81 EUR/mois, 24 mois; expire fin 2026; profil recherché électronique/électrotechnique/physique, éloigné de la mécanique/soudage",
+  "missing": [
+   "électronique/physique exigé de préférence",
+   "mission 24 mois",
+   "pas de production/méthodes"
+  ]
+ },
+ {
+  "id": "civiweb-248068",
+  "title": "Analyste junior performance industrielle et KPI (VIE)",
+  "company": "Lynxeo France",
+  "country": "Maroc",
+  "city": "Mohammedia",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248068",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 23552.52,
+  "salaryMax": 23552.52,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 1962.71 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-10",
+  "score": 40,
+  "scoreWhy": "KPI industriels, tableaux de bord Excel/Power BI, suivi de projets d'amélioration continue; 1962.71 EUR/mois, 24 mois; début mars 2027 = AVANT juin 2027; expire 10/12/2026; anglais courant; poste analyse de données plus qu'ingénierie terrain",
+  "missing": [
+   "démarrage avant juin 2027",
+   "Power BI non confirmé",
+   "mission 24 mois"
+  ]
+ }
+]
