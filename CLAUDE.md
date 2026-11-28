@@ -30,3 +30,7 @@ Profil : français natif, anglais B2 (TOEIC). Cible : offres à l'étranger, VIE
 ## Compétences : ne jamais affirmer ce qui n'est pas confirmé
 - Confirmées : voir `competences_confirmees` dans data/profile.json (lean manufacturing et management en cours, etc.).
 - `a_verifier` : n'apparaissent dans aucun CV ni lettre tant que l'utilisateur ne les a pas confirmées (souvent vues en cours sous un autre nom : AMDEC, MSP, plans d'expériences, QRQC).
+
+## Langue et orthographe des documents
+- CV et lettres : français si l'offre ou le pays est francophone, anglais pour tout le reste (Brésil et Amérique du Sud inclus). Jamais de portugais ou d'espagnol sans demande.
+- Nom : Martin Barthelemy (sans accent). Entreprise de la mission en Inde : « Dwarka Jewel » (sans s). PFE : « à compléter » jusqu'à ce que l'utilisateur envoie le sujet.

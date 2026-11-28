@@ -85,7 +85,7 @@
  "mobilite_internationale": "Validée : mission en Inde (Dwarka Jewels, Jaipur, août-novembre 2026). Plus aucune obligation de partir à l'étranger avant le diplôme.",
  "experience_inde": {
   "source": "Abstract de la mobilité (docx fourni par l'utilisateur)",
-  "entreprise": "Dwarka Jewel (orthographe de l'abstract ; le CV écrit « Jewels »), Jaipur, Inde, août-novembre 2026",
+  "entreprise": "Dwarka Jewel (sans s), Jaipur, Inde, août-novembre 2026",
   "contexte": "Fabricant et exportateur de bijoux fantaisie (laiton, argent 925), environ 200 employés, deux usines ; l'export fait le chiffre d'affaires. Mission avec un collègue (Valentin), rattachés directement au PDG, hors de tout service.",
   "faits_confirmes": [
    "Application de prospection : gère environ 3 500 prospects (nombre croissant) ; rédige des emails personnalisés avec photos produits, envoi en masse, relances automatiques après quelques jours, tri des réponses (réalisée à deux)",
@@ -97,5 +97,6 @@
    "Résultat annoncé : les applications sont utilisées et font gagner au moins 2 heures par jour au PDG et aux employés"
   ],
   "a_ne_pas_mettre_dans_les_lettres": "L'amertume sur la direction de l'usine ; en entretien, la raconter comme un constat sur le coût de la sécurité, sans critiquer."
- }
+ },
+ "langue_documents": "CV et lettres : en français si l'offre est en France ou francophone, sinon en anglais (y compris Brésil et Amérique du Sud). Jamais en portugais ni en espagnol sans demande de l'utilisateur."
 }
