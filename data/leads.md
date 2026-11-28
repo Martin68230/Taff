@@ -1,0 +1,22 @@
+# Pistes à lire (pages NON lues, donc pas dans offers.json)
+
+Repérées par recherche web le 2026-11-28. À lire par la veille cloud ou à la main avant de les scorer.
+Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, myjob.mu, www.iagora.com.
+
+## VIE / stages dans l'industrie (profil « smart manufacturing »)
+- Safran, VIE Smart Manufacturing Industrial Performance Engineer : https://www.safran-group.com/jobs/france/vie-smart-manufacturing-industrial-performance-engineer-fh-180051 (intitulé proche du master)
+- Safran, International Internship Programme VIE, Bangalore (Inde) : https://www.safran-group.com/fr/offres/france/bangalore/international-internship-programme-vie-pole-habillage-india-fh-190204
+- Valeo, VIE Industrial Engineer : https://www.jobteaser.com/da/job-offers/19c326ef-4c7b-4eea-a0d3-171a86553984-valeo-vie-industrial-engineer-h-f
+- Valeo, VIE Industrial Digitalization (2 offres) : https://www.jobteaser.com/da/job-offers/25d7ec6d-41ac-4624-95cd-943fd43779c2-valeo-vie-industrial-digitalization-engineer
+- Forvia, Lean Manufacturing VIE : https://www.jobteaser.com/da/job-offers/96788243-90e1-4b7b-aa85-a3218fe1e676-forvia-faurecia-lean-manufacturing-vie
+- Mexique, stage ingénierie usine (production, qualité, amélioration continue), diplômés juin 2027 à 2028, anglais avancé : agrégateur iagora (pages stage-mexique-ingenierie)
+- ZF Apodaca (Mexique), stage manufacturing pour diplômés à partir de décembre 2027 : voir Indeed JOBSEARCH_249 (lien Indeed https://to.indeed.com/aat88kmzwnlb)
+
+## Maurice (myjob.mu, offres vues avec date de clôture dépassée, à re-vérifier)
+- Junior Engineer / Trainee, Trainee Engineer Maintenance & Projects (clôturées août-septembre 2026)
+
+## Océanie (programmes diplômés 2027, droit de travail exigé, à vérifier pour un Français : visa)
+- John Holland (rail, soudage), Downer, Cement Australia, Siemens ANZ, InfraBuild (automatisme), Bega.
+
+## Québec
+- Ingénieur en soudage, La Pocatière : exige IWE/CWB/AWS, OIQ, 3 ans. Hors de portée aujourd'hui.
