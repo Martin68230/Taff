@@ -1,0 +1,50 @@
+[
+ {
+  "id": "civiweb-244718",
+  "title": "Ingénieur automatisme (VIE)",
+  "company": "Alstef Automation SA",
+  "country": "Nouvelle-Zélande",
+  "city": "Auckland",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/244718",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 31374.24,
+  "salaryMax": 31374.24,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2614.52 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-12",
+  "score": 60,
+  "scoreWhy": "Automatisme projet aéroport/intralogistique, formation en France puis site NZ; 2614.52 EUR/mois, 12 mois; début mars 2027 = AVANT juin 2027 (préavis alternance); expire 12/12/2026; anglais courant requis; automates Siemens un plus",
+  "missing": [
+   "démarrage avant juin 2027",
+   "automatismes/automates Siemens non confirmés",
+   "Hager axé soudage, pas automatisme"
+  ]
+ },
+ {
+  "id": "civiweb-248719",
+  "title": "Ingénieur mécanique, BE mécanique et automatisme (VIE)",
+  "company": "Wheelabrator Group",
+  "country": "Chine",
+  "city": "Changzhou",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248719",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32686.08,
+  "salaryMax": 32686.08,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2723.84 EUR (barème, non contractuelle), 12 mois",
+  "remote": "yes",
+  "lang": "fr",
+  "postedAt": "2026-11-20",
+  "score": 52,
+  "scoreWhy": "BE mécanique/PLM, dessin industriel, simulation robot, interface France-Chine; 2723.84 EUR/mois, 12 mois; début avril 2027 = AVANT juin 2027; télétravail oui; profil détaillé non lu en entier (page tronquée); chinois/anglais à vérifier",
+  "missing": [
+   "démarrage avant juin 2027",
+   "CAO/PLM et simulation robot à confirmer",
+   "exigences du profil non lues en entier"
+  ]
+ }
+]

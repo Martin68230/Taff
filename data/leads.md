@@ -37,3 +37,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-28 (5)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb Amérique du Nord/projets industriels : 2 offres Nexans Cincinnati dans data/runs/20261128-2130.json. Écartées : Quanteam, Catamania, Amundi (Montréal, IT/finance), RATP Dev (ingénierie système ferroviaire), CS Group (défense), Numberly NY, Grands Moulins Mexico (commercial), Faurecia Puebla (achats).
+
+## Passage auto 2026-11-28 (6)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (403/bloquées). Civiweb automatisme/mécanique/amélioration continue : 2 offres dans data/runs/20261129-0900.json (Alstef NZ, Wheelabrator Chine, démarrage mars-avril 2027).
