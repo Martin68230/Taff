@@ -31,3 +31,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-28 (3)
 - Pistes lues ou testées : Safran (403), Valeo/careers (DNS), JobTeaser Forvia (404), myjob.mu (DNS), iagora Mexique (404) : toujours non lues. Civiweb : 5 offres VIE ajoutées dans data/runs/20261128-1800.json (Texprotec León en tête, TotalEnergies Zhenjiang, ST Agrate, Sanofi Barcelone, ST Catane). Airbus Mexico (achats) écartée.
+
+## Passage auto 2026-11-28 (4)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents). Civiweb Asie du Sud-Est/Amérique du Sud/Océanie/Maurice : 3 offres dans data/runs/20261128-2100.json (Vygon Maurice en tête). Écartées : Artelia Hô Chi Minh (2 ans), Bouygues Adélaïde (expérience chantier), postes commerciaux/finance.
