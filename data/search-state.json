@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-28",
+ "done": [
+  {
+   "source": "civiweb",
+   "query": "industrialisation"
+  },
+  {
+   "source": "civiweb",
+   "query": "soudage"
+  },
+  {
+   "source": "civiweb",
+   "query": "lean"
+  },
+  {
+   "source": "civiweb",
+   "query": "ingénieur méthodes"
+  },
+  {
+   "source": "civiweb",
+   "query": "manufacturing engineer"
+  }
+ ],
+ "notes": "Hôtes bloqués: www.safran-group.com, www.linkedin.com, sg.indeed.com, www.indeed.com, myjob.mu, careers.valeo.com; jobteaser pistes Valeo 404. update_environment indisponible."
+}

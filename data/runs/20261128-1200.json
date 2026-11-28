@@ -1,0 +1,95 @@
+[
+ {
+  "id": "civiweb-248844",
+  "title": "18-Month VIE Export Supply Operations & Lean",
+  "company": "bioMérieux",
+  "country": "États-Unis",
+  "city": "Saint Louis (MO)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248844",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 41161.0,
+  "salaryMax": 41161.0,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3430.07 EUR (barème, non contractuelle), 18 mois",
+  "remote": "no",
+  "lang": "en",
+  "postedAt": "2026-11-27",
+  "score": 82,
+  "scoreWhy": "Lean (VSM, A3, PDCA), ingénieur industriel; 3430 EUR/mois, 18 mois; démarrage mars 2027 = AVANT juin 2027 (à signaler, préavis alternance); anglais; expérience Lean 'meaningful' demandée",
+  "missing": [
+   "Six Sigma",
+   "SAP",
+   "Power BI",
+   "expérience opérationnelle Lean"
+  ]
+ },
+ {
+  "id": "civiweb-248775",
+  "title": "Supply Chain and Industrial Coordinator VIE",
+  "company": "Alstom Transport",
+  "country": "Canada",
+  "city": "Toronto",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248775",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 39189.0,
+  "salaryMax": 39189.0,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3265.74 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "en",
+  "postedAt": "2026-11-26",
+  "score": 78,
+  "scoreWhy": "Industrialisation, flux matière, APSYS (lean), KPI; 3266 EUR/mois, 24 mois; démarrage avril 2027 = AVANT juin 2027; anglais obligatoire, français atout; profil master génie industriel/supply chain",
+  "missing": [
+   "SAP/ERP",
+   "Power BI"
+  ]
+ },
+ {
+  "id": "civiweb-245257",
+  "title": "Ingénieur Méthodes 4.0",
+  "company": "EFE International",
+  "country": "Belgique",
+  "city": "Bruxelles",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/245257",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 35742.0,
+  "salaryMax": 35742.0,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2978.53 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr,en",
+  "postedAt": "2026-11-25",
+  "score": 66,
+  "scoreWhy": "Jeune diplômé accepté, génie industriel/mécanique; 2979 EUR/mois, 12 mois; démarrage février 2027 = AVANT juin 2027; français et anglais; Europe (hors zones prioritaires)",
+  "missing": [
+   "notions IA/ML"
+  ]
+ },
+ {
+  "id": "civiweb-246582",
+  "title": "Chargé de projets Data, Digital & IA – Ingénierie avancée de fabrication",
+  "company": "Faurecia Sièges d'Automobile",
+  "country": "Allemagne",
+  "city": "Hanovre",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/246582",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 36332.0,
+  "salaryMax": 36332.0,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3027.63 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-10-29",
+  "score": 55,
+  "scoreWhy": "Master ingénierie de fabrication/génie industriel accepté, soudage cité comme atout; 3028 EUR/mois, 12 mois; démarrage janvier 2027 = AVANT juin 2027; coeur data/IA, langue de travail à vérifier (allemand possible)",
+  "missing": [
+   "data science/IA",
+   "langue du site"
+  ]
+ }
+]
