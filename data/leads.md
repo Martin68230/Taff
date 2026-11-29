@@ -70,3 +70,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (16)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 404). Civiweb robotique/agroalimentaire/métallurgie/automobile/ferroviaire/chantier/packaging : 0 offre (data/runs/20261130-0200.json). Écartées : NGen Liège (CATIA, expérience), Moongy CNC Liège (déjà vu), HVAC Bruxelles, commerciaux, génie civil, R&D.
+
+## Passage auto 2026-11-30 (13)
+- Pistes Safran (403)/JobTeaser (404)/myjob.mu/iagora : non relues. Civiweb aéronautique/nucléaire/travaux : 0 offre dans data/runs/20261130-0300.json. Écartées : Fratech/Extia/Acaly/MCA Bruxelles-Liège (conseil, déjà vues), APL Madrid (chantier), Nicomatic/Yellowscan (commercial).
