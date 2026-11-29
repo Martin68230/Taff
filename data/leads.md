@@ -103,3 +103,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (27)
 - iagora Mexique : 1 offre Forvia VIE process lue (data/runs/20261129-2359b.json). Applied Materials Singapour (DNS, hôte bloqué), Frencken, Rockwell Singapour : pistes non lues. Écartées : Jabil Singapour (diplôme), Hunters Johor (5 ans).
+
+## Passage auto 2026-11-30 (28)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran et myjob.mu injoignables, JobTeaser 301). Civiweb pharmaceutique/Bulgarie/Arabie saoudite : 1 offre dans data/runs/20261130-0900.json (Soufflet Malt Pleven, démarrage janvier 2027). Écartée : Laita Dubai (commercial).
