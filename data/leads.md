@@ -106,3 +106,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (28)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran et myjob.mu injoignables, JobTeaser 301). Civiweb pharmaceutique/Bulgarie/Arabie saoudite : 1 offre dans data/runs/20261130-0900.json (Soufflet Malt Pleven, démarrage janvier 2027). Écartée : Laita Dubai (commercial).
+
+## Passage auto 2026-11-30 (29)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb batterie/semi-conducteurs/cosmétique/chimie/électronique : 0 offre (data/runs/20261130-1000.json). Civiweb saturé.
