@@ -97,3 +97,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (25)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb norvège/grèce/méthodes/manufacturing/operations/contrôle/continuous improvement : 0 offre (data/runs/20261129-1725.json). Écartées : Ceva Verona (3 ans capex), Ayes Bruxelles (1-5 ans, conseil), Hitachi Codrongianos (déjà vue), commerciaux/finance.
+
+## Passage auto 2026-11-30 (26)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb mécatronique/électromécanique/environnement/méthodes industrialisation : 0 offre (data/runs/20261130-0800.json). Écartées : Staubli Hangzhou (2 ans obligatoires), Kuhn Brodhead (embarqué), Acaly/Extia/MCA/Fratech Bruxelles-Liège (expérience, conseil).
