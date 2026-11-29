@@ -52,3 +52,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (10)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 301). Civiweb Portugal/Hongrie/procédés/fabrication/Roumanie/Tunisie : 3 offres dans data/runs/20261129-2300.json (Saint-Gobain Billesholm en tête). Écartées : Segitec Tunis (automatisme/SCADA), Allio (outillages, expérience), Upergy (expire 29/11).
+
+## Passage auto 2026-11-29 (11)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 301). Civiweb Tchéquie/Suède/logistique/Belgique/développement/mécanique : 4 offres dans data/runs/20261129-2330.json (Saint-Gobain Billesholm qualité en tête). Écartées : Fortil Liège (expérience lean/logistique), Extia/Acaly/EFE Bruxelles, Faurecia achats.
