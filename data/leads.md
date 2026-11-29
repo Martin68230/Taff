@@ -100,3 +100,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (26)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb mécatronique/électromécanique/environnement/méthodes industrialisation : 0 offre (data/runs/20261130-0800.json). Écartées : Staubli Hangzhou (2 ans obligatoires), Kuhn Brodhead (embarqué), Acaly/Extia/MCA/Fratech Bruxelles-Liège (expérience, conseil).
+
+## Passage auto 2026-11-29 (27)
+- iagora Mexique : 1 offre Forvia VIE process lue (data/runs/20261129-2359b.json). Applied Materials Singapour (DNS, hôte bloqué), Frencken, Rockwell Singapour : pistes non lues. Écartées : Jabil Singapour (diplôme), Hunters Johor (5 ans).
