@@ -49,3 +49,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (9)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb Allemagne/Chine/Émirats/Espagne/Italie/Suisse : 2 offres dans data/runs/20261129-2100.json (Hitachi Energy HSE Mannheim, ST Malte). Écartées : Vinci/Etavis Suisse (électrique + expérience), Arabelle génie civil, Airbus Tianjin (achats).
+
+## Passage auto 2026-11-29 (10)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 301). Civiweb Portugal/Hongrie/procédés/fabrication/Roumanie/Tunisie : 3 offres dans data/runs/20261129-2300.json (Saint-Gobain Billesholm en tête). Écartées : Segitec Tunis (automatisme/SCADA), Allio (outillages, expérience), Upergy (expire 29/11).
