@@ -55,3 +55,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (11)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 301). Civiweb Tchéquie/Suède/logistique/Belgique/développement/mécanique : 4 offres dans data/runs/20261129-2330.json (Saint-Gobain Billesholm qualité en tête). Écartées : Fortil Liège (expérience lean/logistique), Extia/Acaly/EFE Bruxelles, Faurecia achats.
+
+## Passage auto 2026-11-29 (12)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (non testées, bloquées aux passages précédents). Civiweb matériaux/énergie/sécurité : 0 offre dans data/runs/20261129-2359.json. Écartées : Hitachi Energy Codrongianos (italien courant obligatoire), Extia/EFE/Fratech/Fortil (conseil, déjà vues), SII Amsterdam, Elsys.
