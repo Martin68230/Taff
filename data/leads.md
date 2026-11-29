@@ -112,3 +112,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (30)
 - Pistes Safran (403)/JobTeaser Valeo (404)/myjob.mu : non lues. WebSearch Asie du Sud-Est et VIE Australie/NZ/Mexique : 0 offre (data/runs/20261129-2500.json). Hôtes bloqués : builtin.com, www.bayt.com. Écartées : Vinci NZ/Australie (génie civil), Sterimed (404).
+
+## Passage auto 2026-11-30 (31)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb singapour/indonésie/pérou/canada : 0 offre (data/runs/20261130-1100.json). Écartées : Quanteam Luxembourg/Montréal (business manager IT finance), Extia Lisbonne, Amundi Montréal, CS Group Montréal (C2 défense, logiciel), Catamania (ESN).
