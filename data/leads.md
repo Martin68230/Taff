@@ -58,3 +58,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (12)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (non testées, bloquées aux passages précédents). Civiweb matériaux/énergie/sécurité : 0 offre dans data/runs/20261129-2359.json. Écartées : Hitachi Energy Codrongianos (italien courant obligatoire), Extia/EFE/Fratech/Fortil (conseil, déjà vues), SII Amsterdam, Elsys.
+
+## Passage auto 2026-11-29 (13)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 301, myjob.mu DNS). Civiweb maintenance/lean/amélioration continue : 2 offres dans data/runs/20261130-0000.json (Abylsen Madrid FAI en tête, Yego Barcelone). Écartées : Ikos NY, Extia/Acaly/EFE/Fortil (conseil, déjà vues), Cleeven Bâle (électrique), Hello Pomelo (DevOps), OPMobility Turin (RH).

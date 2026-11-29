@@ -1,0 +1,53 @@
+[
+ {
+  "id": "civiweb-247267",
+  "title": "VIE Ingénieur Qualité FAI (First Article Inspection, programmes Airbus)",
+  "company": "Abylsen Sigma",
+  "country": "Espagne",
+  "city": "Madrid",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247267",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32266.32,
+  "salaryMax": 32266.32,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2688.86 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-23",
+  "score": 55,
+  "scoreWhy": "Qualité fournisseurs/FAI aéronautique, Bac+3 minimum, première expérience seulement appréciée (accessible en jeune diplômé); anglais professionnel (TOEIC 905), espagnol un plus; 2688.86 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); expire 2026-12-23; cabinet de conseil, mission chez Airbus",
+  "missing": [
+   "démarrage avant juin 2027",
+   "expérience qualité produit/FAI (appréciée)",
+   "EN9102 / aéronautique (atout)",
+   "espagnol (atout)"
+  ]
+ },
+ {
+  "id": "civiweb-247728",
+  "title": "VIE Ingénieur Mobilité Électrique (Vehicle Development)",
+  "company": "Yego Urban Mobility France",
+  "country": "Espagne",
+  "city": "Barcelone",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247728",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 32266.32,
+  "salaryMax": 32266.32,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2688.86 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-24",
+  "score": 40,
+  "scoreWhy": "Développement/fiabilité de véhicules électriques, gestion de projets techniques, amélioration des processus de maintenance; profil électronique/mécatronique/embarqué demandé (écart avec mécanique/smart manufacturing), bases CAN/BMS/ESC attendues; anglais avancé OK, français courant; 2688.86 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); permis B obligatoire; expire 2026-12-24",
+  "missing": [
+   "démarrage avant juin 2027",
+   "électronique/mécatronique/embarqué (CAN, BMS, ESC, GNSS)",
+   "première expérience industrielle",
+   "espagnol (atout)",
+   "permis B (à vérifier)"
+  ]
+ }
+]
