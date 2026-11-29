@@ -88,3 +88,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (22)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb validation process/outillage/kaizen/panama/uruguay/5S : 1 offre dans data/runs/20261130-0700.json (Astek Bruxelles qualité). Écartées : Extia Bruxelles process GMP (2-8 ans), Alten supply chain Bruxelles (1 an, hors ingénierie), CNH Turin (sales ops), STMicro Noida (CAD), Fratech HVAC, dev/IT, commerciaux.
+
+## Passage auto 2026-11-29 (23)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb hong kong/bolivie/paraguay/kazakhstan/responsable production/chef de projet/soudure : 0 offre (data/runs/20261129-2230.json). Écartées : Baxter Braine-l'Alleud (R&D, déjà vue), Durrenberg Bruxelles (BTS), Hewa Maurice (chiffrage), Extia/EFE/Acaly/Wipro (déjà vues).
