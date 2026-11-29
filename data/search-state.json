@@ -192,7 +192,47 @@
   {
    "source": "civiweb",
    "query": "chaudronnerie"
+  },
+  {
+   "source": "civiweb",
+   "query": "allemagne"
+  },
+  {
+   "source": "civiweb",
+   "query": "chine"
+  },
+  {
+   "source": "civiweb",
+   "query": "émirats"
+  },
+  {
+   "source": "civiweb",
+   "query": "afrique du sud"
+  },
+  {
+   "source": "civiweb",
+   "query": "espagne"
+  },
+  {
+   "source": "civiweb",
+   "query": "italie"
+  },
+  {
+   "source": "civiweb",
+   "query": "turquie"
+  },
+  {
+   "source": "civiweb",
+   "query": "suisse"
+  },
+  {
+   "source": "civiweb",
+   "query": "production"
+  },
+  {
+   "source": "civiweb",
+   "query": "ingénieur qualité"
   }
  ],
- "notes": "Hôtes bloqués: www.safran-group.com, www.linkedin.com, sg.indeed.com, www.indeed.com, myjob.mu, careers.valeo.com; jobteaser pistes Valeo 404. update_environment indisponible. Passage 2: Civiweb OK (Chromium). www.civiweb.com 301, myjob.mu DNS, au/mx.indeed.com DNS, br.indeed.com 403; update_environment non disponible. Cartes Civiweb: écartées Extia Bruxelles process (2-8 ans) et maintenance (expérience significative), Ikos CBTC New York (2 ans rail), Egis Brisbane (business), Bouygues HK OT network (1-3 ans réseaux), contrôleurs de gestion. Passage 3: Civiweb OK. safran-group.com 403, jobteaser 404 (pistes Forvia), myjob.mu et careers.valeo.com DNS, linkedin 429, sg.indeed.com 403, welcometothejungle 403; iagora accessible mais page Mexique 404. update_environment indisponible: demande d'ajout d'hôtes non faite. Écartées: Extia Bruxelles (conception méca, process 2-8 ans, dessinateur), Airbus Mexico achats, Sanofi marketing, DevOps/IT, Numberly, Friedlander finance. Passage 4: Civiweb OK (Chromium, pages publiques). Zones Asie du Sud-Est, Amérique du Sud, Océanie, Maurice parcourues. Écartées: Artelia Hô Chi Minh (2 ans exigés), Bouygues Adélaïde site engineers (expérience chantier), Marinelec/Yellowscan (technico-commercial), Carrefour/Servier/finance Amérique du Sud (hors ingénierie), Acaly Bruxelles (3-4 ans). Déjà connues: ST Ang Mo Kio, Sumitomo Singapour, Serap Inde, Nereides. Hôtes non testés cette fois (pistes Safran/JobTeaser/myjob.mu/iagora déjà notées bloquées); update_environment non disponible. Passage 5: Civiweb OK (Chromium). Requêtes projets industriels/Canada/États-Unis/ingénieur/Amérique du Nord/ingénieur soudage/Mexique : 2 offres Nexans Cincinnati ajoutées. Écartées: Quanteam/Catamania/Amundi Montréal (IT/finance), RATP Dev Requirements Engineer (systèmes ferroviaires), CS Group Montréal (défense/gestion), Numberly, Grands Moulins Mexico (commercial), Faurecia Puebla acheteur, Extia Bruxelles (déjà écartées), Ikos NY, DevOps/IA. Pistes Safran/JobTeaser/myjob.mu/iagora non retestées (bloquées aux passages 1-4); update_environment non disponible. Passage 6: Civiweb OK. Safran 403, sg.indeed 403, linkedin 403 (proxy); jobteaser 301; update_environment indisponible, demande non faite. 2 offres (Alstef Auckland, Wheelabrator Changzhou). Écartées: Extia Bruxelles mécanique, Acaly qualité (déjà), SII Amsterdam, Fortil Bruxelles, Segitec Tunis, Ascent Hambourg (non lues), contrôle de gestion, Hello Pomelo. Passage 7: Civiweb OK. Requêtes inde/japon/corée/pologne/maroc/taïwan; pérou et nouvelle-zélande sans résultat. 5 offres ajoutées (Hutchinson Lodz, Defta Tanger, Grid Solutions Séoul, Sumitomo Taichung, Lynxeo Mohammedia). Écartées: Airbus Tianjin achats, SII Bangalore (chef de projet IT), Dunasys (technico-commercial), Biolandes Japon (commercial), Sanofi/Engie/Egis (déjà vus ou hors ingénierie), Infotel, Nicomatic, Imed, HRBP. Pistes Safran/JobTeaser/myjob.mu/iagora non retestées; aucun nouvel hôte testé; update_environment indisponible, demande non faite. Passage 8: Civiweb OK (Chromium). Requêtes ingénieur projet/performance industrielle/bureau d'études/HSE/ingénieur essais/chaudronnerie. 2 offres ajoutées (MCI SmartPack Roumanie, DPS Shipyard Gabon). Écartées: Extia Bruxelles (génie civil/BIM/process GMP/maintenance, déjà écartées), Ikos NY, Julbo Roumanie (contrôle de gestion), Wipro Lauak Setubal (qualité projet: portugais courant exigé; métrologie Bac+2), Cleeven Bâle/Stockholm et Elsys Bruxelles (électrique/PCB), SII Amsterdam, CS Group, postes MEAE Bénin/Égypte (communication/coopération). Pistes Safran/JobTeaser/myjob.mu/iagora non retestées; update_environment indisponible, demande non faite."
+ "notes": "Hôtes bloqués: www.safran-group.com, www.linkedin.com, sg.indeed.com, www.indeed.com, myjob.mu, careers.valeo.com; jobteaser pistes Valeo 404. update_environment indisponible. Passage 2: Civiweb OK (Chromium). www.civiweb.com 301, myjob.mu DNS, au/mx.indeed.com DNS, br.indeed.com 403; update_environment non disponible. Cartes Civiweb: écartées Extia Bruxelles process (2-8 ans) et maintenance (expérience significative), Ikos CBTC New York (2 ans rail), Egis Brisbane (business), Bouygues HK OT network (1-3 ans réseaux), contrôleurs de gestion. Passage 3: Civiweb OK. safran-group.com 403, jobteaser 404 (pistes Forvia), myjob.mu et careers.valeo.com DNS, linkedin 429, sg.indeed.com 403, welcometothejungle 403; iagora accessible mais page Mexique 404. update_environment indisponible: demande d'ajout d'hôtes non faite. Écartées: Extia Bruxelles (conception méca, process 2-8 ans, dessinateur), Airbus Mexico achats, Sanofi marketing, DevOps/IT, Numberly, Friedlander finance. Passage 4: Civiweb OK (Chromium, pages publiques). Zones Asie du Sud-Est, Amérique du Sud, Océanie, Maurice parcourues. Écartées: Artelia Hô Chi Minh (2 ans exigés), Bouygues Adélaïde site engineers (expérience chantier), Marinelec/Yellowscan (technico-commercial), Carrefour/Servier/finance Amérique du Sud (hors ingénierie), Acaly Bruxelles (3-4 ans). Déjà connues: ST Ang Mo Kio, Sumitomo Singapour, Serap Inde, Nereides. Hôtes non testés cette fois (pistes Safran/JobTeaser/myjob.mu/iagora déjà notées bloquées); update_environment non disponible. Passage 5: Civiweb OK (Chromium). Requêtes projets industriels/Canada/États-Unis/ingénieur/Amérique du Nord/ingénieur soudage/Mexique : 2 offres Nexans Cincinnati ajoutées. Écartées: Quanteam/Catamania/Amundi Montréal (IT/finance), RATP Dev Requirements Engineer (systèmes ferroviaires), CS Group Montréal (défense/gestion), Numberly, Grands Moulins Mexico (commercial), Faurecia Puebla acheteur, Extia Bruxelles (déjà écartées), Ikos NY, DevOps/IA. Pistes Safran/JobTeaser/myjob.mu/iagora non retestées (bloquées aux passages 1-4); update_environment non disponible. Passage 6: Civiweb OK. Safran 403, sg.indeed 403, linkedin 403 (proxy); jobteaser 301; update_environment indisponible, demande non faite. 2 offres (Alstef Auckland, Wheelabrator Changzhou). Écartées: Extia Bruxelles mécanique, Acaly qualité (déjà), SII Amsterdam, Fortil Bruxelles, Segitec Tunis, Ascent Hambourg (non lues), contrôle de gestion, Hello Pomelo. Passage 7: Civiweb OK. Requêtes inde/japon/corée/pologne/maroc/taïwan; pérou et nouvelle-zélande sans résultat. 5 offres ajoutées (Hutchinson Lodz, Defta Tanger, Grid Solutions Séoul, Sumitomo Taichung, Lynxeo Mohammedia). Écartées: Airbus Tianjin achats, SII Bangalore (chef de projet IT), Dunasys (technico-commercial), Biolandes Japon (commercial), Sanofi/Engie/Egis (déjà vus ou hors ingénierie), Infotel, Nicomatic, Imed, HRBP. Pistes Safran/JobTeaser/myjob.mu/iagora non retestées; aucun nouvel hôte testé; update_environment indisponible, demande non faite. Passage 8: Civiweb OK (Chromium). Requêtes ingénieur projet/performance industrielle/bureau d'études/HSE/ingénieur essais/chaudronnerie. 2 offres ajoutées (MCI SmartPack Roumanie, DPS Shipyard Gabon). Écartées: Extia Bruxelles (génie civil/BIM/process GMP/maintenance, déjà écartées), Ikos NY, Julbo Roumanie (contrôle de gestion), Wipro Lauak Setubal (qualité projet: portugais courant exigé; métrologie Bac+2), Cleeven Bâle/Stockholm et Elsys Bruxelles (électrique/PCB), SII Amsterdam, CS Group, postes MEAE Bénin/Égypte (communication/coopération). Pistes Safran/JobTeaser/myjob.mu/iagora non retestées; update_environment indisponible, demande non faite. Passage 9: Civiweb OK (Chromium). Requêtes allemagne/chine/émirats/afrique du sud/espagne/italie/turquie/suisse/production/ingénieur qualité (royaume-uni, turquie sans résultat). 2 offres ajoutées (Hitachi Energy HSE Mannheim, ST Malte TES). Écartées: Vinci/Etavis Suisse (diplôme électrique + expérience projets), Arabelle génie civil, Coengi/Extia/Acaly/Fratech Bruxelles-Barcelone (conseil, expérience, déjà écartées), Airbus Tianjin achats, commerciaux/finance/IT/juridique. Pistes Safran/JobTeaser/myjob.mu/iagora non retestées; aucun nouvel hôte bloqué; update_environment indisponible, demande non faite."
 }

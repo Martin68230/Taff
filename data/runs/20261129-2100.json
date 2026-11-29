@@ -1,0 +1,50 @@
+[
+ {
+  "id": "civiweb-248698",
+  "title": "VIE Coordinateur HSE site junior (chantier transport d'énergie)",
+  "company": "Hitachi Energy France",
+  "country": "Allemagne",
+  "city": "Mannheim",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248698",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 36331.56,
+  "salaryMax": 36331.56,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3027.63 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-25",
+  "score": 52,
+  "scoreWhy": "Junior accepté, diplôme ingénierie OK, première expérience HSE seulement un atout; 3027.63 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); présence 5j/5 sur chantier; énergie mais HSE, hors cœur méthodes/soudage; expire 2026-12 (à vérifier)",
+  "missing": [
+   "démarrage avant juin 2027",
+   "expérience HSE",
+   "anglais/allemand sur site à confirmer"
+  ]
+ },
+ {
+  "id": "civiweb-248645",
+  "title": "VIE Ingénieur TES/produit en microélectronique",
+  "company": "STMicroelectronics (Grenoble 2)",
+  "country": "Malte",
+  "city": "Kirkop",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248645",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 26702.4,
+  "salaryMax": 26702.4,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2225.2 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-23",
+  "score": 48,
+  "scoreWhy": "Ingénieur Bac+5, industrialisation de tests en production (ATE), analyse statistique; exige C++ et Linux, électronique/instrumentation (hors mécanique/soudage); 2225.2 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027; expire 23/12/2026; anglais requis",
+  "missing": [
+   "démarrage avant juin 2027",
+   "C++/Linux",
+   "électronique/instrumentation"
+  ]
+ }
+]
