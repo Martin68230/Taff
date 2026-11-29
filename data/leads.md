@@ -67,3 +67,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (15)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 404, myjob.mu DNS). Civiweb assemblage/hydrogène/supply chain : 2 offres dans data/runs/20261130-0100.json (ST Agrate planification, Zodiac Milpro Rosas). Écartées : SII Amsterdam (conception), Infinite Orbits x3 (système spatial), Scalian Montréal (PMO), Acaly/Fortil (conseil, déjà vues).
+
+## Passage auto 2026-11-30 (16)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 404). Civiweb robotique/agroalimentaire/métallurgie/automobile/ferroviaire/chantier/packaging : 0 offre (data/runs/20261130-0200.json). Écartées : NGen Liège (CATIA, expérience), Moongy CNC Liège (déjà vu), HVAC Bruxelles, commerciaux, génie civil, R&D.
