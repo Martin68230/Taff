@@ -94,3 +94,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (24)
 - Pistes Safran (403)/JobTeaser (404)/myjob.mu (DNS)/iagora (200, non relue) : non lues. Civiweb Finlande/Danemark : 1 offre dans data/runs/20261129-1621.json (Saint-Gobain Vamdrup maintenance 4.0, démarrage mars 2027). Écartées : assistant attaché douanier La Haye, Makeen Nairobi (sales).
+
+## Passage auto 2026-11-29 (25)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb norvège/grèce/méthodes/manufacturing/operations/contrôle/continuous improvement : 0 offre (data/runs/20261129-1725.json). Écartées : Ceva Verona (3 ans capex), Ayes Bruxelles (1-5 ans, conseil), Hitachi Codrongianos (déjà vue), commerciaux/finance.
