@@ -109,3 +109,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (29)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb batterie/semi-conducteurs/cosmétique/chimie/électronique : 0 offre (data/runs/20261130-1000.json). Civiweb saturé.
+
+## Passage auto 2026-11-29 (30)
+- Pistes Safran (403)/JobTeaser Valeo (404)/myjob.mu : non lues. WebSearch Asie du Sud-Est et VIE Australie/NZ/Mexique : 0 offre (data/runs/20261129-2500.json). Hôtes bloqués : builtin.com, www.bayt.com. Écartées : Vinci NZ/Australie (génie civil), Sterimed (404).
