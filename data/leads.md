@@ -85,3 +85,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (21)
 - Pistes Safran (403)/JobTeaser (404)/myjob.mu (DNS)/iagora (200, non relue) : non lues. Civiweb irlande/autriche/gestion de production : 1 offre dans data/runs/20261130-0600.json (BGI Pointe-Noire S&OP). Écartées : Adiwatt Gütersloh (allemand, expérience), commerciaux, contrôle de gestion, IT.
+
+## Passage auto 2026-11-30 (22)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb validation process/outillage/kaizen/panama/uruguay/5S : 1 offre dans data/runs/20261130-0700.json (Astek Bruxelles qualité). Écartées : Extia Bruxelles process GMP (2-8 ans), Alten supply chain Bruxelles (1 an, hors ingénierie), CNH Turin (sales ops), STMicro Noida (CAD), Fratech HVAC, dev/IT, commerciaux.
