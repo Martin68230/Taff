@@ -64,3 +64,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (14)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (non testées, bloquées aux passages précédents). Civiweb fonderie/usinage/plasturgie : 1 offre dans data/runs/20261129-0623.json (Stellagroup Burtenbach en tête). Écartées : Cronite (RH), Twyce Montréal (CNC, expérience), Moongy Liège (conseil), Hutchinson Rivoli (1-3 ans).
+
+## Passage auto 2026-11-30 (15)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (Safran 403, JobTeaser 404, myjob.mu DNS). Civiweb assemblage/hydrogène/supply chain : 2 offres dans data/runs/20261130-0100.json (ST Agrate planification, Zodiac Milpro Rosas). Écartées : SII Amsterdam (conception), Infinite Orbits x3 (système spatial), Scalian Montréal (PMO), Acaly/Fortil (conseil, déjà vues).
