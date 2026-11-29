@@ -1,0 +1,50 @@
+[
+ {
+  "id": "civiweb-248454",
+  "title": "VIE États-Unis - Ingénieur Excellence Opérationnelle et Industrialisation (Orano Med ATLab)",
+  "company": "Orano Mining",
+  "country": "États-Unis",
+  "city": "Brownsburg (Indiana)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248454",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 41160.84,
+  "salaryMax": 41160.84,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3430.07 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-18",
+  "score": 72,
+  "scoreWhy": "Industrialisation, lean/Kaizen, amélioration continue, KPI (OTIF), site de production, école d'ingénieur génie industriel/mécanique; première expérience = stage ou apprentissage accepté (alternance Hager compte); anglais courant (TOEIC 905); 3430.07 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); expire 2026-12-18",
+  "missing": [
+   "démarrage avant juin 2027",
+   "Power BI (un plus)",
+   "projets d'industrialisation (atout)"
+  ]
+ },
+ {
+  "id": "civiweb-247999",
+  "title": "VIE Canada - Ingénieur Excellence Opérationnelle (McClean Lake)",
+  "company": "Orano Mining",
+  "country": "Canada",
+  "city": "McClean Lake (Saskatchewan)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247999",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 39188.88,
+  "salaryMax": 39188.88,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 3265.74 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-09",
+  "score": 58,
+  "scoreWhy": "Outils d'excellence opérationnelle (5S, KPI, management visuel), école d'ingénieur production, aucune expérience chiffrée exigée; site minier isolé en rotation 14 jours/14 jours; 3265.74 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); expire 2026-12-09; MVP/L6S/TPM cités comme connaissances",
+  "missing": [
+   "démarrage avant juin 2027",
+   "Lean Six Sigma / TPM (à vérifier)",
+   "rotation 14/14 en site isolé"
+  ]
+ }
+]
