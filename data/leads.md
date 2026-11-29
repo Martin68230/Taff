@@ -43,3 +43,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (7)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb Inde/Japon/Corée/Pologne/Maroc/Taïwan : 5 offres dans data/runs/20261129-1200.json (Hutchinson Lodz en tête). Écartées : Airbus Tianjin (achats), SII Bangalore (IT), Dunasys (commercial), Biolandes Japon (commercial).
+
+## Passage auto 2026-11-29 (8)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb projet/performance industrielle/HSE/essais/chaudronnerie : 2 offres dans data/runs/20261129-1800.json (MCI SmartPack Roumanie, DPS Gabon). Écartées : Julbo (contrôle de gestion), Wipro Lauak Setubal (portugais courant / métrologie Bac+2), Cleeven et Elsys (électrique/PCB), Extia (déjà écartées).

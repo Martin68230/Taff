@@ -1,0 +1,50 @@
+[
+ {
+  "id": "civiweb-247708",
+  "title": "VIE Modernisation industrielle (planification, méthodes, qualité, ERP Odoo)",
+  "company": "MCI SmartPack (via EFE International)",
+  "country": "Roumanie",
+  "city": "Mioveni",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247708",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 27846.24,
+  "salaryMax": 27846.24,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2320.52 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-25",
+  "score": 64,
+  "scoreWhy": "Jeune diplômé génie industriel accepté, débutant accepté; planification, nomenclatures, flux/organisation des postes, maintenance préventive, plan de contrôle, ERP Odoo; 2320.52 EUR/mois, 12 mois; début 1er février 2027 = AVANT juin 2027 (préavis alternance); expire 25/12/2026; français courant, anglais professionnel; PME emballage bois (peu proche du soudage)",
+  "missing": [
+   "démarrage avant juin 2027",
+   "ERP Odoo à confirmer",
+   "outils lean à confirmer"
+  ]
+ },
+ {
+  "id": "civiweb-248419",
+  "title": "VIE Chargé d'opérations navales (réparation navale, maintenance, HSE/qualité)",
+  "company": "DPS Shipyard (Africa Global Logistics)",
+  "country": "Gabon",
+  "city": "Port-Gentil",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248419",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 31223.4,
+  "salaryMax": 31223.4,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2601.95 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-20",
+  "score": 48,
+  "scoreWhy": "Suivi de travaux (mécanique, chaudronnerie, tuyauterie), ITP, HSE, reporting; Bac+2 à Bac+5 mécanique/maintenance, expérience chantier naval appréciée mais non exigée; 2601.95 EUR/mois, 12 mois; début 1er mars 2027 = AVANT juin 2027; expire 20/12/2026; secteur naval, hors cible Asie/Amérique",
+  "missing": [
+   "démarrage avant juin 2027",
+   "expérience chantier naval/maintenance",
+   "ITP/HSE à confirmer"
+  ]
+ }
+]
