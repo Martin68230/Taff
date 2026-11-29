@@ -91,3 +91,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (23)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb hong kong/bolivie/paraguay/kazakhstan/responsable production/chef de projet/soudure : 0 offre (data/runs/20261129-2230.json). Écartées : Baxter Braine-l'Alleud (R&D, déjà vue), Durrenberg Bruxelles (BTS), Hewa Maurice (chiffrage), Extia/EFE/Acaly/Wipro (déjà vues).
+
+## Passage auto 2026-11-29 (24)
+- Pistes Safran (403)/JobTeaser (404)/myjob.mu (DNS)/iagora (200, non relue) : non lues. Civiweb Finlande/Danemark : 1 offre dans data/runs/20261129-1621.json (Saint-Gobain Vamdrup maintenance 4.0, démarrage mars 2027). Écartées : assistant attaché douanier La Haye, Makeen Nairobi (sales).
