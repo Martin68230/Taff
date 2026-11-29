@@ -79,3 +79,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (19)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb fiabilité/qualité fournisseur/ingénieur système/gestion de projet industriel : 3 offres dans data/runs/20261130-0400.json (Mecachrome Fouchana en tête, Amaris Liège ×2). Écartées : Kuhn Brodhead (12 mois d'expérience conception), ABMI Montréal (planning), Gardner Pologne (digital), Ikos/CS Group/RATP (déjà vues).
+
+## Passage auto 2026-11-30 (20)
+- Pistes Safran (403)/JobTeaser (404)/myjob.mu (DNS)/iagora (200, non relue) : non lues. Civiweb mise en service/ordonnancement/thermique : 0 offre (data/runs/20261130-0500.json). Écartées : Diehl Metering Bogota (espagnol C1/C2, réseaux), Egis Brazzaville (SI routier), CIC Luxembourg (banque), HVAC Bruxelles, DevOps.
