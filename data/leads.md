@@ -76,3 +76,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-29 (18)
 - Pistes Safran (403)/myjob.mu (DNS) : non lues; JobTeaser/iagora répondent 200 mais pistes non relues. Civiweb excellence opérationnelle/industriel/Orano : 2 offres dans data/runs/20261129-2400.json (Orano Brownsburg en tête). Écartées : Extia/Acaly/EFE/Cleeven/CS Group (conseil, déjà vues), Orano géosciences (hors périmètre).
+
+## Passage auto 2026-11-30 (19)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents, non retestées). Civiweb fiabilité/qualité fournisseur/ingénieur système/gestion de projet industriel : 3 offres dans data/runs/20261130-0400.json (Mecachrome Fouchana en tête, Amaris Liège ×2). Écartées : Kuhn Brodhead (12 mois d'expérience conception), ABMI Montréal (planning), Gardner Pologne (digital), Ikos/CS Group/RATP (déjà vues).

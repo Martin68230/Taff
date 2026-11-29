@@ -1,0 +1,74 @@
+[
+ {
+  "id": "civiweb-248637",
+  "title": "VIE Belgique - Process Engineer",
+  "company": "Amaris France SAS (conseil)",
+  "country": "Belgique",
+  "city": "Liège",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248637",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 35742.36,
+  "salaryMax": 35742.36,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2978.53 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-23",
+  "score": 52,
+  "scoreWhy": "Études et optimisation de procédés, méthodes, gammes, KPI, amélioration continue : cœur du profil; Master génie mécanique/industriel, première expérience ou expérience académique (alternance Hager compte); anglais et français. ATTENTION démarrage 1er février 2027, avant juin 2027 (préavis d'alternance à voir), 24 mois, société de conseil, expiration 23/12/2026. Indemnité 2978.53 EUR/mois.",
+  "missing": [
+   "démarrage février 2027 (avant juin)",
+   "client final non précisé (conseil)"
+  ]
+ },
+ {
+  "id": "civiweb-248446",
+  "title": "VIE Belgique - Maintenance Engineer",
+  "company": "Amaris France SAS (conseil)",
+  "country": "Belgique",
+  "city": "Liège",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248446",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 35742.36,
+  "salaryMax": 35742.36,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 2978.53 EUR (barème, non contractuelle), 24 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-23",
+  "score": 45,
+  "scoreWhy": "Maintenance préventive/corrective, fiabilité, KPI; Master génie industriel/mécanique, première expérience significative en environnement industriel demandée (alternance à valoriser mais maintenance non confirmée). Démarrage 1er février 2027 (avant juin), 24 mois, conseil, expiration 23/12/2026. Indemnité 2978.53 EUR/mois.",
+  "missing": [
+   "démarrage février 2027 (avant juin)",
+   "expérience maintenance à confirmer",
+   "client final non précisé"
+  ]
+ },
+ {
+  "id": "civiweb-248578",
+  "title": "VIE Tunisie - Ingénieur Performance Qualité",
+  "company": "Mecachrome France",
+  "country": "Tunisie",
+  "city": "Fouchana",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248578",
+  "source": "Civiweb / Business France",
+  "type": "VIE",
+  "salaryMin": 20921.52,
+  "salaryMax": 20921.52,
+  "currency": "EUR",
+  "benefits": "Indemnité VIE mensuelle 1743.46 EUR (barème, non contractuelle), 12 mois",
+  "remote": "no",
+  "lang": "fr",
+  "postedAt": "2026-11-23",
+  "score": 55,
+  "scoreWhy": "Qualité et amélioration continue en usine de mécanique de haute précision (5S, QRQC, 8D, audits, ERP, KPI); Bac+5 qualité/production/ingénierie, pas d'expérience chiffrée exigée. QRQC et 8D à vérifier avant d'être affirmés. Démarrage 1er février 2027 (avant juin), 12 mois, indemnité modeste 1743.46 EUR/mois (Tunisie), hors zones prioritaires.",
+  "missing": [
+   "démarrage février 2027 (avant juin)",
+   "QRQC/8D à confirmer",
+   "ERP qualité",
+   "PowerBI (plus)"
+  ]
+ }
+]
