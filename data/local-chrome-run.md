@@ -14,3 +14,6 @@ Lis CLAUDE.md et data/profile.json. Offres d'ingénieur (process, méthodes, ind
 
 ## Sortie
 Un fichier data/runs-local/AAAAMMJJ-HHMM.json (même schéma que data/offers.json : id, title, company, country, city, url, source, type, salaryMin, salaryMax annuels, currency, benefits, remote, lang, postedAt, score 0-100, scoreWhy, missing[]), seulement avec des offres dont la page a été lue. Salaire absent = 0. Commit et push sur la branche claude/taff-local. Compte rendu de 5 lignes dont les blocages rencontrés.
+
+## Variante validée le 2026-11-30 : navigateur interne de l'application
+Si l'extension Claude in Chrome n'est pas utilisée, le passage marche dans le navigateur interne de l'application de bureau : l'utilisateur se connecte lui-même à LinkedIn (jamais d'identifiants tapés par l'agent). La recherche LinkedIn ignore le lieu texte : utiliser le geoId (voir data/blocked-sites.md). Indeed affiche une vérification Cloudflare : ne pas insister.
