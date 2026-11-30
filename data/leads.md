@@ -115,3 +115,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (31)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb singapour/indonésie/pérou/canada : 0 offre (data/runs/20261130-1100.json). Écartées : Quanteam Luxembourg/Montréal (business manager IT finance), Extia Lisbonne, Amundi Montréal, CS Group Montréal (C2 défense, logiciel), Catamania (ESN).
+
+## Passage auto 2026-11-30 (12h)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non lues (bloquées ou 410). 0 offre nouvelle.
