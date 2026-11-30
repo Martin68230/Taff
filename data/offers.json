@@ -2682,5 +2682,78 @@
    "FMEA (à vérifier)"
   ],
   "status": "new"
+ },
+ {
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-10-27",
+  "missing": [
+   "automatisme/électrique",
+   "GMP/IQ-OQ-PQ",
+   "gestion de projet d'ingénierie"
+  ],
+  "benefits": "",
+  "type": "CDD",
+  "source": "Indeed",
+  "status": "new",
+  "id": "indeed-vantive-sg",
+  "title": "Process Engineer (contrat 1 an, jeunes diplômés bienvenus)",
+  "company": "Vantive",
+  "country": "Singapour",
+  "city": "Singapour",
+  "url": "https://to.indeed.com/aanhlpk7l8ck",
+  "score": 68,
+  "scoreWhy": "Diplôme en mécanique ou mécatronique, jeunes diplômés bienvenus malgré '3 ans' dans le texte. Dispositifs médicaux : lean (OEE), TPM, validation, CAPA, changements de procédé. Contrat de 1 an. Salaire non indiqué. Droit de travail à Singapour à vérifier."
+ },
+ {
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-11-24",
+  "missing": [
+   "SMT / PCBA",
+   "électronique"
+  ],
+  "benefits": "",
+  "type": "CDI",
+  "source": "Indeed",
+  "status": "new",
+  "id": "indeed-addplus-sg",
+  "title": "Production Engineer (jeunes diplômés bienvenus)",
+  "company": "Add-Plus Electronic",
+  "country": "Singapour",
+  "city": "Woodlands",
+  "url": "https://to.indeed.com/aabyhzytgv9x",
+  "score": 58,
+  "scoreWhy": "Jeunes diplômés bienvenus. Production électronique : dépannage, amélioration continue, rendement, goulots. Salaire non indiqué. Droit de travail à Singapour à vérifier."
+ },
+ {
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-11-18",
+  "missing": [
+   "génie des procédés / chimie",
+   "droit de travail à Singapour"
+  ],
+  "benefits": "",
+  "type": "CDI",
+  "source": "Indeed",
+  "status": "new",
+  "id": "indeed-jacobs-grad-sg",
+  "title": "Graduate Process Engineer (programme diplômés 2027)",
+  "company": "Jacobs",
+  "country": "Singapour",
+  "city": "Singapour",
+  "url": "https://to.indeed.com/aadpkfydgs8l",
+  "score": 40,
+  "scoreWhy": "Programme 2027 pour diplômés (candidatures jusqu'au 28 février 2027) : calendrier compatible, hybride. Mais secteur eau, diplôme en génie des procédés, chimie ou environnement, et droit de travail à Singapour exigé."
  }
 ]
