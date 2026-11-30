@@ -186,3 +186,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (11h)
 - WebSearch VIE process Brésil/Argentine/Colombie et graduate manufacturing/soudage Australie/Singapour/Malaisie : 0 offre (data/runs/20261201-1100.json). Lesaffre Buenos Aires VIE process : expirée. Liebherr Adélaïde : page liste seulement Dubaï (service client), non retenue. Non lues : Valeo San Luis, Applied Materials Singapore, CSL/GFG/InfraBuild (démarrage début 2027, visa).
+
+## Passage auto 20261130-2224
+- Civiweb (mon-vie-via) procédés/supply chain/énergie/automatisme/projet industriel : 1 offre (data/runs/20261130-2224.json). Écartées : Marinelec Singapour (technico-commercial). Pistes Safran/JobTeaser non relues (bloquées aux passages précédents). civiweb.businessfrance.fr : tunnel refusé.
