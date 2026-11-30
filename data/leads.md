@@ -156,3 +156,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (04h)
 - WebSearch Chili/Canada/États-Unis : 0 offre (data/runs/20261201-0400.json). iagora VIE Canada 5982635 et 5719650 en 404. Safran 403, Indeed 403 : non lues.
+
+## Passage auto 2026-12-01 (05h)
+- WebSearch Asie du Sud-Est/NZ/Canada/USA : 1 offre (Envision Burlington, data/runs/20261201-0500.json). Safran Sendayan VIE industrialisation (https://www.safran-group.com/fr/offres/malaisie/sendayan/vie-industrialisation-engineer-mf-177534) : 403, non lue, probablement ancienne. Honeywell Recent Grad 2027 écartée (autorisation de travail US sans parrainage).
