@@ -165,3 +165,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (06)
 - WebSearch VIE Asie du Sud-Est + graduate Canada/Mexique : 0 offre (data/runs/20261201-0600.json). Lues et écartées : Forvia Monterrey soudage (5 ans auto exigés), Deere Monterrey, Owens Corning MLP 2027 (pourvues), iagora 6015481 (410). 404 : Forvia Thaïlande JobTeaser, Johnson Controls Apodaca, TotalEnergies Singapour. Non lues : ST Singapour qualité VIE, Safran Singapour (CDI).
+
+## Passage auto 2026-11-30 (15h)
+- WebSearch Inde/Chine soudage + Maurice/Malaisie/Mexique : 0 offre (data/runs/20261130-1530.json). EDF VIE soudage USA 403, CIDJ Nagpur 404, Unilever process engineer 404 : non lues.
