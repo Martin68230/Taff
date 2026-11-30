@@ -2,6 +2,9 @@
 
 À lancer depuis l'ordinateur de l'utilisateur, dans une session Claude Code locale (application Claude de bureau), Chrome ouvert avec l'extension Claude in Chrome connectée et l'utilisateur déjà connecté à LinkedIn et à Indeed. Dis simplement : « Fais le passage de data/local-chrome-run.md ».
 
+## Avant de commencer
+Fais d'abord `git pull origin claude/festive-meitner-67el3p` pour avoir le profil et les offres à jour (le dossier local est une copie : il ne se met pas à jour tout seul). Puis lis CLAUDE.md, data/profile.json et data/offers.json (liste des urls déjà connues).
+
 ## Règles (prioritaires)
 - Tu lis seulement. Tu ne postules à rien, n'envoies aucun message, ne modifies pas le profil, ne rejoins aucun groupe, ne télécharges rien.
 - Petit volume, rythme humain : 15 pages d'offres au maximum par passage, quelques secondes entre deux pages, jamais de boucle rapide.
