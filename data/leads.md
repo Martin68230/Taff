@@ -180,3 +180,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (09h)
 - WebSearch Hitachi Bac Ninh, VIE industrialisation ASEAN, graduate soudage Mexique/Brésil/Australie : 0 offre (data/runs/20261201-0900.json). Hitachi Energy Graduate Trainee Bac Ninh JID3-196781 : 410 (retirée), relais workopia sans date ni statut : non retenue. Rio Tinto Graduate 2027 clôturé (17/04/2026). Flex Guadalajara soudage (expérience exigée) écartée.
+
+## Passage auto 2026-12-01 (10h)
+- WebSearch Allemagne/Pays-Bas/Irlande et Taïwan/Philippines/NZ : 0 offre (data/runs/20261201-1000.json). iagora Valeo Irlande 6290928 (410), JobTeaser Essilor VIE industrialisation (404). Non lues : EDF VIE Karlstein, TE Connectivity Tanauan (niveau confirmé), Jabil Changhua.
