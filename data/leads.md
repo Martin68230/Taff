@@ -147,3 +147,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (02h, Brésil/Mexique)
 - iagora lisible. 3 offres Mexique dans data/runs/20261201-0200.json. Hôtes bloqués : join.schott.com, careers.gevernova.com, de.wizbii.com. Pistes Brésil locales non lues (portugais probable).
+
+## Passage auto 2026-11-30 (matin)
+- Lues : Applied Materials Singapour (data/runs/20261130-0945.json, score 55). Frencken retirée, Tetra Pak indisponible. Safran 403, JobTeaser 404, LinkedIn 301, Indeed 403 : non lues.
