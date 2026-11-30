@@ -153,3 +153,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (03h)
 - WebSearch Australie/Asie du Sud-Est : 1 offre (Dassault Aviation VIE Inde, CIDJ, data/runs/20261201-0300.json). Non retenues : Cement Australia (candidatures closes 27/07, droit de travail), GFG Forrestfield (expirée), Forvia Thaïlande JobTeaser (404). Pistes Safran Indonésie non lues.
+
+## Passage auto 2026-12-01 (04h)
+- WebSearch Chili/Canada/États-Unis : 0 offre (data/runs/20261201-0400.json). iagora VIE Canada 5982635 et 5719650 en 404. Safran 403, Indeed 403 : non lues.
