@@ -138,3 +138,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (23h)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb usine/engineer/Australie/Thaïlande/Brésil/Mexique : 1 offre dans data/runs/20261130-2300.json (Bouygues VSL Benavente, score 35). Écartées : Bouygues Adélaïde x4 (chantier), Transdev Parramatta (infrastructure), Ceva Verona (déjà vue).
+
+## Passage auto 2026-12-01 (00h)
+- Pistes Safran/JobTeaser/myjob.mu non relues (bloquées). Nouvelles pistes non lues : Applied Materials Singapour New College Graduate 2027 (https://jobs.appliedmaterials.com/en/job/singapore/new-college-graduate-2027/95/98783865936), Frencken TIME Singapour/Malaisie (https://builtinsingapore.com/job/graduate-manufacturing-engineer/9459376) : hôtes DNS bloqués. 0 offre (data/runs/20261201-0000.json).
