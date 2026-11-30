@@ -183,3 +183,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (10h)
 - WebSearch Allemagne/Pays-Bas/Irlande et Taïwan/Philippines/NZ : 0 offre (data/runs/20261201-1000.json). iagora Valeo Irlande 6290928 (410), JobTeaser Essilor VIE industrialisation (404). Non lues : EDF VIE Karlstein, TE Connectivity Tanauan (niveau confirmé), Jabil Changhua.
+
+## Passage auto 2026-12-01 (11h)
+- WebSearch VIE process Brésil/Argentine/Colombie et graduate manufacturing/soudage Australie/Singapour/Malaisie : 0 offre (data/runs/20261201-1100.json). Lesaffre Buenos Aires VIE process : expirée. Liebherr Adélaïde : page liste seulement Dubaï (service client), non retenue. Non lues : Valeo San Luis, Applied Materials Singapore, CSL/GFG/InfraBuild (démarrage début 2027, visa).
