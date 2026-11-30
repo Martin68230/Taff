@@ -132,3 +132,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb ingénieur (page 1) : 0 offre nouvelle (data/runs/20261130-0425.json).
 ## Passage auto 2026-11-30 (nuit)
 - Pistes Safran (403)/JobTeaser Valeo (404)/myjob.mu/iagora : non lues. Civiweb ingénieur sûreté/technologie : 0 offre (data/runs/20261130-2200.json). Écartées : CS Group Montréal FuSa (ISO 26262, 24 mois), Ayes/Akkodis (IA/data), ST Noida CAD, Parker pricing.
+
+## Passage auto 2026-11-30 (matin)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues. Civiweb mines/eau/offshore : 0 offre (data/runs/20261130-0630.json). Écartées : Hitachi Codrongianos et Technip Geoje (déjà vues), Ayes offshore structural (24 mois, conception), Africa Global Logistics Port-Gentil (opérations navales), commerciaux/IT.
