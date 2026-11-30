@@ -135,3 +135,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (matin)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues. Civiweb mines/eau/offshore : 0 offre (data/runs/20261130-0630.json). Écartées : Hitachi Codrongianos et Technip Geoje (déjà vues), Ayes offshore structural (24 mois, conception), Africa Global Logistics Port-Gentil (opérations navales), commerciaux/IT.
+
+## Passage auto 2026-11-30 (23h)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb usine/engineer/Australie/Thaïlande/Brésil/Mexique : 1 offre dans data/runs/20261130-2300.json (Bouygues VSL Benavente, score 35). Écartées : Bouygues Adélaïde x4 (chantier), Transdev Parramatta (infrastructure), Ceva Verona (déjà vue).
