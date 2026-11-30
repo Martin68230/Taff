@@ -150,3 +150,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (matin)
 - Lues : Applied Materials Singapour (data/runs/20261130-0945.json, score 55). Frencken retirée, Tetra Pak indisponible. Safran 403, JobTeaser 404, LinkedIn 301, Indeed 403 : non lues.
+
+## Passage auto 2026-12-01 (03h)
+- WebSearch Australie/Asie du Sud-Est : 1 offre (Dassault Aviation VIE Inde, CIDJ, data/runs/20261201-0300.json). Non retenues : Cement Australia (candidatures closes 27/07, droit de travail), GFG Forrestfield (expirée), Forvia Thaïlande JobTeaser (404). Pistes Safran Indonésie non lues.
