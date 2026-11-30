@@ -17,3 +17,7 @@ Les passages automatiques ne contournent aucun blocage : ils notent et passent a
 | jobs.appliedmaterials.com, builtinsingapore.com, jobs.tetrapak.com | Joignables depuis l'accès réseau complet | Oui |
 
 Pour LinkedIn et Indeed, seule la session de l'utilisateur (Claude in Chrome, sur son ordinateur) peut lire les offres.
+
+## Passage local du 2026-11-30 (navigateur interne de l'appli, Claude in Chrome non connecté)
+- LinkedIn : lisible une fois l'utilisateur connecté lui-même dans le navigateur interne (sans session : page de connexion et 429). La recherche « IA » ignore `location=` : utiliser `geoId` (Singapour 102454443, Mexique 103323778, Brésil 106057199, Malaisie 106808692, Australie 101452733).
+- sg.indeed.com : page « Security Check » Cloudflare (403) dès la première page, arrêt sans contournement.
