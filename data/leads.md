@@ -144,3 +144,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (01h)
 - Pistes non lues (hôtes bloqués) : Tetra Pak Future Talent Process Engineer Mexique (https://jobs.tetrapak.com/job/Future-Talent-Process-Engineer/100403-en_GB/, DNS, début fév 2027), Safran Industrial Engineer Lamphun Thaïlande (https://www.safran-group.com/fr/offres/thailande/lamphun/industrial-engineer-192480, 403). 0 offre (data/runs/20261201-0100.json).
+
+## Passage auto 2026-12-01 (02h, Brésil/Mexique)
+- iagora lisible. 3 offres Mexique dans data/runs/20261201-0200.json. Hôtes bloqués : join.schott.com, careers.gevernova.com, de.wizbii.com. Pistes Brésil locales non lues (portugais probable).
