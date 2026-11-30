@@ -141,3 +141,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (00h)
 - Pistes Safran/JobTeaser/myjob.mu non relues (bloquées). Nouvelles pistes non lues : Applied Materials Singapour New College Graduate 2027 (https://jobs.appliedmaterials.com/en/job/singapore/new-college-graduate-2027/95/98783865936), Frencken TIME Singapour/Malaisie (https://builtinsingapore.com/job/graduate-manufacturing-engineer/9459376) : hôtes DNS bloqués. 0 offre (data/runs/20261201-0000.json).
+
+## Passage auto 2026-12-01 (01h)
+- Pistes non lues (hôtes bloqués) : Tetra Pak Future Talent Process Engineer Mexique (https://jobs.tetrapak.com/job/Future-Talent-Process-Engineer/100403-en_GB/, DNS, début fév 2027), Safran Industrial Engineer Lamphun Thaïlande (https://www.safran-group.com/fr/offres/thailande/lamphun/industrial-engineer-192480, 403). 0 offre (data/runs/20261201-0100.json).
