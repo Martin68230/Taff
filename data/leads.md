@@ -177,3 +177,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (08h)
 - WebSearch Japon/Corée/Taïwan, Maurice/Dubaï/Arabie saoudite, Équateur/Uruguay/Costa Rica/Panama : 0 offre (data/runs/20261201-0800.json). iagora Japon 6312788, 6012480, 6024119 en 410 (Valeo Kohnan/Kumagaya). Non lue : GE Vernova Early Career Manufacturing Engineer Arabie saoudite (page indirecte).
+
+## Passage auto 2026-12-01 (09h)
+- WebSearch Hitachi Bac Ninh, VIE industrialisation ASEAN, graduate soudage Mexique/Brésil/Australie : 0 offre (data/runs/20261201-0900.json). Hitachi Energy Graduate Trainee Bac Ninh JID3-196781 : 410 (retirée), relais workopia sans date ni statut : non retenue. Rio Tinto Graduate 2027 clôturé (17/04/2026). Flex Guadalajara soudage (expérience exigée) écartée.
