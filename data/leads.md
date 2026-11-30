@@ -168,3 +168,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (15h)
 - WebSearch Inde/Chine soudage + Maurice/Malaisie/Mexique : 0 offre (data/runs/20261130-1530.json). EDF VIE soudage USA 403, CIDJ Nagpur 404, Unilever process engineer 404 : non lues.
+
+## Passage auto 2026-12-01 (07h)
+- WebSearch Pologne/Tchéquie, Asie du Sud-Est, Argentine/Colombie/Pérou : 1 offre (Forvia Grojec qualité projet, data/runs/20261201-0700.json). 410 : Forvia Pisek CI Engineer (SAP), Schneider Szczecinek (engagement-jeunes), iagora Argentine 6192724. 403 : Safran Sedziszow 182738. Non lues : Forvia Pisek lean/Launch Industrial Engineer (iagora VIE République tchèque), Valeo San Luis, Process Engineer Buenos Aires, Hitachi Energy Bac Ninh JID3-226004, GE Vernova R5025819.
