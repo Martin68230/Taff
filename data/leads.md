@@ -118,3 +118,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (12h)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non lues (bloquées ou 410). 0 offre nouvelle.
+
+## Passage auto 2026-11-30 (15h)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb Luxembourg/Madagascar/Serbie/etc. : 1 offre dans data/runs/20261130-1500.json (Denis Frères Maurice, supply chain, début mars 2027).
