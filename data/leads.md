@@ -162,3 +162,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (13h23)
 - WebSearch Pérou/Costa Rica/Pologne et Maurice/Fidji/Philippines/Indonésie : 0 offre (data/runs/20261130-1323.json). Rien de lu : seuls des agrégateurs génériques (Airbus AGGP US/UK, Formlabs MA hors zones/autorisation de travail).
+
+## Passage auto 2026-12-01 (06)
+- WebSearch VIE Asie du Sud-Est + graduate Canada/Mexique : 0 offre (data/runs/20261201-0600.json). Lues et écartées : Forvia Monterrey soudage (5 ans auto exigés), Deere Monterrey, Owens Corning MLP 2027 (pourvues), iagora 6015481 (410). 404 : Forvia Thaïlande JobTeaser, Johnson Controls Apodaca, TotalEnergies Singapour. Non lues : ST Singapour qualité VIE, Safran Singapour (CDI).
