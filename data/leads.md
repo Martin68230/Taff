@@ -159,3 +159,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (05h)
 - WebSearch Asie du Sud-Est/NZ/Canada/USA : 1 offre (Envision Burlington, data/runs/20261201-0500.json). Safran Sendayan VIE industrialisation (https://www.safran-group.com/fr/offres/malaisie/sendayan/vie-industrialisation-engineer-mf-177534) : 403, non lue, probablement ancienne. Honeywell Recent Grad 2027 écartée (autorisation de travail US sans parrainage).
+
+## Passage auto 2026-11-30 (13h23)
+- WebSearch Pérou/Costa Rica/Pologne et Maurice/Fidji/Philippines/Indonésie : 0 offre (data/runs/20261130-1323.json). Rien de lu : seuls des agrégateurs génériques (Airbus AGGP US/UK, Formlabs MA hors zones/autorisation de travail).
