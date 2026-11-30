@@ -174,3 +174,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (17h30)
 - WebSearch qualité fournisseur Chili/Brésil + graduate soudage NZ/Singapour/Canada : 0 offre (data/runs/20261130-1730.json). iagora Chili 6185905 (410), Safran Suzhou 192091 (403), JobTeaser Valeo quality VIE (404) : non lues. Non lues : Valeo San Luis, Junior Welding Engineering Technologist Mississauga.
+
+## Passage auto 2026-12-01 (08h)
+- WebSearch Japon/Corée/Taïwan, Maurice/Dubaï/Arabie saoudite, Équateur/Uruguay/Costa Rica/Panama : 0 offre (data/runs/20261201-0800.json). iagora Japon 6312788, 6012480, 6024119 en 410 (Valeo Kohnan/Kumagaya). Non lue : GE Vernova Early Career Manufacturing Engineer Arabie saoudite (page indirecte).
