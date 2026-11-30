@@ -127,3 +127,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (21h)
 - Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb tunisie/jordanie/bangladesh/sri lanka/etc. : 0 offre (data/runs/20261130-2100.json).
+
+## Passage auto 2026-11-30 (nuit)
+- Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées). Civiweb ingénieur (page 1) : 0 offre nouvelle (data/runs/20261130-0425.json).
