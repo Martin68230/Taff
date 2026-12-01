@@ -201,3 +201,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (14h)
 - WebSearch graduate Amérique du Sud et VIE Asie du Sud-Est : 0 offre (data/runs/20261201-1400.json). Tetra Pak Monte Mor (indisponible), Grünenthal Santiago (pourvue), Safran VIE Industrialisation Malaisie via wizbii (404) : non lues. Repérées non lues : Tetra Pak Santiago/Bogotá Future Talent (départ février 2027, hors fenêtre), Hatch Santiago junior process (espagnol exigé).
+
+## Passage auto 2026-12-01 (15h)
+- WebSearch Valeo San Luis, Applied Materials Singapour, VIE ASEAN : 0 offre (data/runs/20261201-1500.json). Applied Materials R2625509 (98783865936) déjà listée, page relue : aucune date de début, relocalisation non éligible. Safran VIE Industrialisation Sendayan 177534 : 403. Valeo San Luis VIE Project Engineer : contenu assurance/coordination, hors cible. matchmycv non trouvée.
