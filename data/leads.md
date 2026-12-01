@@ -255,3 +255,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (06h)
 - WebSearch VIE process Thaïlande/Philippines/Colombie, graduate manufacturing Canada/Chili/Argentine : 0 offre (data/runs/20261202-0600.json). Owens Corning MLP Scarborough 2027 : pourvue. Forvia VIE Production Pluak Daeng (JobTeaser) : 404. Non lues : Pratt & Whitney Canada rotation 2027 (mai 2027, hors manufacturing), Ausenco Chili trainee (date inconnue), Safran Lamphun (403, CDI). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (07h)
+- WebSearch VIE soudage/méthodes Australie-NZ, graduate industrial engineer Malaisie/Thaïlande : 0 offre (data/runs/20261202-0700.json). Tetra Pak Future Talent WCM Rayong : page « non disponible ». Renesas Bayan Lepas Graduate Manufacturing Engineer : expirée (et profil logiciel/PLC, 1-2 ans). Vinci/Freyssinet VIE Australie-NZ : génie civil, hors cible, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
