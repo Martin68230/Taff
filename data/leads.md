@@ -225,3 +225,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (22h)
 - WebSearch VIE Asie du Sud-Est et TotalEnergies Abu Dhabi (67738, page 404) : 0 offre (data/runs/20261201-2100.json). Repérées non lues : Safran VIE Industrialisation Malaisie (wizbii), Forvia VIE production Pluak Daeng (JobTeaser). Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-01 (23h)
+- WebSearch VIE Safran Malaisie et Forvia Pluak Daeng : 0 offre (data/runs/20261201-2200.json). Wizbii Safran VIE Industrialisation (404) et Forvia Program Controller VIE (410) : fermées. Safran Sendayan CDI industrialization engineer : 3 ans d'expérience, écartée. Forvia JobTeaser Pluak Daeng (production, process, lean VIE) : repérées, probablement de 2025, non lues. Aucune piste leads.md relue (hôtes bloqués).
