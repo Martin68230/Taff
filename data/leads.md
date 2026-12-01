@@ -210,3 +210,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (17h)
 - WebSearch Canada/Québec VIE, graduate Maurice/NZ/Philippines/Indonésie, CertainTeed : 0 offre (data/runs/20261201-1700.json). iagora Canada 5911236 (410), Saint-Gobain/CertainTeed Mississauga sur engagement-jeunes (410), Dyson Philippines (403) : non lues. NZ (Tetra Pak Hamilton, Danone Auckland) : citoyenneté/résidence exigée ; Maurice : offre clôturée mars 2026.
+
+## Passage auto 2026-12-01 (18h)
+- WebSearch VIE lean Mexique, graduate manufacturing Australie : 0 offre (data/runs/20261201-1800.json). Pistes non lues : Safran Querétaro/Chihuahua (403 connu, CDI avec expérience), Forvia Puebla / Faurecia San Luis JobTeaser (déjà bloquées), Siemens Mobility Port Melbourne (2025), Corvus Bayswater et Hastings Deering (droit de travail australien exigé).
