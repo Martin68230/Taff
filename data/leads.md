@@ -216,3 +216,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (19h)
 - WebSearch VIE Inde, graduate Philippines/Indonésie/Vietnam, VIE États-Unis : 1 offre (Dassault Falcon Jet Cabinet Shop, Little Rock, data/runs/20261201-1900.json, démarrage 28/10/2026, 1 an d'expérience). Dassault Nagpur/Rafale Inde déjà vues. Renault Chennai VIE matériaux (hors cible), Safran Vichy transfert Inde (403 connu), offres Philippines/Vietnam locales (1-2 ans) non retenues. Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-01 (20h)
+- WebSearch VIE soudage Corée/Japon/Taïwan, graduate Chili/Colombie/Argentine/Pérou, VIE énergie/maintenance Amérique du Sud : 0 offre. TotalEnergies VIE Planification et Performance Argentine (68928) et Laborintos Factory Automation Santiago : 404, non lues. Repérées non lues : Airbus Santiago graduate, Bechtel Santiago 2027 University Hire (civil, départ janvier 2027), EDF VIE soudage (pays non précisé), Technip Energies VIE Piping Inspector Corée (hors cible).
