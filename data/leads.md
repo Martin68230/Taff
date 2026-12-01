@@ -252,3 +252,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (05h)
 - Civiweb par entreprise (michelin, schneider, air liquide, alstom, valeo, forvia) : 1 offre (data/runs/20261202-0500.json : Valeo Kumagaya, démarrage avril 2027). Écartées : Palamatic, SII, EFE/Cleeven, Sanofi Francfort, Argeville, Alstom (analyste/achats/PMO/télécom), Valeo achats. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (06h)
+- WebSearch VIE process Thaïlande/Philippines/Colombie, graduate manufacturing Canada/Chili/Argentine : 0 offre (data/runs/20261202-0600.json). Owens Corning MLP Scarborough 2027 : pourvue. Forvia VIE Production Pluak Daeng (JobTeaser) : 404. Non lues : Pratt & Whitney Canada rotation 2027 (mai 2027, hors manufacturing), Ausenco Chili trainee (date inconnue), Safran Lamphun (403, CDI). Aucune piste leads.md relue (hôtes bloqués inchangés).
