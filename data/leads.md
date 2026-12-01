@@ -237,3 +237,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (01h)
 - WebSearch Argentine/Chili, Nouvelle-Zélande/Perth, Maurice/Thaïlande : 0 offre (data/runs/20261202-0100.json). Eramet Salta VIE Mechanical Engineer (pourvue), Alstom Santiago Trackwork VIE (fermée, oct. 2025), Hager La Roca VIE Industrialization et Monadelphous Perth (404) : non lues. Dobbie Auckland (bureau d'études, droit de travail NZ exigé) écartée. Repérées non lues : AMIO Maurice VIE ingénieur procédés (date inconnue), Forvia Pluak Daeng. Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-01 (15h30)
+- WebSearch Malaisie/Singapour, graduate Singapour/Australie, VIE qualité Mexique/Brésil : 0 offre nouvelle (run vide). Valeo APU Quality VIE (engagement-jeunes, 410) et Lesaffre Toluca (retirée, départ juillet 2026, 2 ans d'expérience) : fermées. Applied Materials Singapour NCG 2027 : déjà dans offers.json. Repérées non lues : KBR Graduate Mechanical Engineer 2027 (Australie), GFG Laverton (droit de travail AU probable). Aucune piste leads.md relue (hôtes bloqués).
