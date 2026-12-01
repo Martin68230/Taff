@@ -249,3 +249,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (04h)
 - Civiweb « ingénieur exploitation », « chef de projet industriel », « mécanique » : 2 offres (data/runs/20261201-1900b.json : Ascent Integration Hambourg, Prodigyus Liège). Écartées : GE Hydro Maspalomas (espagnol bilingue, Bac+2/3 chantier), Alstom Abidjan (essais télécom), Extia Bruxelles (conseil, déjà vues), Yellowscan, RATP Dev, Nidec Södertälje, Gainerie (commercial). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (05h)
+- Civiweb par entreprise (michelin, schneider, air liquide, alstom, valeo, forvia) : 1 offre (data/runs/20261202-0500.json : Valeo Kumagaya, démarrage avril 2027). Écartées : Palamatic, SII, EFE/Cleeven, Sanofi Francfort, Argeville, Alstom (analyste/achats/PMO/télécom), Valeo achats. Aucune piste leads.md relue (hôtes bloqués inchangés).
