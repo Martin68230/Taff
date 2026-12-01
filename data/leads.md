@@ -231,3 +231,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (23h30)
 - WebSearch VIE ASEAN, graduate Mexique, VIE soudage Canada/USA : 0 offre (data/runs/20261201-2300.json). Siemens Santa Catarina Leadership Development Program (404, embauche 01/01/2027, avant la fenêtre) et EDF VIE soudage USA FRA-REC-2026-26800 (403) : non lues. Repérées non lues : Airbus VIE Canada A220 (session 2026), Safran Lamphun Industrial Engineer (CDI). Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-02 (00h)
+- WebSearch VIE Pérou/Colombie/Équateur, VIE Vietnam production-qualité, VIE Indonésie/Singapour maintenance : 0 offre (data/runs/20261201-2359.json). Bel VIE Project Engineer HCMC (page « non disponible »), VINCI Jakarta VIE méthodes génie civil HT (404), Air Liquide Jakarta VIE Operations Engineer (410) : non lues. Repérées non lues : Lesaffre Malang VIE Process (départ juillet 2026, passé). Aucune piste leads.md relue (hôtes bloqués).
