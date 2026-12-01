@@ -240,3 +240,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (15h30)
 - WebSearch Malaisie/Singapour, graduate Singapour/Australie, VIE qualité Mexique/Brésil : 0 offre nouvelle (run vide). Valeo APU Quality VIE (engagement-jeunes, 410) et Lesaffre Toluca (retirée, départ juillet 2026, 2 ans d'expérience) : fermées. Applied Materials Singapour NCG 2027 : déjà dans offers.json. Repérées non lues : KBR Graduate Mechanical Engineer 2027 (Australie), GFG Laverton (droit de travail AU probable). Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-02 (02h)
+- Civiweb « ingénieur qualité » et « kuala lumpur » : 2 offres (data/runs/20261202-0200.json : GTT Shanghai, Innovateam Bruxelles). Écartées : Qualify Life Sciences (conseil pharma), Stena Casablanca (électricité), Hello Pomelo (data). Aucune piste leads.md relue (hôtes bloqués inchangés).
