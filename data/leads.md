@@ -246,3 +246,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (03h)
 - WebSearch Costa Rica/Pérou/Équateur, Australie/NZ graduate, Philippines/Indonésie/Vietnam énergie : 0 offre (data/runs/20261202-0300.json). Alpha HPA Gladstone Graduate Process Engineer lue : candidatures closes le 19/11/2026, écartée. Rio Tinto Tiwai Point (début mars 2027, clôturée, droit de travail AU/NZ), Ampol (février 2027), WM NZ (citoyens/résidents) écartées sur résumé de recherche. Non lues : Soletanche Bachy VIE ingénieur matériel Santiago (date inconnue), Peak Energy (5 ans). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (04h)
+- Civiweb « ingénieur exploitation », « chef de projet industriel », « mécanique » : 2 offres (data/runs/20261201-1900b.json : Ascent Integration Hambourg, Prodigyus Liège). Écartées : GE Hydro Maspalomas (espagnol bilingue, Bac+2/3 chantier), Alstom Abidjan (essais télécom), Extia Bruxelles (conseil, déjà vues), Yellowscan, RATP Dev, Nidec Södertälje, Gainerie (commercial). Aucune piste leads.md relue (hôtes bloqués inchangés).
