@@ -261,3 +261,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (08h)
 - WebSearch VIE production/qualité Vietnam-Indonésie, graduate manufacturing Mexique : 0 offre (data/runs/20261202-0800.json). Bel VIE Project Engineer Hô Chi Minh et Tetra Pak Future Talent Querétaro : pages « non disponibles ». Lesaffre VIE Malang : démarrage juillet 2026, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto (WebSearch Canada / Asie du Sud-Est)
+- Repérées non lues : CertainTeed (Saint-Gobain) Mississauga VIE Ingénieur Procédés & Performance Industrielle (engagement-jeunes 410, Workopolis 403), Airbus Atlantic Mirabel VIE Préparateur Méthodes, Sogefi Montréal VIE Méthodes (introuvable), Capgemini Montréal VIE Quality Engineer (hors cible). Kingspan Graduate Industrial Engineer 2027 (France, hors zone). Dyson/Philips Asie : cohortes périmées. 0 offre ajoutée.
