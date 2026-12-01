@@ -219,3 +219,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (20h)
 - WebSearch VIE soudage Corée/Japon/Taïwan, graduate Chili/Colombie/Argentine/Pérou, VIE énergie/maintenance Amérique du Sud : 0 offre. TotalEnergies VIE Planification et Performance Argentine (68928) et Laborintos Factory Automation Santiago : 404, non lues. Repérées non lues : Airbus Santiago graduate, Bechtel Santiago 2027 University Hire (civil, départ janvier 2027), EDF VIE soudage (pays non précisé), Technip Energies VIE Piping Inspector Corée (hors cible).
+
+## Passage auto 2026-12-01 (21h)
+- WebSearch VIE Golfe, graduate Canada, VIE lean Brésil : 0 offre (data/runs/20261201-2000.json). Owens Corning MLP Graduate Program 2027 Scarborough (pourvue) et FM Logistic Methods & Process Engineer São Paulo (hors ligne) : non lisibles. Repérées non lues : TotalEnergies VIE Technical Support Engineer Abu Dhabi (67738), BWXT Junior Manufacturing Engineer Cambridge ON, CMA CGM VIE process excellence São Paulo (hors cible, logistique). Aucune piste leads.md relue (hôtes bloqués).
