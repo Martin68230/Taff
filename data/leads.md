@@ -228,3 +228,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (23h)
 - WebSearch VIE Safran Malaisie et Forvia Pluak Daeng : 0 offre (data/runs/20261201-2200.json). Wizbii Safran VIE Industrialisation (404) et Forvia Program Controller VIE (410) : fermées. Safran Sendayan CDI industrialization engineer : 3 ans d'expérience, écartée. Forvia JobTeaser Pluak Daeng (production, process, lean VIE) : repérées, probablement de 2025, non lues. Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-01 (23h30)
+- WebSearch VIE ASEAN, graduate Mexique, VIE soudage Canada/USA : 0 offre (data/runs/20261201-2300.json). Siemens Santa Catarina Leadership Development Program (404, embauche 01/01/2027, avant la fenêtre) et EDF VIE soudage USA FRA-REC-2026-26800 (403) : non lues. Repérées non lues : Airbus VIE Canada A220 (session 2026), Safran Lamphun Industrial Engineer (CDI). Aucune piste leads.md relue (hôtes bloqués).
