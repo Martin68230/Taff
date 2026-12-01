@@ -234,3 +234,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (00h)
 - WebSearch VIE Pérou/Colombie/Équateur, VIE Vietnam production-qualité, VIE Indonésie/Singapour maintenance : 0 offre (data/runs/20261201-2359.json). Bel VIE Project Engineer HCMC (page « non disponible »), VINCI Jakarta VIE méthodes génie civil HT (404), Air Liquide Jakarta VIE Operations Engineer (410) : non lues. Repérées non lues : Lesaffre Malang VIE Process (départ juillet 2026, passé). Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-02 (01h)
+- WebSearch Argentine/Chili, Nouvelle-Zélande/Perth, Maurice/Thaïlande : 0 offre (data/runs/20261202-0100.json). Eramet Salta VIE Mechanical Engineer (pourvue), Alstom Santiago Trackwork VIE (fermée, oct. 2025), Hager La Roca VIE Industrialization et Monadelphous Perth (404) : non lues. Dobbie Auckland (bureau d'études, droit de travail NZ exigé) écartée. Repérées non lues : AMIO Maurice VIE ingénieur procédés (date inconnue), Forvia Pluak Daeng. Aucune piste leads.md relue (hôtes bloqués).
