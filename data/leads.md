@@ -195,3 +195,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (12h)
 - WebSearch VIE Mexique et graduate Canada/Maurice/NZ : 0 offre (data/runs/20261201-1200.json). Owens Corning MLP 2027 Scarborough : pourvue. Bayt Valeo VIE Process Mexique : 502. IEM Surrey/auto-jobs.ca : 404. Non lues : Lesaffre Toluca VIE process, Forvia Puebla, Valeo San Luis (iagora).
+
+## Passage auto 2026-12-01 (13h)
+- WebSearch Valeo San Luis et Lesaffre Toluca : 0 offre (data/runs/20261201-1300.json). Lesaffre Toluca VIE écarté (départ juillet 2026, ~2 ans d'expérience). Valeo San Luis : pages matchmycv.valeo.com (REQ2026080649 et VIE) repérées, non lues.
