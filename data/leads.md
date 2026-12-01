@@ -243,3 +243,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (02h)
 - Civiweb « ingénieur qualité » et « kuala lumpur » : 2 offres (data/runs/20261202-0200.json : GTT Shanghai, Innovateam Bruxelles). Écartées : Qualify Life Sciences (conseil pharma), Stena Casablanca (électricité), Hello Pomelo (data). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (03h)
+- WebSearch Costa Rica/Pérou/Équateur, Australie/NZ graduate, Philippines/Indonésie/Vietnam énergie : 0 offre (data/runs/20261202-0300.json). Alpha HPA Gladstone Graduate Process Engineer lue : candidatures closes le 19/11/2026, écartée. Rio Tinto Tiwai Point (début mars 2027, clôturée, droit de travail AU/NZ), Ampol (février 2027), WM NZ (citoyens/résidents) écartées sur résumé de recherche. Non lues : Soletanche Bachy VIE ingénieur matériel Santiago (date inconnue), Peak Energy (5 ans). Aucune piste leads.md relue (hôtes bloqués inchangés).
