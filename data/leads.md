@@ -207,3 +207,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (16h)
 - WebSearch graduate Singapour/Malaisie/Thaïlande, VIE maintenance Maurice/Australie/NZ, VIE qualité fournisseurs Mexique/Brésil/Canada : 0 offre (data/runs/20261201-1600.json). Frencken TIME Singapour : retirée (30/06/2026), diplôme local exigé. VINCI Picton (404), Bouygues Melbourne (indisponible), iagora Canada 5982635 (410) : non lues. Repérées non lues : Capgemini Supplier Quality Engineer Montréal (VIE, démarrage immédiat, hors fenêtre), CertainTeed Mississauga VIE procédés.
+
+## Passage auto 2026-12-01 (17h)
+- WebSearch Canada/Québec VIE, graduate Maurice/NZ/Philippines/Indonésie, CertainTeed : 0 offre (data/runs/20261201-1700.json). iagora Canada 5911236 (410), Saint-Gobain/CertainTeed Mississauga sur engagement-jeunes (410), Dyson Philippines (403) : non lues. NZ (Tetra Pak Hamilton, Danone Auckland) : citoyenneté/résidence exigée ; Maurice : offre clôturée mars 2026.
