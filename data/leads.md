@@ -204,3 +204,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (15h)
 - WebSearch Valeo San Luis, Applied Materials Singapour, VIE ASEAN : 0 offre (data/runs/20261201-1500.json). Applied Materials R2625509 (98783865936) déjà listée, page relue : aucune date de début, relocalisation non éligible. Safran VIE Industrialisation Sendayan 177534 : 403. Valeo San Luis VIE Project Engineer : contenu assurance/coordination, hors cible. matchmycv non trouvée.
+
+## Passage auto 2026-12-01 (16h)
+- WebSearch graduate Singapour/Malaisie/Thaïlande, VIE maintenance Maurice/Australie/NZ, VIE qualité fournisseurs Mexique/Brésil/Canada : 0 offre (data/runs/20261201-1600.json). Frencken TIME Singapour : retirée (30/06/2026), diplôme local exigé. VINCI Picton (404), Bouygues Melbourne (indisponible), iagora Canada 5982635 (410) : non lues. Repérées non lues : Capgemini Supplier Quality Engineer Montréal (VIE, démarrage immédiat, hors fenêtre), CertainTeed Mississauga VIE procédés.
