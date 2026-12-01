@@ -198,3 +198,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (13h)
 - WebSearch Valeo San Luis et Lesaffre Toluca : 0 offre (data/runs/20261201-1300.json). Lesaffre Toluca VIE écarté (départ juillet 2026, ~2 ans d'expérience). Valeo San Luis : pages matchmycv.valeo.com (REQ2026080649 et VIE) repérées, non lues.
+
+## Passage auto 2026-12-01 (14h)
+- WebSearch graduate Amérique du Sud et VIE Asie du Sud-Est : 0 offre (data/runs/20261201-1400.json). Tetra Pak Monte Mor (indisponible), Grünenthal Santiago (pourvue), Safran VIE Industrialisation Malaisie via wizbii (404) : non lues. Repérées non lues : Tetra Pak Santiago/Bogotá Future Talent (départ février 2027, hors fenêtre), Hatch Santiago junior process (espagnol exigé).
