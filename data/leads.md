@@ -222,3 +222,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-01 (21h)
 - WebSearch VIE Golfe, graduate Canada, VIE lean Brésil : 0 offre (data/runs/20261201-2000.json). Owens Corning MLP Graduate Program 2027 Scarborough (pourvue) et FM Logistic Methods & Process Engineer São Paulo (hors ligne) : non lisibles. Repérées non lues : TotalEnergies VIE Technical Support Engineer Abu Dhabi (67738), BWXT Junior Manufacturing Engineer Cambridge ON, CMA CGM VIE process excellence São Paulo (hors cible, logistique). Aucune piste leads.md relue (hôtes bloqués).
+
+## Passage auto 2026-12-01 (22h)
+- WebSearch VIE Asie du Sud-Est et TotalEnergies Abu Dhabi (67738, page 404) : 0 offre (data/runs/20261201-2100.json). Repérées non lues : Safran VIE Industrialisation Malaisie (wizbii), Forvia VIE production Pluak Daeng (JobTeaser). Aucune piste leads.md relue (hôtes bloqués).
