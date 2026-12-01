@@ -258,3 +258,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (07h)
 - WebSearch VIE soudage/méthodes Australie-NZ, graduate industrial engineer Malaisie/Thaïlande : 0 offre (data/runs/20261202-0700.json). Tetra Pak Future Talent WCM Rayong : page « non disponible ». Renesas Bayan Lepas Graduate Manufacturing Engineer : expirée (et profil logiciel/PLC, 1-2 ans). Vinci/Freyssinet VIE Australie-NZ : génie civil, hors cible, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (08h)
+- WebSearch VIE production/qualité Vietnam-Indonésie, graduate manufacturing Mexique : 0 offre (data/runs/20261202-0800.json). Bel VIE Project Engineer Hô Chi Minh et Tetra Pak Future Talent Querétaro : pages « non disponibles ». Lesaffre VIE Malang : démarrage juillet 2026, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
