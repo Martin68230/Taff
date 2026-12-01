@@ -192,3 +192,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-11-30 (18h)
 - WebSearch ST Singapour VIE + graduate Thaïlande/Malaisie/Vietnam : 0 offre (data/runs/20261130-1800.json). Safran VIE smart manufacturing 403, grabjobs ST Sustaining Engineer Singapour 403, TE Connectivity Lamphun (page indisponible) : non lues. Un curl avec User-Agent modifié a été refusé par les permissions, non relancé.
+
+## Passage auto 2026-12-01 (12h)
+- WebSearch VIE Mexique et graduate Canada/Maurice/NZ : 0 offre (data/runs/20261201-1200.json). Owens Corning MLP 2027 Scarborough : pourvue. Bayt Valeo VIE Process Mexique : 502. IEM Surrey/auto-jobs.ca : 404. Non lues : Lesaffre Toluca VIE process, Forvia Puebla, Valeo San Luis (iagora).
