@@ -318,3 +318,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (23h)
 - WebSearch VIE Costa Rica/Guatemala/Maroc/Tunisie + graduate Singapour/Malaisie/Thaïlande : 0 offre (data/runs/20261202-2300.json). Frencken Graduate Manufacturing Engineer (Singapour, builtinsingapore 9459376) et Manufacturing Engineer Graduates Programme (Selangor, builtin 9459357) : pages lues, retirées (juin-juil. 2026), exigent diplôme local pour Singapour. iagora Singapour 5861564 : 410. Safran VIE Casablanca (192875) : hôte 403, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (0h)
+- WebSearch VIE Pérou/Équateur/Uruguay + graduate Sri Lanka/Cambodge/Bangladesh/Pakistan : 0 offre (data/runs/20261203-0000.json). iagora Argentine 5882255 : 410 ; JobTeaser Valeo VIE Quality Engineer : 404. Sri Lanka (Brandix, MAS, GPV) : recrutement local, certificat GSD exigé, hors cible (pages non lues). Aucune piste leads.md relue (hôtes bloqués inchangés).
