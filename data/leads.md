@@ -297,3 +297,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (10h30)
 - WebSearch VIE amélioration continue Indonésie/Philippines/Cambodge + graduate IE Maurice/Sri Lanka/Costa Rica : 0 offre nouvelle (data/runs/20261202-1030.json). Brandix Welisara pourvue, Nextern Costa Rica 404. Non lues : CMA CGM VIE Process Efficiency Manille (JobTeaser), Idemia VIE Continuous Improvement Engineer, GE Vernova Lean Engineer R5030261. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (17h)
+- WebSearch pistes CMA CGM Manille / Idemia VIE / graduate soudage-fabrication Canada-USA : 0 offre (data/runs/20261202-1700.json). CMA CGM VIE Process Efficiency Manille : démarrage septembre 2026 (périmé). Idemia VIE CI : Courbevoie (France). Worley Pickering : annonces 2025 expirées. Pistes lues : CMA CGM Manille, Idemia, GE Vernova (non relue). Hôtes bloqués inchangés.
