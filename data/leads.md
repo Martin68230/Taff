@@ -294,3 +294,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (16h)
 - WebSearch graduate manufacturing Australie + VIE méthodes Singapour/Malaisie/Indonésie : 0 offre (data/runs/20261202-1600.json). Gfg Laverton expirée, Wizbii Safran Malaisie 404. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (10h30)
+- WebSearch VIE amélioration continue Indonésie/Philippines/Cambodge + graduate IE Maurice/Sri Lanka/Costa Rica : 0 offre nouvelle (data/runs/20261202-1030.json). Brandix Welisara pourvue, Nextern Costa Rica 404. Non lues : CMA CGM VIE Process Efficiency Manille (JobTeaser), Idemia VIE Continuous Improvement Engineer, GE Vernova Lean Engineer R5030261. Aucune piste leads.md relue (hôtes bloqués inchangés).
