@@ -306,3 +306,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 - Passage 2026-12-02 18h : Schneider VIE Method Engineer Zalaegerszeg (Hongrie, relais proaxian) : 410 (retirée). TSMC 2027 RDSS Intelligent Manufacturing Engineer (Taichung) : 403 sur careers.tsmc.com, non lue. Pistes Safran/Valeo/Forvia déjà bloquées (403/404), non relancées.
 
 - Passage 2026-12-02 19h : WebSearch VIE Malaisie/Thaïlande/Inde, graduate Brésil/Mexique/Canada : 0 offre (data/runs/20261202-1900.json). Owens Corning Scarborough et Nemak Monterrey pourvues; Schott Veracruz désactivée. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (20h)
+- WebSearch VIE Chili/Pérou/Colombie + graduate NZ/Philippines/Vietnam : 0 offre (data/runs/20261202-2000.json). Soletanche Bachy VIE matériel Santiago (iagora) sans date de début, non lue en page ; Tetra Pak Hamilton, PDV : droit de travail NZ exigé. Aucune piste leads.md relue (hôtes bloqués inchangés).
