@@ -303,3 +303,4 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (12h30)
 - WebSearch VIE Nouvelle-Zélande/Émirats/Arabie + graduate Panama/Uruguay/Équateur/Rép. dominicaine : 0 offre (data/runs/20261202-1230.json). Vinci VIE NZ = génie civil ; Tetra Pak Panama stage 2027 sans visa ; BD/Jabil Rép. dominicaine : expérience exigée. Aucune piste leads.md relue (hôtes bloqués inchangés).
+- Passage 2026-12-02 18h : Schneider VIE Method Engineer Zalaegerszeg (Hongrie, relais proaxian) : 410 (retirée). TSMC 2027 RDSS Intelligent Manufacturing Engineer (Taichung) : 403 sur careers.tsmc.com, non lue. Pistes Safran/Valeo/Forvia déjà bloquées (403/404), non relancées.
