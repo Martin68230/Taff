@@ -270,3 +270,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (10h)
 - WebSearch VIE maintenance Pérou/Équateur/Costa Rica, graduate mécanique NZ/Australie : 0 offre (data/runs/20261202-1000.json). Vinci Airports VIE Maintenance Methods Engineer Rép. dominicaine (iagora 5558089) : 410. Colas VIE Project Engineer : « non disponible ». Everllence Pérou (3 ans d'expérience), TotalEnergies Congo (maintenance, expérience, 2026) : écartées. Graduates NZ/Australie (AECOM, PDV, Dobbie, Zinfra) : droit de travail NZ/AU exigé, démarrage février 2027, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (11h)
+- WebSearch Saint-Gobain/Legrand/Hager/Airbus, graduate Maurice/Sri Lanka/Philippines, VIE soudage Amérique du Sud : 1 offre (data/runs/20261202-1100.json : Saint-Gobain Billesholm, Suède). Dassault Inde déjà listée. Saint-Gobain coordinateur projets industriels et ingénieur process industriel (engagement-jeunes) : 410. Dyson Philippines (403), EDF soudage USA : non lues. Hager La Roca VIE : pas de détails. Aucune piste leads.md relue (hôtes bloqués inchangés).
