@@ -291,3 +291,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (08h30)
 - WebSearch VIE énergie/automatisme Mexique-Colombie-Pérou, graduate Maurice/Afrique du Sud/Dubaï, VIE supply chain Inde/Vietnam/Indonésie : 0 offre (data/runs/20261202-0830.json). Exxelia VIE Supply Chain Hô Chi Minh (exxelia.nous-recrutons.fr) : 503, non lue, vietnamien « bon niveau » annoncé : à relire si utile. Graduates sud-africains 2027 (Route Management, Toyota SA, Zutari) : droit de travail et enregistrement ECSA, non lus. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (16h)
+- WebSearch graduate manufacturing Australie + VIE méthodes Singapour/Malaisie/Indonésie : 0 offre (data/runs/20261202-1600.json). Gfg Laverton expirée, Wizbii Safran Malaisie 404. Aucune piste leads.md relue (hôtes bloqués inchangés).
