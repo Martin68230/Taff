@@ -285,3 +285,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (06h22)
 - WebSearch VIE méthodes Mexique/Brésil + graduate Japon/Corée/Taïwan/Philippines : 0 offre (data/runs/20261202-0622.json). FM Logistic Methods & Process Engineer São Paulo : offre retirée. Renesas Graduate Industrial Engineer Bayan Lepas : expirée. Non lues : JASM Kumamoto (japonais, démarrage avril 2027), Edwards Yachiyo (démarrage avril 2027, pas de visa). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (15h)
+- WebSearch VIE qualité fournisseurs Inde/Thaïlande/Malaisie + graduate mécanique Chili/Colombie/Pérou/Argentine : 0 offre nouvelle (data/runs/20261202-1500.json). Flowserve Santiago retirée (23/06/2026) ; Safran Suzhou 403. Aucune piste leads.md relue (hôtes bloqués inchangés).
