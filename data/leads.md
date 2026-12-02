@@ -330,3 +330,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (3h)
 - WebSearch VIE Japon/Corée/Taïwan + graduate Australie/Singapour : 0 offre nouvelle (data/runs/20261203-0300.json). iagora Japon (6312788, 6012480, 6024119) déjà notées en 410 ; Applied Materials Singapour déjà listée ; Frencken Selangor retirée ; Liebherr Adélaïde non retenue ; CSL Melbourne : début février 2027, hors cible. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (4h)
+- WebSearch VIE Inde/Chine/HK + graduate Chili/Pérou/Brésil/Colombie, puis iagora VIE Chine : 1 offre (Lesaffre Linxi, data/runs/20261202-2322.json). Écartées : Stäubli Hangzhou méthodes (2 ans exigés, stages non comptés), TotalEnergies Zhenjiang qualité (matériaux polymères), Bouygues TP Hong Kong Plant Engineer (génie civil/tunnel, expérience industrielle). Ausenco Graduate 2027 (Santiago) : candidatures closes 30/09/2026, non lue en page.
