@@ -273,3 +273,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (11h)
 - WebSearch Saint-Gobain/Legrand/Hager/Airbus, graduate Maurice/Sri Lanka/Philippines, VIE soudage Amérique du Sud : 1 offre (data/runs/20261202-1100.json : Saint-Gobain Billesholm, Suède). Dassault Inde déjà listée. Saint-Gobain coordinateur projets industriels et ingénieur process industriel (engagement-jeunes) : 410. Dyson Philippines (403), EDF soudage USA : non lues. Hager La Roca VIE : pas de détails. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (12h)
+- WebSearch VIE ASEAN + graduate Canada/NZ : 1 offre (BWXT Cambridge Junior Weld Engineer, data/runs/20261202-1200.json). JobTeaser Forvia Thaïlande production VIE 404. Écartées : Tetra Pak Hamilton (citoyenneté NZ), WM NZ (idem). Non lue : Safran VIE Indonésie (403 connu).
