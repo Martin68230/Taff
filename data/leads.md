@@ -321,3 +321,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (0h)
 - WebSearch VIE Pérou/Équateur/Uruguay + graduate Sri Lanka/Cambodge/Bangladesh/Pakistan : 0 offre (data/runs/20261203-0000.json). iagora Argentine 5882255 : 410 ; JobTeaser Valeo VIE Quality Engineer : 404. Sri Lanka (Brandix, MAS, GPV) : recrutement local, certificat GSD exigé, hors cible (pages non lues). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (1h)
+- WebSearch VIE Colombie/Brésil/Argentine + graduate Nouvelle-Zélande/Canada : 0 offre (data/runs/20261203-0100.json). iagora 6200412 (Valeo VIE Project Engineer, San Luis Potosí) lue : publiée juin 2026, ni date de début ni salaire, contenu incohérent (mission décrite = devis d'assurance auto) : non listée. NZ (WM, PDV, Dobbie) : début février 2027 + droit de travail, hors cible ; Macdon = stage 4 mois ; Canada soudage = technologue 2-3 ans. Aucune piste leads.md relue (hôtes bloqués inchangés).
