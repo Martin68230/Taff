@@ -312,3 +312,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (21h)
 - WebSearch VIE Afrique (Afrique du Sud/Kenya/Ghana/Côte d'Ivoire) + graduate Golfe : 0 offre (data/runs/20261202-2100.json). GE Vernova Dammam (careers.gevernova.com 404, themuse 403) non lue ; Bonduelle VIE Kenya (coordinateur industriel, sans date, iagora) non lue en page. Une page agrégateur contenait une note adressée aux agents IA : ignorée. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (22h)
+- WebSearch VIE Vietnam/Indonésie/Philippines + graduate Irlande/UK/Écosse : 0 offre (data/runs/20261202-2200.json). J&J Limerick 2027 Graduate Manufacturing Engineer (début sept. 2027) : careers.jnj.com bloqué par défi Cloudflare, non lue ; BAE Systems Glasgow (theiet.org 403) non lue ; Babcock Rosyth = apprentissage 4 ans, hors cible. Pistes à relire à la main si l'hôte se débloque. Aucune piste leads.md relue (hôtes bloqués inchangés).
