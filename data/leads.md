@@ -300,3 +300,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (17h)
 - WebSearch pistes CMA CGM Manille / Idemia VIE / graduate soudage-fabrication Canada-USA : 0 offre (data/runs/20261202-1700.json). CMA CGM VIE Process Efficiency Manille : démarrage septembre 2026 (périmé). Idemia VIE CI : Courbevoie (France). Worley Pickering : annonces 2025 expirées. Pistes lues : CMA CGM Manille, Idemia, GE Vernova (non relue). Hôtes bloqués inchangés.
+
+## Passage auto 2026-12-02 (12h30)
+- WebSearch VIE Nouvelle-Zélande/Émirats/Arabie + graduate Panama/Uruguay/Équateur/Rép. dominicaine : 0 offre (data/runs/20261202-1230.json). Vinci VIE NZ = génie civil ; Tetra Pak Panama stage 2027 sans visa ; BD/Jabil Rép. dominicaine : expérience exigée. Aucune piste leads.md relue (hôtes bloqués inchangés).
