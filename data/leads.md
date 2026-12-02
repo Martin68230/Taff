@@ -282,3 +282,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (14h)
 - WebSearch Bechtel Gregory soudage + graduate Singapour/Malaisie/Thaïlande : 0 offre nouvelle (data/runs/20261202-1400.json). Applied Materials Singapour déjà listée ; Frencken Selangor (programme diplômés) retirée en juillet 2026 ; Bechtel Gregory : postes de soudeurs seulement, Welding Field Engineer Chandler 1-2 ans (écarté). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (06h22)
+- WebSearch VIE méthodes Mexique/Brésil + graduate Japon/Corée/Taïwan/Philippines : 0 offre (data/runs/20261202-0622.json). FM Logistic Methods & Process Engineer São Paulo : offre retirée. Renesas Graduate Industrial Engineer Bayan Lepas : expirée. Non lues : JASM Kumamoto (japonais, démarrage avril 2027), Edwards Yachiyo (démarrage avril 2027, pas de visa). Aucune piste leads.md relue (hôtes bloqués inchangés).
