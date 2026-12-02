@@ -327,3 +327,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (2h)
 - WebSearch VIE Turquie/Égypte/Israël + graduate Mexique (Monterrey/Guadalajara) : 0 offre (data/runs/20261203-0200.json). Nefab Global Trainee Guadalajara (onecruiter 306930) : 404. Schott International Graduate Maintenance Veracruz : « temporairement désactivée ». Celestica Monterrey (début possible, 0-1 an) et Flex Guadalajara : pages non lues. Une offre iAgora Amasya (Turquie, chef de projet, début T1 2027) : démarrage trop tôt, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (3h)
+- WebSearch VIE Japon/Corée/Taïwan + graduate Australie/Singapour : 0 offre nouvelle (data/runs/20261203-0300.json). iagora Japon (6312788, 6012480, 6024119) déjà notées en 410 ; Applied Materials Singapour déjà listée ; Frencken Selangor retirée ; Liebherr Adélaïde non retenue ; CSL Melbourne : début février 2027, hors cible. Aucune piste leads.md relue (hôtes bloqués inchangés).
