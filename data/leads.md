@@ -267,3 +267,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (09h)
 - WebSearch VIE industrialisation/soudage Brésil-Argentine-Chili, graduate manufacturing Singapour/Thaïlande/Vietnam : 0 offre (data/runs/20261202-0900.json). iagora Argentine 6200412 lue : Valeo San Luis Potosí VIE Project Engineer (en réalité Mexique, missions de devis assurance incohérentes, publiée 16/06/2026, démarrage et indemnité absents) : écartée, probablement périmée. Applied Materials déjà en base ; Frencken (diplôme local exigé + bond 2 ans) écartée ; EDF soudage (France/USA, 403) non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (10h)
+- WebSearch VIE maintenance Pérou/Équateur/Costa Rica, graduate mécanique NZ/Australie : 0 offre (data/runs/20261202-1000.json). Vinci Airports VIE Maintenance Methods Engineer Rép. dominicaine (iagora 5558089) : 410. Colas VIE Project Engineer : « non disponible ». Everllence Pérou (3 ans d'expérience), TotalEnergies Congo (maintenance, expérience, 2026) : écartées. Graduates NZ/Australie (AECOM, PDV, Dobbie, Zinfra) : droit de travail NZ/AU exigé, démarrage février 2027, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
