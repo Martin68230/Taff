@@ -324,3 +324,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (1h)
 - WebSearch VIE Colombie/Brésil/Argentine + graduate Nouvelle-Zélande/Canada : 0 offre (data/runs/20261203-0100.json). iagora 6200412 (Valeo VIE Project Engineer, San Luis Potosí) lue : publiée juin 2026, ni date de début ni salaire, contenu incohérent (mission décrite = devis d'assurance auto) : non listée. NZ (WM, PDV, Dobbie) : début février 2027 + droit de travail, hors cible ; Macdon = stage 4 mois ; Canada soudage = technologue 2-3 ans. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (2h)
+- WebSearch VIE Turquie/Égypte/Israël + graduate Mexique (Monterrey/Guadalajara) : 0 offre (data/runs/20261203-0200.json). Nefab Global Trainee Guadalajara (onecruiter 306930) : 404. Schott International Graduate Maintenance Veracruz : « temporairement désactivée ». Celestica Monterrey (début possible, 0-1 an) et Flex Guadalajara : pages non lues. Une offre iAgora Amasya (Turquie, chef de projet, début T1 2027) : démarrage trop tôt, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
