@@ -279,3 +279,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (13h)
 - WebSearch VIE Pologne/Tchéquie/Maroc + graduate soudage USA : 0 offre nouvelle (data/runs/20261202-1300.json). Saint-Gobain Billesholm déjà listée, EDF 403. Aucune piste leads.md relue (hôtes bloqués inchangés). Non lues : Lincoln Electric Cleveland, Bechtel Gregory, Adient Battle Creek.
+
+## Passage auto 2026-12-02 (14h)
+- WebSearch Bechtel Gregory soudage + graduate Singapour/Malaisie/Thaïlande : 0 offre nouvelle (data/runs/20261202-1400.json). Applied Materials Singapour déjà listée ; Frencken Selangor (programme diplômés) retirée en juillet 2026 ; Bechtel Gregory : postes de soudeurs seulement, Welding Field Engineer Chandler 1-2 ans (écarté). Aucune piste leads.md relue (hôtes bloqués inchangés).
