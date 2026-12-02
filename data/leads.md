@@ -309,3 +309,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (20h)
 - WebSearch VIE Chili/Pérou/Colombie + graduate NZ/Philippines/Vietnam : 0 offre (data/runs/20261202-2000.json). Soletanche Bachy VIE matériel Santiago (iagora) sans date de début, non lue en page ; Tetra Pak Hamilton, PDV : droit de travail NZ exigé. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-02 (21h)
+- WebSearch VIE Afrique (Afrique du Sud/Kenya/Ghana/Côte d'Ivoire) + graduate Golfe : 0 offre (data/runs/20261202-2100.json). GE Vernova Dammam (careers.gevernova.com 404, themuse 403) non lue ; Bonduelle VIE Kenya (coordinateur industriel, sans date, iagora) non lue en page. Une page agrégateur contenait une note adressée aux agents IA : ignorée. Aucune piste leads.md relue (hôtes bloqués inchangés).
