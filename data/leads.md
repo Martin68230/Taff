@@ -276,3 +276,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-02 (12h)
 - WebSearch VIE ASEAN + graduate Canada/NZ : 1 offre (BWXT Cambridge Junior Weld Engineer, data/runs/20261202-1200.json). JobTeaser Forvia Thaïlande production VIE 404. Écartées : Tetra Pak Hamilton (citoyenneté NZ), WM NZ (idem). Non lue : Safran VIE Indonésie (403 connu).
+
+## Passage auto 2026-12-02 (13h)
+- WebSearch VIE Pologne/Tchéquie/Maroc + graduate soudage USA : 0 offre nouvelle (data/runs/20261202-1300.json). Saint-Gobain Billesholm déjà listée, EDF 403. Aucune piste leads.md relue (hôtes bloqués inchangés). Non lues : Lincoln Electric Cleveland, Bechtel Gregory, Adient Battle Creek.
