@@ -375,3 +375,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (15h)
 - WebSearch VIE méthodes maintenance Maurice/Singapour/Australie + graduate soudage/industriel Mexique/Australie : 0 offre nouvelle (data/runs/20261203-1500.json). TotalEnergies VIE méthodes maintenance Congo : hors zones cibles, non lue. Vinci Energies VIE génie civil Singapour : hors cible (génie civil). Safran Mexicali industrial engineer 187743 : 1 an d'expérience exigé (résumé de recherche), non lue (Safran 403). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (cloud, après-midi)
+- WebSearch VIE soudage/industrialisation Pologne/Roumanie/Maroc + graduate Maurice/Chili/Pérou : 0 offre nouvelle (data/runs/20261203-1600b.json). Vinci Varsovie VIE méthodes : 404 ; iagora Maroc 6293305 : 410. AVS Łódź VIE industrialisation, DEFTA Tanger VIE : non lues. Kerry/Knauf 2027 : septembre 2027, Europe, non lues. Aucune piste leads.md relue.
