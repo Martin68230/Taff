@@ -384,3 +384,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (08h)
 - WebSearch VIE Nouvelle-Calédonie/Philippines/Corée + graduate énergie/automatisme/soudage Australie/Canada/Mexique : 0 offre lue (data/runs/20261204-0800.json). Programmes diplômés Australie 2027 (Siemens, Downer, Jemena, Worley, Orica, Stantec Perth) : droit de travail AU/NZ exigé, démarrage février 2027, écartés sans lecture. Schneider VIE Methods Engineer Vienne, FM Logistic VIE Process Engineer Mszczonów : Europe, repérées non lues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-03
+- Pistes Safran/JobTeaser/myjob.mu non relues (bloquées auparavant). iagora Japon : 1 offre ajoutée (Sumitomo, data/runs/20261203-2322.json). NZ : programmes diplômés début 2027, droit de travail NZ/AU exigé, écartés ; Veolia Auckland 404.
