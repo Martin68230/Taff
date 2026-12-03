@@ -357,3 +357,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (4h)
 - Civiweb « ingénieur soudage » (headless) : 1 résultat, Orano géologie minière Mongolie, hors périmètre. WebSearch VIE Corée/Japon/Taïwan + graduate Singapour/Vietnam/Thaïlande : 0 offre nouvelle (data/runs/20261204-0400.json). Hitachi Energy STEM Vietnam (JID3-220496) : 410 ; Rolls-Royce graduate Singapour (flexa) : page vide, non lue ; iagora Japon : offres 2025-2026 déjà vues ou périmées. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (6h)
+- WebSearch VIE lean Argentine/Colombie/Costa Rica + graduate qualité Mexique : 0 offre nouvelle (data/runs/20261204-0600.json). Valeo San Luis Potosí VIE Project Engineer (iagora 6200412) : déjà dans offers.json. Idemia VIE Continuous Improvement Engineer : pourvue. Nextern OPEX Costa Rica : 3 ans exigés, écartée. Lenovo Monterrey (2024), OPmobility Monterrey (VIE qualité méthodes) : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
