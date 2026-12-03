@@ -3058,5 +3058,31 @@
    "Soudage : compétences à vérifier (a_verifier non affirmées)"
   ],
   "status": "new"
+ },
+ {
+  "id": "lesaffre-linxi-yeast-process-vie-6636745",
+  "title": "Yeast Extract Process Engineer – V.I.E.",
+  "company": "Lesaffre",
+  "country": "Chine",
+  "city": "Linxi (Mongolie-Intérieure)",
+  "url": "https://www.iagora.com/work/en/offer/VIE-china-engineering/6636745",
+  "source": "iagora (via liste VIE Chine)",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "Barème VIE Business France (montant non indiqué)",
+  "remote": "on-site",
+  "lang": "en",
+  "postedAt": "2026-11-28",
+  "score": 55,
+  "scoreWhy": "Démarrage juin 2027 (colle à la disponibilité), 24 mois. Missions process, optimisation, CAPEX, industrialisation. Master requis en agro/biotech/génie chimique (ou licence + 2 ans) : profil mécanique hors domaine strict, à tenter. Anglais courant exigé (B2/905 ok). Site isolé en Mongolie-Intérieure. Salaire non indiqué.",
+  "missing": [
+   "bilans matière et énergie (à vérifier)",
+   "domaine agro/biotech/génie chimique",
+   "AutoCAD/CorelDraw (à vérifier)",
+   "mandarin (atout)"
+  ],
+  "status": "new"
  }
 ]
