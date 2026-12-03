@@ -378,3 +378,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (cloud, après-midi)
 - WebSearch VIE soudage/industrialisation Pologne/Roumanie/Maroc + graduate Maurice/Chili/Pérou : 0 offre nouvelle (data/runs/20261203-1600b.json). Vinci Varsovie VIE méthodes : 404 ; iagora Maroc 6293305 : 410. AVS Łódź VIE industrialisation, DEFTA Tanger VIE : non lues. Kerry/Knauf 2027 : septembre 2027, Europe, non lues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-03 (21h30)
+- Civiweb (Chromium headless) industrie 4.0 / ingénieur travaux / fiabilité / chantier / essais / outillage : 0 offre nouvelle (data/runs/20261203-2130.json). Lues et écartées : STMicroelectronics Ingénieur Fiabilité Cornaredo (247897, diplôme électronique/physique, démarrage février 2027), STENA chargé d'affaires électricité Casablanca (248658, électricité, mars 2027). Extia/MCA/Fratech Bruxelles (conception, électrique), Orano Mongolie (géologie), Yellowscan (commercial), Faurecia Neuburg (commercial) : hors cible. Aucune piste leads.md relue (hôtes bloqués inchangés).
