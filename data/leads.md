@@ -369,3 +369,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (23h30)
 - WebSearch graduate manufacturing Brésil/São Paulo + VIE industrialisation Singapour/Malaisie/Nouvelle-Calédonie : 0 offre nouvelle (data/runs/20261203-2330.json). Tetra Pak Monte Mor Process Engineer (1248364001) : « not available », non lue ; iagora VIE Chine 6164068 : 410. Henkel Jundiaí (trainee 2-3 ans), Electrolux São Carlos, Safran Malaisie/Singapour (Safran 403) : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (matin)
+- WebSearch graduate Canada/Québec + VIE process Indonésie/Philippines/Vietnam : 0 offre nouvelle (data/runs/20261204-0700b.json). Alstom Saint-Bruno nouveau gradué : fermée. Lesaffre Malang VIE (juillet 2026), CMA CGM Manille (sept. 2026, hors ingénierie), Kingspan Victoriaville (cohorte 2026, permis exigé) : antérieures à 2027 ou hors cible, non retenues. Aucune piste leads.md relue.
