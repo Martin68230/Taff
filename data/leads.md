@@ -351,3 +351,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (2h)
 - WebSearch VIE Australie/NZ/Chili/Pérou + graduate Philippines/Malaisie/Indonésie : 0 offre (data/runs/20261204-0200.json). Renesas Graduate Manufacturing Engineer Bayan Lepas (jid-4291) : expirée, 1-2 ans exigés. iagora VIE Chili ingénierie 6185905 : 410. Bouygues Adélaïde déjà écartée. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (3h)
+- WebSearch VIE soudage/industrialisation Inde + graduate Canada/Québec/Ontario : 0 offre nouvelle (data/runs/20261204-0300.json). Dassault Aviation VIE Production Inde (cidj) : déjà dans offers.json. Owens Corning MLP Graduate 2027 Scarborough : « position filled ». Framatome/EDF VIE soudage nucléaire (edf.fr FRA-REC-2026-26800) : 403, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
