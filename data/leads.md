@@ -381,3 +381,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (21h30)
 - Civiweb (Chromium headless) industrie 4.0 / ingénieur travaux / fiabilité / chantier / essais / outillage : 0 offre nouvelle (data/runs/20261203-2130.json). Lues et écartées : STMicroelectronics Ingénieur Fiabilité Cornaredo (247897, diplôme électronique/physique, démarrage février 2027), STENA chargé d'affaires électricité Casablanca (248658, électricité, mars 2027). Extia/MCA/Fratech Bruxelles (conception, électrique), Orano Mongolie (géologie), Yellowscan (commercial), Faurecia Neuburg (commercial) : hors cible. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (08h)
+- WebSearch VIE Nouvelle-Calédonie/Philippines/Corée + graduate énergie/automatisme/soudage Australie/Canada/Mexique : 0 offre lue (data/runs/20261204-0800.json). Programmes diplômés Australie 2027 (Siemens, Downer, Jemena, Worley, Orica, Stantec Perth) : droit de travail AU/NZ exigé, démarrage février 2027, écartés sans lecture. Schneider VIE Methods Engineer Vienne, FM Logistic VIE Process Engineer Mszczonów : Europe, repérées non lues. Aucune piste leads.md relue.
