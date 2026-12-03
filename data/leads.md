@@ -336,3 +336,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (14h)
 - WebSearch VIE process Vietnam/Thaïlande et graduate Colombie/Pérou/Équateur : 0 offre (data/runs/20261203-1400.json). Groupe Bel HCMC VIE Project Engineer (jobs.groupe-bel.com/.../1192315501) et Tetra Pak Bogotá Internship Project Management (1293911201) : pages indisponibles, non lues. Capgemini HCMC VIE : tests logiciels, hors cible.
+
+## Passage auto 2026-12-03 (soir)
+- WebSearch VIE Maurice/Afrique, graduate Maurice/Afrique du Sud/Kenya, VIE Canada/États-Unis : 0 offre (run vide). iagora Canada ingénierie (5719650, 5911236, 5982635) : 410. NATEC Maurice clôturée (mars 2026). thyssenkrupp Uhde/Rheinmetall Denel (Afrique du Sud) : citoyenneté exigée ou hors manufacturing, non retenues. CertainTeed Mississauga, Air Liquide Montréal, Capgemini Montréal : pages non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
