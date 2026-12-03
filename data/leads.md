@@ -360,3 +360,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (6h)
 - WebSearch VIE lean Argentine/Colombie/Costa Rica + graduate qualité Mexique : 0 offre nouvelle (data/runs/20261204-0600.json). Valeo San Luis Potosí VIE Project Engineer (iagora 6200412) : déjà dans offers.json. Idemia VIE Continuous Improvement Engineer : pourvue. Nextern OPEX Costa Rica : 3 ans exigés, écartée. Lenovo Monterrey (2024), OPmobility Monterrey (VIE qualité méthodes) : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (10h30)
+- WebSearch VIE Allemagne/Italie/Espagne + graduate Allemagne/Pays-Bas/Suède : 1 offre (Kingspan CI Graduate Engineer 2027, data/runs/20261203-1030.json). Kingspan Graduate Engineer Ozimek/Nordkirchen : polonais ou allemand indispensable (écartée). Kingspan Pays-Bas : 404. Avery Dennison NL, Kerry 2027 : non lues.
