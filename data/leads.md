@@ -363,3 +363,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (10h30)
 - WebSearch VIE Allemagne/Italie/Espagne + graduate Allemagne/Pays-Bas/Suède : 1 offre (Kingspan CI Graduate Engineer 2027, data/runs/20261203-1030.json). Kingspan Graduate Engineer Ozimek/Nordkirchen : polonais ou allemand indispensable (écartée). Kingspan Pays-Bas : 404. Avery Dennison NL, Kerry 2027 : non lues.
+
+## Passage auto 2026-12-03 (soir)
+- WebSearch graduate manufacturing USA + VIE qualité Thaïlande/Indonésie/Malaisie : 0 offre nouvelle (data/runs vide). GE Aerospace MEDP juin 2027 : retirée, sans sponsoring visa (écartée). ICAPE Quality Project Manager VIE Chine : 3 ans exigés (écartée). Forvia Thaïlande VIE (JobTeaser) : 404 ; Safran Suzhou : 403 ; iagora Thaïlande : 410. Aucune piste leads.md relue (hôtes bloqués inchangés).
