@@ -366,3 +366,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (soir)
 - WebSearch graduate manufacturing USA + VIE qualité Thaïlande/Indonésie/Malaisie : 0 offre nouvelle (data/runs vide). GE Aerospace MEDP juin 2027 : retirée, sans sponsoring visa (écartée). ICAPE Quality Project Manager VIE Chine : 3 ans exigés (écartée). Forvia Thaïlande VIE (JobTeaser) : 404 ; Safran Suzhou : 403 ; iagora Thaïlande : 410. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (23h30)
+- WebSearch graduate manufacturing Brésil/São Paulo + VIE industrialisation Singapour/Malaisie/Nouvelle-Calédonie : 0 offre nouvelle (data/runs/20261203-2330.json). Tetra Pak Monte Mor Process Engineer (1248364001) : « not available », non lue ; iagora VIE Chine 6164068 : 410. Henkel Jundiaí (trainee 2-3 ans), Electrolux São Carlos, Safran Malaisie/Singapour (Safran 403) : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
