@@ -348,3 +348,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (1h)
 - WebSearch VIE Émirats/Arabie saoudite + graduate Thaïlande/Vietnam/Indonésie : 0 offre (data/runs/20261204-0100.json). Tetra Pak Future Talent WCM Engineer (96321) : « not available » ; Unilever Manufacturing Accelerator Thaïlande : 404. Safran Dubaï (manufacturing engineer CI, 403 connu) non lue ; VIE des résultats = commercial/génie civil, écartés. TE Connectivity Lamphun, Mahle, P&G Thaïlande : pages non lues (limite de lectures non atteinte mais postes expérimentés/hors dates). Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (2h)
+- WebSearch VIE Australie/NZ/Chili/Pérou + graduate Philippines/Malaisie/Indonésie : 0 offre (data/runs/20261204-0200.json). Renesas Graduate Manufacturing Engineer Bayan Lepas (jid-4291) : expirée, 1-2 ans exigés. iagora VIE Chili ingénierie 6185905 : 410. Bouygues Adélaïde déjà écartée. Aucune piste leads.md relue (hôtes bloqués inchangés).
