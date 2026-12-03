@@ -339,3 +339,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (soir)
 - WebSearch VIE Maurice/Afrique, graduate Maurice/Afrique du Sud/Kenya, VIE Canada/États-Unis : 0 offre (run vide). iagora Canada ingénierie (5719650, 5911236, 5982635) : 410. NATEC Maurice clôturée (mars 2026). thyssenkrupp Uhde/Rheinmetall Denel (Afrique du Sud) : citoyenneté exigée ou hors manufacturing, non retenues. CertainTeed Mississauga, Air Liquide Montréal, Capgemini Montréal : pages non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-03 (23h)
+- WebSearch VIE supply chain Mexique/Brésil + graduate maintenance/fiabilité Malaisie/Indonésie/Philippines : 0 offre (data/runs/20261203-2300.json). FM Logistic São Paulo Methods & Process Engineer VIE (recrutement.fmlogistic.com 4259003) : « n'est plus en ligne ». TotalEnergies Graduate Maintenance Engineer Malaisie (jobs.totalenergies.com 82699) : 404. Valeo/Forvia supply chain Mexique : achats/logistique, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
