@@ -342,3 +342,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (23h)
 - WebSearch VIE supply chain Mexique/Brésil + graduate maintenance/fiabilité Malaisie/Indonésie/Philippines : 0 offre (data/runs/20261203-2300.json). FM Logistic São Paulo Methods & Process Engineer VIE (recrutement.fmlogistic.com 4259003) : « n'est plus en ligne ». TotalEnergies Graduate Maintenance Engineer Malaisie (jobs.totalenergies.com 82699) : 404. Valeo/Forvia supply chain Mexique : achats/logistique, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (0h)
+- WebSearch VIE qualité Pologne/Hongrie/Slovaquie + graduate soudage/manufacturing Texas/Ohio/Michigan : 0 offre (data/runs/20261204-0000.json). Caterpillar Welding Rotational Program 2027 (wayup) lue : début 7 juin/12 juillet/2 août 2027, 89-134 k$, mais parrainage de visa non offert et affichage clos au 20/08/2026 : non listée. Lincoln Electric EDP 2027 : autorisation de travail US sans sponsoring, non lue. Doublons Pologne/Hongrie (iagora 6222857, Schneider Zalaegerszeg 410, Decathlon 2025 périmée). Aucune piste leads.md relue (hôtes bloqués inchangés).
