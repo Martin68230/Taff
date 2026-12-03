@@ -333,3 +333,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03 (4h)
 - WebSearch VIE Inde/Chine/HK + graduate Chili/Pérou/Brésil/Colombie, puis iagora VIE Chine : 1 offre (Lesaffre Linxi, data/runs/20261202-2322.json). Écartées : Stäubli Hangzhou méthodes (2 ans exigés, stages non comptés), TotalEnergies Zhenjiang qualité (matériaux polymères), Bouygues TP Hong Kong Plant Engineer (génie civil/tunnel, expérience industrielle). Ausenco Graduate 2027 (Santiago) : candidatures closes 30/09/2026, non lue en page.
+
+## Passage auto 2026-12-03 (14h)
+- WebSearch VIE process Vietnam/Thaïlande et graduate Colombie/Pérou/Équateur : 0 offre (data/runs/20261203-1400.json). Groupe Bel HCMC VIE Project Engineer (jobs.groupe-bel.com/.../1192315501) et Tetra Pak Bogotá Internship Project Management (1293911201) : pages indisponibles, non lues. Capgemini HCMC VIE : tests logiciels, hors cible.
