@@ -372,3 +372,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (matin)
 - WebSearch graduate Canada/Québec + VIE process Indonésie/Philippines/Vietnam : 0 offre nouvelle (data/runs/20261204-0700b.json). Alstom Saint-Bruno nouveau gradué : fermée. Lesaffre Malang VIE (juillet 2026), CMA CGM Manille (sept. 2026, hors ingénierie), Kingspan Victoriaville (cohorte 2026, permis exigé) : antérieures à 2027 ou hors cible, non retenues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-03 (15h)
+- WebSearch VIE méthodes maintenance Maurice/Singapour/Australie + graduate soudage/industriel Mexique/Australie : 0 offre nouvelle (data/runs/20261203-1500.json). TotalEnergies VIE méthodes maintenance Congo : hors zones cibles, non lue. Vinci Energies VIE génie civil Singapour : hors cible (génie civil). Safran Mexicali industrial engineer 187743 : 1 an d'expérience exigé (résumé de recherche), non lue (Safran 403). Aucune piste leads.md relue (hôtes bloqués inchangés).
