@@ -354,3 +354,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (3h)
 - WebSearch VIE soudage/industrialisation Inde + graduate Canada/Québec/Ontario : 0 offre nouvelle (data/runs/20261204-0300.json). Dassault Aviation VIE Production Inde (cidj) : déjà dans offers.json. Owens Corning MLP Graduate 2027 Scarborough : « position filled ». Framatome/EDF VIE soudage nucléaire (edf.fr FRA-REC-2026-26800) : 403, non lue. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (4h)
+- Civiweb « ingénieur soudage » (headless) : 1 résultat, Orano géologie minière Mongolie, hors périmètre. WebSearch VIE Corée/Japon/Taïwan + graduate Singapour/Vietnam/Thaïlande : 0 offre nouvelle (data/runs/20261204-0400.json). Hitachi Energy STEM Vietnam (JID3-220496) : 410 ; Rolls-Royce graduate Singapour (flexa) : page vide, non lue ; iagora Japon : offres 2025-2026 déjà vues ou périmées. Aucune piste leads.md relue (hôtes bloqués inchangés).
