@@ -411,3 +411,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (18h)
 - WebSearch VIE Allemagne/Italie/Espagne/Portugal + graduate Japon/Corée/Taïwan/Hong Kong : 0 offre nouvelle (data/runs/20261204-1800.json). JobTeaser Forvia Advanced Manufacturing VIE et Alten VIE Aerospace Manufacturing : 404. Forvia Bragança supply chain (1-2 ans), EDF Karlstein (3 ans / non-VIE), JASM Kumamoto et Edwards Japon (avril 2027, sans visa, échéances passées) : non retenues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (20h)
+- WebSearch VIE maintenance/énergie Maurice/Nouvelle-Zélande/Pérou + graduate soudage/automatisme/énergie Mexique/Brésil/Singapour : 0 offre nouvelle (data/runs/20261204-2000.json). TotalEnergies VIE Congo méthodes maintenance (75783) et Caterpillar welding automation (r0000344015) : 404 ; EDF FRA-REC-2026-28383 : 403 ; non lues. Aucune piste leads.md relue.
