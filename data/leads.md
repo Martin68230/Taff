@@ -387,3 +387,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-03
 - Pistes Safran/JobTeaser/myjob.mu non relues (bloquées auparavant). iagora Japon : 1 offre ajoutée (Sumitomo, data/runs/20261203-2322.json). NZ : programmes diplômés début 2027, droit de travail NZ/AU exigé, écartés ; Veolia Auckland 404.
+
+## Passage auto 2026-12-04 (00h30)
+- WebSearch VIE méthodes États-Unis/Canada + graduate process Malaisie/Vietnam/Indonésie : 0 offre nouvelle (data/runs/20261204-0030.json). Dassault Falcon Jet Little Rock « VIE 2027 Cabinet Shop optimization » (cidj) : début 28/10/2026, 52 semaines d'expérience exigées, déjà connue, écartée. Airbus Atlantic Mirabel (méthodes VIE), SOGEFI Montréal (VIE méthodes) : non lues. Infineon/Celestica/Renesas Malaisie : sans date 2027, citoyenneté/expérience, non retenues. Aucune piste leads.md relue (hôtes bloqués inchangés).
