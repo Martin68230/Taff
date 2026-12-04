@@ -3161,5 +3161,53 @@
    "allemand"
   ],
   "status": "new"
+ },
+ {
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "en",
+  "postedAt": "2026-12-04",
+  "missing": [
+   "standards de travail",
+   "industrialisation (terrain)"
+  ],
+  "benefits": "",
+  "type": "CDI",
+  "source": "LinkedIn (public, navigateur interne)",
+  "status": "new",
+  "id": "linkedin-omterra-junior-4497126701",
+  "title": "Junior Process Engineer",
+  "company": "Omterra",
+  "country": "Mexique",
+  "city": "Querétaro",
+  "url": "https://mx.linkedin.com/jobs/view/junior-process-engineer-at-omterra-4497126701",
+  "score": 72,
+  "scoreWhy": "Premier emploi, temps plein, 49 candidats. Amélioration continue, standards de travail et industrialisation ; bases en lean demandées (vu en cours), anglais professionnel. Salaire et date de départ non indiqués (poste à pourvoir maintenant, à vérifier). Page lue lors du passage local du 4 décembre ; il n'a pas pu être poussé (erreur 429)."
+ },
+ {
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "",
+  "remote": "sur place",
+  "lang": "es",
+  "postedAt": "2026-12-04",
+  "missing": [
+   "espagnol",
+   "détails de poste non relevés"
+  ],
+  "benefits": "",
+  "type": "CDI",
+  "source": "LinkedIn (public, navigateur interne)",
+  "status": "new",
+  "id": "linkedin-cardinal-ingenieria-4488235494",
+  "title": "Ingeniero de Procesos Jr.",
+  "company": "Cardinal Health",
+  "country": "Mexique",
+  "city": "Ciudad Juárez",
+  "url": "https://mx.linkedin.com/jobs/view/ingeniero-de-procesos-jr-at-cardinal-health-4488235494",
+  "score": 55,
+  "scoreWhy": "0 à 2 ans d'expérience, anglais intermédiaire demandé, plus de 200 candidats. Annonce en espagnol : espagnol probablement nécessaire. Salaire et date de départ non indiqués. Page lue lors du passage local du 4 décembre."
  }
 ]
