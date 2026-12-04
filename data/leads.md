@@ -396,3 +396,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (soir)
 - WebSearch VIE qualité fournisseur Mexique/Colombie/Pérou, graduate maintenance Maurice/Singapour/Thaïlande, VIE supply chain Inde/Chine/Vietnam : 0 offre nouvelle. Valeo San Luis Potosí VIE process engineer (engagement-jeunes) : 410 ; bayt Mexique VIE process engineer : 403 ; non lues. Keppel Associate Programme 2027 (Singapour) : sans parrainage de visa, non lue, écartée. Safran Suzhou/ICAPE Dongguan qualité fournisseur : Chine, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-04 (10h)
+- WebSearch VIE soudage/fabrication Thaïlande/Malaisie/Australie + graduate lean/amélioration continue Mexique/Colombie/Pérou : 0 offre nouvelle (data/runs/20261204-1000.json). SCHOTT Veracruz International Graduate Maintenance : poste désactivé. Eaton San Luis Potosí Jr Industrial Engineer (themuse) : 403, non lue. EDF VIE soudage IBC/HPC (pays non précisé, profil IWE), Forvia VIE production Thaïlande (injection) : non lues. Tetra Pak Cuautitlán SHE : début février 2027, sans visa, écarté. Lenovo Monterrey, Footprint Mexicali (1 an), Siemens/Safran (3 ans) : non retenues. Aucune piste leads.md relue.
