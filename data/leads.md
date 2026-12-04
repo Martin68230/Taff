@@ -402,3 +402,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (12h)
 - WebSearch VIE énergie/automatisme Australie/Canada/Mexique + graduate soudage/production Brésil/Chili/Malaisie : 0 offre nouvelle (data/runs/20261204-1200.json). Saint-Gobain VIE ingénieur automatisation Delta (Canada, engagement-jeunes 38900842) : 410. TechnipFMC Junior Process Improvement Engineer Campos (Brésil) : poste pourvu. Ausenco graduate Chili/Brésil : non lue. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-04 (14h)
+- WebSearch VIE lean Inde/Indonésie/Philippines + graduate manufacturing Canada/États-Unis : 0 offre nouvelle (data/runs/20261204-1400.json). Dassault VIE 2027 Production Inde (cidj, réf. 2026-15996) : lue, aéronautique + production/supply chain exigés, indemnité non indiquée, déjà connue/non retenue. Owens Corning MLP Graduate 2027 Scarborough : page lue, « position filled », écartée. Airbus Vemagal, Safran Hyderabad/Bangalore : non lues (Safran 403). Aucune piste leads.md relue.
