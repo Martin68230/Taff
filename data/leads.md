@@ -393,3 +393,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (09h)
 - Pistes relues : Safran VIE Smart Manufacturing (403), JobTeaser Valeo/Forvia (404) : toujours non lues. WebSearch VIE Singapour/Thaïlande/Brésil/Chili + graduate Maurice/Brésil/Argentine : 0 offre nouvelle (data/runs/20261204-0900b.json). MCA Bruxelles méthodes (bonjour-vie 245263) : lue, expirée 13/09/2026, début 10/2026, écartée. ST Singapour VIE packaging microélectronique : page de l'offre non lue, non listée. Airbus AGGP2027 (Royaume-Uni, septembre 2027) : page Workday vide, non lue. Mach Industries (Californie) : non lue.
+
+## Passage auto 2026-12-04 (soir)
+- WebSearch VIE qualité fournisseur Mexique/Colombie/Pérou, graduate maintenance Maurice/Singapour/Thaïlande, VIE supply chain Inde/Chine/Vietnam : 0 offre nouvelle. Valeo San Luis Potosí VIE process engineer (engagement-jeunes) : 410 ; bayt Mexique VIE process engineer : 403 ; non lues. Keppel Associate Programme 2027 (Singapour) : sans parrainage de visa, non lue, écartée. Safran Suzhou/ICAPE Dongguan qualité fournisseur : Chine, non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
