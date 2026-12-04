@@ -417,3 +417,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (22h)
 - WebSearch VIE process/production Vietnam/Indonésie/Philippines/Colombie + graduate qualité/industriel Australie/Nouvelle-Zélande/Maurice : 0 offre nouvelle (data/runs/20261204-2200.json). Lesaffre Malang (Indonésie) VIE Process Engineer : expirée. Bouygues Construction Graduate Quality Engineer Adélaïde : page indisponible. Kmart/Bega/Regroup : citoyenneté ou résidence AU/NZ exigée, début février 2027, écartées. Air Liquide Jakarta VIE Operations Engineer (engagement-jeunes 34118523) : non lue. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-04 23h59 (cloud)
+- WebSearch 2 combinaisons (VIE Chili/Argentine/Uruguay ; graduate Philippines/Indonésie/Malaisie/Maurice), 0 offre nouvelle. Applied Materials Singapour NCG 2027 : déjà dans offers.json. Renesas/Plexus/Infineon Malaisie : démarrage ASAP ou date non précisée, non listées. Pistes Safran/JobTeaser/myjob.mu : non relues (bloquées aux passages précédents).
