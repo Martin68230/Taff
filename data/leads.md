@@ -414,3 +414,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (20h)
 - WebSearch VIE maintenance/énergie Maurice/Nouvelle-Zélande/Pérou + graduate soudage/automatisme/énergie Mexique/Brésil/Singapour : 0 offre nouvelle (data/runs/20261204-2000.json). TotalEnergies VIE Congo méthodes maintenance (75783) et Caterpillar welding automation (r0000344015) : 404 ; EDF FRA-REC-2026-28383 : 403 ; non lues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-04 (22h)
+- WebSearch VIE process/production Vietnam/Indonésie/Philippines/Colombie + graduate qualité/industriel Australie/Nouvelle-Zélande/Maurice : 0 offre nouvelle (data/runs/20261204-2200.json). Lesaffre Malang (Indonésie) VIE Process Engineer : expirée. Bouygues Construction Graduate Quality Engineer Adélaïde : page indisponible. Kmart/Bega/Regroup : citoyenneté ou résidence AU/NZ exigée, début février 2027, écartées. Air Liquide Jakarta VIE Operations Engineer (engagement-jeunes 34118523) : non lue. Aucune piste leads.md relue.
