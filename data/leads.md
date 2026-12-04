@@ -405,3 +405,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (14h)
 - WebSearch VIE lean Inde/Indonésie/Philippines + graduate manufacturing Canada/États-Unis : 0 offre nouvelle (data/runs/20261204-1400.json). Dassault VIE 2027 Production Inde (cidj, réf. 2026-15996) : lue, aéronautique + production/supply chain exigés, indemnité non indiquée, déjà connue/non retenue. Owens Corning MLP Graduate 2027 Scarborough : page lue, « position filled », écartée. Airbus Vemagal, Safran Hyderabad/Bangalore : non lues (Safran 403). Aucune piste leads.md relue.
+
+## Passage auto 2026-12-04 (16h)
+- WebSearch VIE Hongrie/Tchéquie/Roumanie + graduate manufacturing Thaïlande/Vietnam/Singapour : 2 offres ajoutées (data/runs/20261204-1600.json) : NTN-SNR Sibiu VIE process (wizbii, date de début non indiquée) et MTC/EMC Mediaș VIE projet (démarrage 1er déc. 2026, signalé). Applied Materials Singapour 2027 : déjà connue. Aucune piste leads.md relue (hôtes bloqués inchangés).
