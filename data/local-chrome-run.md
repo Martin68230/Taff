@@ -20,3 +20,17 @@ Un fichier data/runs-local/AAAAMMJJ-HHMM.json (même schéma que data/offers.jso
 
 ## Variante validée le 2026-11-30 : navigateur interne de l'application
 Si l'extension Claude in Chrome n'est pas utilisée, le passage marche dans le navigateur interne de l'application de bureau : l'utilisateur se connecte lui-même à LinkedIn (jamais d'identifiants tapés par l'agent). La recherche LinkedIn ignore le lieu texte : utiliser le geoId (voir data/blocked-sites.md). Indeed affiche une vérification Cloudflare : ne pas insister.
+
+## Rotation par pays (à suivre à chaque passage)
+Un seul pays par passage, selon le jour de la semaine (heure de Paris), pour lire des offres plus pertinentes avec les mêmes 15 pages :
+- Lundi : Mexique (geoId 103323778)
+- Mardi : Singapour (geoId 102454443)
+- Mercredi : Malaisie (geoId 106808692)
+- Jeudi : Australie (geoId 101452733)
+- Vendredi : Brésil (geoId 106057199), puis Vietnam ou Thaïlande si les offres sont en anglais
+- Samedi et dimanche : pas de passage
+
+Répartition des 15 pages : 2 pages de recherche (mots-clés « junior process engineer », « graduate manufacturing engineer », « welding engineer » ; ancienneté « débutant » si l'utilisateur est connecté) et jusqu'à 13 offres lues. Priorité aux offres jeunes diplômés ou junior, aux postes annonçant un démarrage à partir de juin 2027, et à celles qui indiquent un salaire. Ne relis jamais une url déjà présente dans data/offers.json.
+
+## Connexion
+Avant le passage, l'utilisateur est connecté à LinkedIn dans le navigateur interne. Sans connexion, le filtre « débutant » est ignoré et l'erreur 429 arrive vite : dans ce cas, fais seulement 5 pages au maximum, ou arrête-toi et demande à l'utilisateur de se connecter.
