@@ -399,3 +399,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 (10h)
 - WebSearch VIE soudage/fabrication Thaïlande/Malaisie/Australie + graduate lean/amélioration continue Mexique/Colombie/Pérou : 0 offre nouvelle (data/runs/20261204-1000.json). SCHOTT Veracruz International Graduate Maintenance : poste désactivé. Eaton San Luis Potosí Jr Industrial Engineer (themuse) : 403, non lue. EDF VIE soudage IBC/HPC (pays non précisé, profil IWE), Forvia VIE production Thaïlande (injection) : non lues. Tetra Pak Cuautitlán SHE : début février 2027, sans visa, écarté. Lenovo Monterrey, Footprint Mexicali (1 an), Siemens/Safran (3 ans) : non retenues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-04 (12h)
+- WebSearch VIE énergie/automatisme Australie/Canada/Mexique + graduate soudage/production Brésil/Chili/Malaisie : 0 offre nouvelle (data/runs/20261204-1200.json). Saint-Gobain VIE ingénieur automatisation Delta (Canada, engagement-jeunes 38900842) : 410. TechnipFMC Junior Process Improvement Engineer Campos (Brésil) : poste pourvu. Ausenco graduate Chili/Brésil : non lue. Aucune piste leads.md relue.
