@@ -423,3 +423,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-05 (cloud)
 - WebSearch VIE Pologne/Turquie/Serbie + graduate Afrique du Sud/Maroc/EAU : 0 offre nouvelle (data/runs/20261205-0000.json). iagora Forvia Grojec (6222857) : déjà dans offers.json. Rheinmetall 2027 (liste lue, pas la page de l'offre), thyssenkrupp Uhde Afrique du Sud (citoyenneté sud-africaine exigée), Abu Dhabi (nationaux uniquement), Kingspan Turquie (clôturé le 4 déc.) : non retenues. Aucune piste leads.md relue.
+
+## Passage auto 2026-12-05 (2)
+- Pistes Safran : toujours 403 ; iagora joignable mais non relu. Golfe/Irlande : 1 offre dans data/runs/20261205-0100.json (TotalEnergies Doha). Kinisla 404, Kingspan Gradcracker 403, Kerry (2:1, droit de travail) non retenues.
