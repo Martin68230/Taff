@@ -420,3 +420,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-04 23h59 (cloud)
 - WebSearch 2 combinaisons (VIE Chili/Argentine/Uruguay ; graduate Philippines/Indonésie/Malaisie/Maurice), 0 offre nouvelle. Applied Materials Singapour NCG 2027 : déjà dans offers.json. Renesas/Plexus/Infineon Malaisie : démarrage ASAP ou date non précisée, non listées. Pistes Safran/JobTeaser/myjob.mu : non relues (bloquées aux passages précédents).
+
+## Passage auto 2026-12-05 (cloud)
+- WebSearch VIE Pologne/Turquie/Serbie + graduate Afrique du Sud/Maroc/EAU : 0 offre nouvelle (data/runs/20261205-0000.json). iagora Forvia Grojec (6222857) : déjà dans offers.json. Rheinmetall 2027 (liste lue, pas la page de l'offre), thyssenkrupp Uhde Afrique du Sud (citoyenneté sud-africaine exigée), Abu Dhabi (nationaux uniquement), Kingspan Turquie (clôturé le 4 déc.) : non retenues. Aucune piste leads.md relue.
