@@ -3209,5 +3209,30 @@
   "url": "https://mx.linkedin.com/jobs/view/ingeniero-de-procesos-jr-at-cardinal-health-4488235494",
   "score": 55,
   "scoreWhy": "0 à 2 ans d'expérience, anglais intermédiaire demandé, plus de 200 candidats. Annonce en espagnol : espagnol probablement nécessaire. Salaire et date de départ non indiqués. Page lue lors du passage local du 4 décembre."
+ },
+ {
+  "id": "wizbii-totalenergies-vie-process-production-qatar",
+  "title": "VIE - Ingénieur Production & Procédés (H/F) - Qatar",
+  "company": "TotalEnergies",
+  "country": "Qatar",
+  "city": "Doha",
+  "url": "https://www.wizbii.com/company/total-fr/job/vie-process-production-engineer-m-f-qatar",
+  "source": "Wizbii (via WebSearch)",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "Logement en colocation, barème Business France",
+  "remote": "non",
+  "lang": "en",
+  "postedAt": "",
+  "score": 42,
+  "scoreWhy": "VIE 18 mois à Doha ; indemnité non chiffrée (barème Business France, salaire laissé à 0) ; date de début non précisée (annonce expire bientôt, donc risque de démarrage avant juin 2027) ; 0-3 ans ou 3-6 ans d'expérience ; anglais et français courants ; mission pétrole/gaz (DCS, OLGA, HIPS), éloignée du soudage et du smart manufacturing.",
+  "missing": [
+   "Expérience pétrole et gaz",
+   "OLGA / DCS / PI (non confirmés)",
+   "Date de début non précisée"
+  ],
+  "status": "new"
  }
 ]
