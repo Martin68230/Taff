@@ -426,3 +426,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-05 (2)
 - Pistes Safran : toujours 403 ; iagora joignable mais non relu. Golfe/Irlande : 1 offre dans data/runs/20261205-0100.json (TotalEnergies Doha). Kinisla 404, Kingspan Gradcracker 403, Kerry (2:1, droit de travail) non retenues.
+
+## Passage auto 2026-12-06 (2)
+- Civiweb (Chromium) ingénieur/production/qualité/industriel/soudage/maintenance : 4 offres dans data/runs/20261206-1000.json (Aalberts Charlotte lean en tête, Axon Kecskemét, ST Singapour projet industriel, SEAT Sarasota R&D), toutes à démarrage mars-avril 2027 (avant juin, signalé). Écartées : ST Singapour support tests (électronique/C++), Elis Allemagne (allemand), Bouygues Bridgwater (génie civil), Lesaffre Gweru (génie chimique/agro). Pistes Safran/JobTeaser/myjob.mu : non relues (bloquées aux passages précédents).
