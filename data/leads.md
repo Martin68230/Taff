@@ -429,3 +429,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-06 (2)
 - Civiweb (Chromium) ingénieur/production/qualité/industriel/soudage/maintenance : 4 offres dans data/runs/20261206-1000.json (Aalberts Charlotte lean en tête, Axon Kecskemét, ST Singapour projet industriel, SEAT Sarasota R&D), toutes à démarrage mars-avril 2027 (avant juin, signalé). Écartées : ST Singapour support tests (électronique/C++), Elis Allemagne (allemand), Bouygues Bridgwater (génie civil), Lesaffre Gweru (génie chimique/agro). Pistes Safran/JobTeaser/myjob.mu : non relues (bloquées aux passages précédents).
+
+## Passage auto 2026-12-07
+- Civiweb (Chromium) ingénieur fabrication/HSE/projet/technicien/chantier : 3 offres dans data/runs/20261207-1923.json (MCA Belgium industrialisation en tête, Crouzet Allen, Nexira Casablanca), toutes à démarrage fév.-avril 2027 (avant juin, signalé). Écartées : Extia Bruxelles électricité, TLD/Approach People (commercial), Orano Mongolie (hydrogéologue). Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents). LinkedIn/Indeed non testés (bloqués aux passages précédents).
