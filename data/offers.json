@@ -3234,5 +3234,105 @@
    "Date de début non précisée"
   ],
   "status": "new"
+ },
+ {
+  "id": "civiweb-246532",
+  "title": "VIE Ingénieur amélioration continue (Lean, ateliers Kaizen, 5S, TPM, SMED)",
+  "company": "Aalberts hfc Comap (IPSA)",
+  "country": "États-Unis",
+  "city": "Pageland / Charlotte (Caroline du Sud)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/246532",
+  "source": "civiweb",
+  "type": "VIE",
+  "salaryMin": 41160.84,
+  "salaryMax": 41160.84,
+  "currency": "EUR",
+  "benefits": "Frais de déplacement ~20 % sur sites US",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-03",
+  "score": 84,
+  "scoreWhy": "Indemnité 3430,07 €/mois, 18 mois. Début 01/03/2027 : AVANT juin 2027, à signaler (alternance rompable sous préavis, fin d'études juin 2027 à discuter). Lean/TPM/SMED/5S très proches du profil, anglais courant, ingénieur mécanique/industriel. Expérience en amélioration continue en production « attendue » sans durée chiffrée (alternance à valoriser). Expire 02/01/2027.",
+  "missing": [
+   "démarrage avant juin 2027",
+   "expérience amélioration continue en production (alternance Hager à valoriser)",
+   "TPM/SMED : à confirmer"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "civiweb-248965",
+  "title": "VIE Ingénieur produit / industrialisation (câbles et connecteurs, faisabilité industrielle, productivité)",
+  "company": "Axon Cable",
+  "country": "Hongrie",
+  "city": "Kecskemét",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/248965",
+  "source": "civiweb",
+  "type": "VIE",
+  "salaryMin": 30630.12,
+  "salaryMax": 30630.12,
+  "currency": "EUR",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-03",
+  "score": 76,
+  "scoreWhy": "Indemnité 2552,51 €/mois, 24 mois. Début 01/03/2027 : AVANT juin 2027, à signaler. Master mécanique/électromécanique, jeunes diplômés bienvenus, anglais courant, permis B. Missions : fabricabilité, capacité, amélioration de la productivité. Hongrois non exigé. Expire 02/01/2027.",
+  "missing": [
+   "démarrage avant juin 2027",
+   "permis B (à confirmer)",
+   "conception de câbles/connecteurs"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "civiweb-249127",
+  "title": "VIE Assistant ingénieur chef de projet industriel (chaîne d'approvisionnement China for China)",
+  "company": "STMicroelectronics",
+  "country": "Singapour",
+  "city": "Ang Mo Kio",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249127",
+  "source": "civiweb",
+  "type": "VIE",
+  "salaryMin": 48766.68,
+  "salaryMax": 48766.68,
+  "currency": "EUR",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais professionnel",
+  "postedAt": "2026-12-04",
+  "score": 70,
+  "scoreWhy": "Indemnité 4063,89 €/mois, 24 mois. Début 01/04/2027 : AVANT juin 2027, à signaler. Profil génie industriel/production/supply chain/gestion de projet, anglais professionnel, première expérience projet industriel (stage ou alternance) souhaitée. Poste surtout coordination de jalons et qualification, peu de technique process. Expire 03/01/2027.",
+  "missing": [
+   "démarrage avant juin 2027",
+   "gestion de projet industriel (à documenter)",
+   "semi-conducteurs"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "civiweb-249083",
+  "title": "VIE Ingénieur développement produit ventilateurs (R&D, SolidWorks, essais)",
+  "company": "SEAT Ventilation (PLASTEC)",
+  "country": "États-Unis",
+  "city": "Sarasota (Floride)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249083",
+  "source": "civiweb",
+  "type": "VIE",
+  "salaryMin": 51226.68,
+  "salaryMax": 51226.68,
+  "currency": "EUR",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-03",
+  "score": 62,
+  "scoreWhy": "Indemnité 4268,89 €/mois, 18 mois. Début 01/03/2027 : AVANT juin 2027, à signaler. R&D/conception (SolidWorks confirmé), pas de process/lean ; mécanique des fluides et turbomachines exigées (non confirmées au profil), plasturgie appréciée. Anglais courant.",
+  "missing": [
+   "démarrage avant juin 2027",
+   "mécanique des fluides / turbomachines (à confirmer)",
+   "conception pièces plastiques"
+  ],
+  "status": "new"
  }
 ]
