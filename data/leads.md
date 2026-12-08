@@ -432,3 +432,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-07
 - Civiweb (Chromium) ingénieur fabrication/HSE/projet/technicien/chantier : 3 offres dans data/runs/20261207-1923.json (MCA Belgium industrialisation en tête, Crouzet Allen, Nexira Casablanca), toutes à démarrage fév.-avril 2027 (avant juin, signalé). Écartées : Extia Bruxelles électricité, TLD/Approach People (commercial), Orano Mongolie (hydrogéologue). Pistes Safran/JobTeaser/myjob.mu/iagora : non relues (bloquées aux passages précédents). LinkedIn/Indeed non testés (bloqués aux passages précédents).
+
+## Passage auto 2026-12-08 (cloud)
+- WebSearch VIE industrialisation Singapour/Malaisie/Thaïlande + graduate manufacturing Mexique/Brésil/Chili : 0 offre nouvelle (data/runs vide). Danfoss Apodaca Jr Manufacturing Engineer (47465) et Tetra Pak stage (100061) : pages indisponibles. Safran VIE industrialisation Malaisie (wizbii), ICAPE Dongguan : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
