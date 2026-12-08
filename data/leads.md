@@ -435,3 +435,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-08 (cloud)
 - WebSearch VIE industrialisation Singapour/Malaisie/Thaïlande + graduate manufacturing Mexique/Brésil/Chili : 0 offre nouvelle (data/runs vide). Danfoss Apodaca Jr Manufacturing Engineer (47465) et Tetra Pak stage (100061) : pages indisponibles. Safran VIE industrialisation Malaisie (wizbii), ICAPE Dongguan : non lues. Aucune piste leads.md relue (hôtes bloqués inchangés).
+
+## Passage auto 2026-12-08 (soir)
+- WebSearch VIE Vietnam/Indonésie/Maurice + graduate Colombie/Pérou/Argentine/Malaisie : 0 offre (data/runs/20261208-1930.json). Kent Bogotá, Unilever Palmira/Cavite : 404. Pistes Safran/JobTeaser/myjob.mu toujours bloquées, non relues.
