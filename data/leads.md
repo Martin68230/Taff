@@ -438,3 +438,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-08 (soir)
 - WebSearch VIE Vietnam/Indonésie/Maurice + graduate Colombie/Pérou/Argentine/Malaisie : 0 offre (data/runs/20261208-1930.json). Kent Bogotá, Unilever Palmira/Cavite : 404. Pistes Safran/JobTeaser/myjob.mu toujours bloquées, non relues.
+
+## Passage auto 2026-12-09
+- Civiweb (Chromium) usinage/automobile/plasturgie/aéronautique/fonderie/packaging : 2 offres dans data/runs/20261209-1200.json (PMB Tunisie procédés en tête, Faurecia Portugal programme), démarrage fév.-mars 2027 (avant juin, signalé). Écartées : Wipro Lauak Setubal qualité (portugais courant), MCA Bruxelles qualité aéro (EN 9100), Hutchinson Rivoli (conception, 1-3 ans), Fortil Liège (expérience), Meotec/Astek (achats), Twyce Montréal (programmation CN), Saint-Gobain Montcada (labo polymères), Biocodex Montréal (supply 2-3 ans), Fortil Bologne (CATIA, italien), Numalliance (allemand), Airbus Fort Erie (communication), Cronite (RH), RCI Malte, Miraval (commercial). Pistes Safran/JobTeaser/myjob.mu, LinkedIn/Indeed : non testées (bloquées aux passages précédents).
