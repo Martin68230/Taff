@@ -444,3 +444,6 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-09 (après-midi)
 - JobTeaser (Chromium, listes publiques VIE industrial/process/welding) : 4 offres dans data/runs/20261209-1500.json (Valeo San Luis Potosí process en tête, Forvia Bragança lean, Dassault Inde, OPmobility Toledo). Écartées : Valeo VIE Projects Mexique (description d'assurance auto incohérente), Valeo VPS Bietigheim (allemand, début 2025), Air Liquide stage soudage (France), Eurofins/Framatome/Dassault achats (hors ingénierie). Non lues faute de temps : Forvia Industrial Program Leader Hongrie, VINCI VIE Espagne, Valeo VIE Production System Coordinator. LinkedIn 429, Indeed 403, Welcome to the Jungle 403 : non contournés.
+
+## Passage auto 2026-12-10
+- JobTeaser (Chromium, liste VIE production system) : 2 offres dans data/runs/20261210-1200.json (Valeo Konan Japon lean en tête, début nov. 2026 ; Forvia Nagykáta Hongrie, 2 500 EUR/mois). Pistes lues : Forvia Industrial Program Leader Hongrie, Valeo VIE Production System Coordinator (liste précédente). Écartée : Valeo Freigericht (allemand de base, début sept. 2025 incohérent, expérience exigée). VINCI VIE Espagne, Forvia Bragança : non relues/déjà vues. LinkedIn/Indeed/WTTJ/Safran : non testés (bloqués aux passages précédents).
