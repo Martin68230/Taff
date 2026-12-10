@@ -447,3 +447,7 @@ Domaines à autoriser pour les lire : www.safran-group.com, www.jobteaser.com, m
 
 ## Passage auto 2026-12-10
 - JobTeaser (Chromium, liste VIE production system) : 2 offres dans data/runs/20261210-1200.json (Valeo Konan Japon lean en tête, début nov. 2026 ; Forvia Nagykáta Hongrie, 2 500 EUR/mois). Pistes lues : Forvia Industrial Program Leader Hongrie, Valeo VIE Production System Coordinator (liste précédente). Écartée : Valeo Freigericht (allemand de base, début sept. 2025 incohérent, expérience exigée). VINCI VIE Espagne, Forvia Bragança : non relues/déjà vues. LinkedIn/Indeed/WTTJ/Safran : non testés (bloqués aux passages précédents).
+
+## Passage auto 2026-12-10 (soir)
+- Pistes relues : JobTeaser Valeo VIE Industrial Engineer, Valeo VIE Industrial Digitalization, Forvia lean manufacturing VIE (404) ; Tetra Pak Future Talent Process Engineer 100403 (« not available ») ; Frencken Graduate Manufacturing Engineer builtinsingapore (retirée le 30/06/2026). Toutes closes.
+- JobTeaser (VIE quality/maintenance/méthodes) + LinkedIn public Singapour : 5 offres dans data/runs/20261210-1924.json (Dassault Nagpur VIE production en tête, Forvia Bragança PCL, Vantive/Edwards/Biotronik Singapour). Écartées : Valeo Freigericht (déjà écartée), VINCI Durango (espagnol courant), VINCI qualité base-vie (chantier pipeline), GlobalFoundries (niveau Diploma), ST Singapour EWS (test semi-conducteur), VSMC (2 ans semi-conducteur). LinkedIn : 429 après 2 pages d'offre, arrêt sans contournement.
