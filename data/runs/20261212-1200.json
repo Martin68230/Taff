@@ -1,0 +1,53 @@
+[
+  {
+    "id": "civiweb-249456",
+    "title": "Ingénieur production / amélioration (VIE)",
+    "company": "Mission Conseil Assistance Ingénierie (MCA Belgium)",
+    "country": "Belgique",
+    "city": "Bruxelles",
+    "url": "https://mon-vie-via.businessfrance.fr/offres/249456",
+    "source": "civiweb",
+    "type": "VIE",
+    "salaryMin": 35742,
+    "salaryMax": 35742,
+    "currency": "EUR",
+    "benefits": "",
+    "remote": false,
+    "lang": "français",
+    "postedAt": "2026-12-12",
+    "score": 45,
+    "scoreWhy": "Indemnité 2 978,53 EUR/mois (≈ 35 742 EUR/an), 12 mois du 01/02/2027 au 01/02/2028 : début AVANT juin 2027, à signaler. Société de conseil, mission chez un client industriel : pilotage de projets d'amélioration continue (performance, qualité, sécurité), audits, suivi des KPI de production. Profil : formation industrielle ou master, « au moins une première expérience » d'ingénieur production sur site (l'alternance Hager peut compter, à vérifier), MS Office et SAP. Anglais non mentionné. Hors zones prioritaires (Europe francophone). Expiration 11/01/2027.",
+    "missing": [
+      "démarrage février 2027 (avant fin d'études)",
+      "première expérience d'ingénieur production exigée",
+      "SAP à confirmer",
+      "poste en société de conseil"
+    ]
+  },
+  {
+    "id": "linkedin-4497710913",
+    "title": "NPI Engineer I (Process Engineering)",
+    "company": "Ambu",
+    "country": "Malaisie",
+    "city": "Penang",
+    "url": "https://my.linkedin.com/jobs/view/npi-engineer-i-process-engineering-at-ambu-4497710913",
+    "source": "linkedin",
+    "type": "CDI",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "currency": "MYR",
+    "benefits": "Avantages professionnels, sociaux et financiers mentionnés sans détail",
+    "remote": false,
+    "lang": "anglais",
+    "postedAt": "2026-12-05",
+    "score": 50,
+    "scoreWhy": "Salaire non indiqué. Poste local (contrat type non précisé, probablement CDI), date de début non précisée : offre publiée début décembre 2026, donc recrutement sans doute immédiat (avant juin 2027, à signaler). Hub mondial Ambu (dispositifs médicaux) : industrialisation NPI, DFM/DFA, gabarits et montages, poka-yoke, validation IQ/OQ/PQ, AMDEC process, amélioration continue ; procédés d'assemblage dont soudage par ultrasons. Profil : licence ou master mécanique/mécatronique, expérience NPI ou ingénierie process demandée sans nombre d'années (niveau « Engineer I »), anglais (TOEIC 905 OK). Permis de travail en Malaisie non évoqué. Zone prioritaire Asie du Sud-Est.",
+    "missing": [
+      "date de début non précisée (probablement avant juin 2027)",
+      "expérience NPI / process demandée",
+      "dispositifs médicaux (IQ/OQ/PQ)",
+      "DOE, FMEA, capabilité : à vérifier avant de les citer",
+      "permis de travail Malaisie"
+    ]
+  }
+]
