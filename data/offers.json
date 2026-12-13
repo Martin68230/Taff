@@ -4053,5 +4053,82 @@
    "permis de travail Malaisie"
   ],
   "status": "new"
+ },
+ {
+  "id": "linkedin-4482563328",
+  "title": "Ingénieur en ingénierie de fabrication",
+  "company": "Alstom",
+  "country": "Canada",
+  "city": "La Pocatière (Québec)",
+  "url": "https://ca.linkedin.com/jobs/view/ing%C3%A9nieur-en-ing%C3%A9nierie-de-fabrication-at-alstom-4482563328",
+  "source": "linkedin",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "CAD",
+  "benefits": "",
+  "remote": false,
+  "lang": "français",
+  "postedAt": "2026-11-21",
+  "score": 58,
+  "scoreWhy": "Salaire non indiqué. Poste local (Req ID 533190), date de début non précisée : embauche probablement immédiate, donc avant juin 2027, à signaler. Méthodes de fabrication pour l'assemblage de voitures de train : documentation technique d'assemblage, premières unités, plans d'amélioration de productivité, coûts des méthodes. Profil : BAC (diplôme) en génie mécanique, français maîtrisé et bonne connaissance de l'anglais ; « connaissance de base en soudage, un atout » (point fort grâce à l'alternance Hager) ; CATIA un atout. Aucune durée d'expérience exigée. Permis de travail canadien non mentionné, à vérifier (PVT possible). Publiée il y a environ 3 semaines, 37 candidats.",
+  "missing": [
+   "diplôme obtenu (fin juin 2027)",
+   "permis de travail au Canada",
+   "CATIA (atout)",
+   "date de début compatible à confirmer"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "michelin-R-2024009632",
+  "title": "Process Engineer (qualité)",
+  "company": "Michelin",
+  "country": "Thaïlande",
+  "city": "Nongkae (site STI)",
+  "url": "https://recrutement.michelin.fr/job-offer-result-list/process-engineer9",
+  "source": "michelin",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "THB",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais",
+  "postedAt": "2026-01-20",
+  "score": 50,
+  "scoreWhy": "Salaire non indiqué. CDI local, date de début non précisée (embauche au fil de l'eau, donc avant juin 2027 à signaler). Annonce publiée le 20/01/2026, toujours en ligne mais ancienne. Qualité process : indicateurs qualité, non-conformités et actions correctives, amélioration continue avec production et méthodes. Profil : bac+3/5 ingénieur (mécanique, production…), 0 à 5 ans d'expérience, jeunes diplômés bienvenus, bon anglais (pas de thaï exigé). Permis de travail thaïlandais non mentionné.",
+  "missing": [
+   "diplôme obtenu (fin juin 2027)",
+   "permis de travail en Thaïlande",
+   "date de début compatible à confirmer"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "linkedin-4487229346",
+  "title": "Process/Manufacturing Engineering Engineer",
+  "company": "Valeo",
+  "country": "Mexique",
+  "city": "San Luis Potosí",
+  "url": "https://mx.linkedin.com/jobs/view/process-manufacturing-engineering-engineer-at-valeo-4487229346",
+  "source": "linkedin",
+  "type": "CDI",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "MXN",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais",
+  "postedAt": "2026-11-28",
+  "score": 42,
+  "scoreWhy": "Salaire non indiqué. Poste local, niveau « sin experiencia » (débutant), date de début non précisée (probablement immédiate, avant juin 2027, à signaler). Industrialisation d'un nouveau produit (IPROM), réception d'équipements, essais, capabilités, plan de validation process, participation PFMEA/plan de surveillance, QRQC, réduction de temps de cycle, ateliers lean, 5S. Annonce en anglais, langue exigée non indiquée (espagnol probablement utile sur site). Plusieurs outils cités (PFMEA, QRQC) sont dans la liste « à vérifier » du profil. Permis de travail mexicain non mentionné. 107 candidats. Un VIE Process Engineer Valeo au même site est déjà connu.",
+  "missing": [
+   "diplôme obtenu (fin juin 2027)",
+   "permis de travail au Mexique",
+   "espagnol (probable)",
+   "PFMEA / QRQC (à vérifier)"
+  ],
+  "status": "new"
  }
 ]
