@@ -4411,5 +4411,83 @@
    "permis de travail Singapour"
   ],
   "status": "new"
+ },
+ {
+  "id": "alstom-535763",
+  "title": "VIE Field Engineer (déploiement maintenance numérique HealthHub)",
+  "company": "Alstom",
+  "country": "États-Unis",
+  "city": "Denver (CO), aéroport international",
+  "url": "https://jobsearch.alstom.com/job/Denver-VIE-Field-Engineer-CO-80002/1466025233/",
+  "source": "alstom",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "USD",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-14",
+  "score": 56,
+  "scoreWhy": "Salaire/indemnité non indiqués sur la page, durée et date de début non indiquées (à vérifier ; si démarrage avant juin 2027, alternance rompable sous préavis). Services Alstom Amérique du Nord : déploiement de capteurs, télésurveillance et outils de maintenance prédictive sur matériel roulant, mise en service et validation, amélioration continue. Master ingénieur mécanique, électronique ou génie industriel préféré (bon accord), anglais courant (TOEIC 905 suffisant a priori), 1-2 ans d'expérience « préférés » (non bloquant, l'alternance Hager peut compter), travail posté possible y compris de nuit. Orientation numérique/IoT plus que process de fabrication.",
+  "missing": [
+   "date de début et durée du VIE",
+   "indemnité VIE",
+   "expérience IoT / télésurveillance",
+   "1-2 ans d'expérience préférés"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "alstom-535760",
+  "title": "VIE Field Engineer (solutions numériques de maintenance, données)",
+  "company": "Alstom",
+  "country": "États-Unis",
+  "city": "Denver (CO), aéroport international",
+  "url": "https://jobsearch.alstom.com/job/Denver-VIE-Field-Engineer-CO-80002/1466018933/",
+  "source": "alstom",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "USD",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-14",
+  "score": 44,
+  "scoreWhy": "Salaire/indemnité, durée et date de début non indiqués sur la page. Variante plus « données » du poste 535763 : tableaux de bord et KPI, analyse de données de maintenance, configuration d'alertes, tests de fonctionnalités logicielles. Master ingénieur, logiciel, électronique ou data science ; Python apprécié (confirmé dans le profil), 1-2 ans d'expérience préférés, anglais courant, travail posté possible. Moins aligné process/méthodes que le 535763.",
+  "missing": [
+   "date de début et durée du VIE",
+   "indemnité VIE",
+   "expérience data / réseaux / embarqué",
+   "1-2 ans d'expérience préférés"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "alstom-513500",
+  "title": "VIE - PMO and Junior Traction Project Manager (f/m/d)",
+  "company": "Alstom",
+  "country": "Suisse",
+  "city": "Zurich",
+  "url": "https://jobsearch.alstom.com/job/Zurich-VIE-PMO-and-Junior-Traction-Project-Manager-%28fmd%29/1408495233/",
+  "source": "alstom",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "CHF",
+  "benefits": "",
+  "remote": false,
+  "lang": "anglais (équipes Suisse, Maroc, Inde, France, Allemagne) ; allemand non mentionné",
+  "postedAt": "2026-12-15",
+  "score": 55,
+  "scoreWhy": "Indemnité VIE non indiquée sur la page (salaire 0). Durée et date de début non indiquées : à vérifier (publiée le 15/12/2026, démarrage peut-être avant juin 2027, à signaler). PMO/chef de projet junior traction ferroviaire (transformateurs, convertisseurs, pantographes, batteries) : suivi de planning, coûts, risques, tableaux de bord multi-sites, standardisation du reporting. Exige diplôme d'ingénieur (bac+3 ou bac+5), très bonne maîtrise de Power BI, Power Automate et SharePoint, coordination d'équipes multi-sites. Pas d'expérience minimale exigée (« passion and attitude over experience »). Côté projets industriels plutôt que process/production.",
+  "missing": [
+   "durée et date de début du VIE",
+   "indemnité mensuelle",
+   "Power BI / Power Automate / SharePoint (non confirmés)",
+   "diplôme obtenu (fin juin 2027)"
+  ],
+  "status": "new"
  }
 ]
