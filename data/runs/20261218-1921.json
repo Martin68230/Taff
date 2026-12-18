@@ -1,0 +1,74 @@
+[
+ {
+  "id": "civiweb-249627-alstom-vie-field-engineer-denver",
+  "title": "V.I.E. Field Engineer (H/F)",
+  "company": "Alstom Transport SA",
+  "country": "États-Unis",
+  "city": "Denver (CO), aéroport international",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249627",
+  "source": "civiweb",
+  "type": "VIE (12 mois)",
+  "salaryMin": 41161,
+  "salaryMax": 41161,
+  "currency": "EUR",
+  "benefits": "indemnité VIE 3 430,07 EUR/mois, couverture sociale VIE",
+  "remote": false,
+  "lang": "anglais courant",
+  "postedAt": "2026-12-18",
+  "score": 80,
+  "scoreWhy": "Indemnité 3 430,07 EUR/mois. VIE 12 mois du 1er juin 2027 au 1er juin 2028 : début compatible avec la fin d'études. Services Engineering Amérique du Nord : déploiement des solutions de maintenance digitale (HealthHub) sur matériel roulant et équipements fixes, capteurs/IoT, mise en service et validation, dépannage, amélioration continue. Master ingénieur, mécanique ou génie industriel cité en premier. « 1-2 ans d'expérience technique préférés » (souhait, l'annonce dit privilégier la motivation à l'expérience) : l'alternance chez Hager compte comme milieu industriel. Anglais courant : OK (TOEIC 905). Horaires décalés/de nuit possibles. Amérique du Nord, zone prioritaire. Expire le 17/01/2027.",
+  "missing": [
+   "IoT / capteurs / télésurveillance non vus dans le profil",
+   "maintenance conditionnelle et analyse prédictive non vues dans le profil",
+   "1-2 ans d'expérience préférés (alternance seulement)"
+  ]
+ },
+ {
+  "id": "civiweb-249106-stmicroelectronics-vie-support-tests-singapour",
+  "title": "VIE - Singapour - Ingénieur support aux tests opérationnels (H/F)",
+  "company": "STMicroelectronics (Grenoble 2) SAS",
+  "country": "Singapour",
+  "city": "Ang Mo Kio",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249106",
+  "source": "civiweb",
+  "type": "VIE (24 mois)",
+  "salaryMin": 48767,
+  "salaryMax": 48767,
+  "currency": "EUR",
+  "benefits": "indemnité VIE 4 063,89 EUR/mois, couverture sociale VIE",
+  "remote": false,
+  "lang": "anglais professionnel",
+  "postedAt": "2026-12-03",
+  "score": 45,
+  "scoreWhy": "Indemnité 4 063,89 EUR/mois. VIE 24 mois du 1er avril 2027 au 1er avril 2029 : début AVANT juin 2027, à signaler (alternance rompable sous préavis). Industrialisation de nouveaux produits (NPI) et transfert en production, support produit/test, amélioration du rendement, analyse de données. Diplôme demandé en génie électrique, électronique, physique ou semi-conducteurs (mécanique non citée) ; C++ et Java demandés. Pas d'expérience exigée. Anglais professionnel : OK. Asie du Sud-Est, zone prioritaire. Expire le 02/01/2027.",
+  "missing": [
+   "démarrage 01/04/2027 (avant fin d'études)",
+   "formation électronique/semi-conducteurs demandée",
+   "C++ et Java non vus dans le profil (Python seulement)"
+  ]
+ },
+ {
+  "id": "civiweb-249867-consoneo-vie-ingenieur-caes-madrid",
+  "title": "Ingénieur CAEs (H/F)",
+  "company": "Consoneo",
+  "country": "Espagne",
+  "city": "Madrid",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249867",
+  "source": "civiweb",
+  "type": "VIE (12 mois)",
+  "salaryMin": 32266,
+  "salaryMax": 32266,
+  "currency": "EUR",
+  "benefits": "indemnité VIE 2 688,86 EUR/mois, couverture sociale VIE",
+  "remote": false,
+  "lang": "français (annonce) ; espagnol non mentionné",
+  "postedAt": "2026-12-18",
+  "score": 30,
+  "scoreWhy": "Indemnité 2 688,86 EUR/mois. VIE 12 mois du 1er février 2027 au 1er février 2028 : début AVANT juin 2027, à signaler. Dossiers de certificats d'économies d'énergie espagnols (CAE) : identification et calcul des économies, contrôle de conformité technique, lien avec clients et installateurs, appui commercial. Ingénieur idéalement énergie ; « première expérience » demandée (procédés industriels ou audits énergétiques). Espagnol non mentionné mais travail sur un dispositif espagnol avec clients locaux. Poste plus administratif/réglementaire que production. Hors zones prioritaires.",
+  "missing": [
+   "démarrage 01/02/2027 (avant fin d'études)",
+   "expérience audit énergétique / CEE non vue dans le profil",
+   "espagnol probablement utile (non confirmé)"
+  ]
+ }
+]
