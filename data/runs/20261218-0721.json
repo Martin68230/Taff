@@ -1,0 +1,50 @@
+[
+ {
+  "id": "jobteaser-df342228-air-liquide-vie-cmms-data-analyst-petaling-jaya",
+  "title": "VIE - CMMS Data Analyst",
+  "company": "Air Liquide",
+  "country": "Malaisie",
+  "city": "Petaling Jaya (Selangor)",
+  "url": "https://www.jobteaser.com/en/job-offers/df342228-b53a-48d5-bee6-40298b0a833f-air-liquide-vie-cmms-data-analyst",
+  "source": "jobteaser",
+  "type": "VIE (jusqu'à 24 mois)",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "couverture sociale VIE, indemnité selon le pays (montant non indiqué)",
+  "remote": false,
+  "lang": "anglais professionnel",
+  "postedAt": "2026-12-18",
+  "score": 60,
+  "scoreWhy": "Indemnité non indiquée. VIE jusqu'à 24 mois, démarrage « dès que possible » : AVANT juin 2027, à signaler (alternance rompable sous préavis). Équipe maintenance/ingénierie Asie du Sud et de l'Est (ALBS Kuala Lumpur) : standardisation des données de maintenance (GMAO/CMMS), plans de maintenance préventive, pièces de rechange, préparation des arrêts (TAR), intégration GMAO-ERP. Profil : master, formation génie mécanique/procédés acceptée, pas d'années d'expérience exigées (exposition à l'analyse de données en études ou stage). Anglais professionnel : OK (TOEIC 905). Poste à forte composante données, au service de la maintenance. Asie du Sud-Est, zone prioritaire.",
+  "missing": [
+   "démarrage dès que possible (avant fin d'études)",
+   "GMAO/CMMS et analyse de données de maintenance non vues dans le profil",
+   "indemnité non indiquée"
+  ]
+ },
+ {
+  "id": "jobteaser-7cf118f0-vinci-concessions-vie-mep-engineer-santo-domingo",
+  "title": "VIE MEP Engineer F/H",
+  "company": "VINCI Concessions (VINCI Airports, AERODOM)",
+  "country": "République dominicaine",
+  "city": "Santo Domingo (aéroport Las Américas)",
+  "url": "https://www.jobteaser.com/en/job-offers/7cf118f0-c8f2-46a5-a009-f0ae0b228b0a-vinci-concessions-vie-mep-engineer-f-h",
+  "source": "jobteaser",
+  "type": "VIE (24 mois)",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "",
+  "remote": false,
+  "lang": "non précisée (espagnol non mentionné)",
+  "postedAt": "2026-11-28",
+  "score": 42,
+  "scoreWhy": "Indemnité non indiquée. VIE de 24 mois, début le 15 janvier 2027 : AVANT juin 2027, à signaler. Projet nouveau terminal (environ 40 M USD) : achats, livraison, installation, essais et mise en service d'équipements (centrale solaire, passerelles, e-gates, contrôles sûreté), supervision des lots MEP, planning, préparation opérationnelle (ORAT). Profil ingénieur généraliste ou électromécanique Bac+5, expérience non précisée. Langues non précisées sur la page. Orientation projet bâtiment/aéroport plus que production industrielle.",
+  "missing": [
+   "démarrage 15/01/2027 (avant fin d'études)",
+   "expérience MEP/génie électrique bâtiment non vue dans le profil",
+   "langue de travail non précisée (espagnol probable sur place, non confirmé)"
+  ]
+ }
+]
