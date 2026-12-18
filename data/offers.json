@@ -4842,5 +4842,103 @@
    "espagnol probablement utile (non parlé)"
   ],
   "status": "new"
+ },
+ {
+  "id": "civiweb-249797-fleury-michon-rigaud-performance-industrielle",
+  "title": "Ingénieur performance industrielle (H/F)",
+  "company": "Fleury Michon",
+  "country": "Canada",
+  "city": "Rigaud (Québec)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/249797",
+  "source": "civiweb",
+  "type": "VIE (24 mois)",
+  "salaryMin": 31791,
+  "salaryMax": 31791,
+  "currency": "EUR",
+  "benefits": "indemnité VIE 2 649,28 EUR/mois (barème non contractuel)",
+  "remote": false,
+  "lang": "français et anglais professionnel",
+  "postedAt": "2026-12-17",
+  "score": 90,
+  "scoreWhy": "Indemnité 2 649,28 EUR/mois (31 791 EUR/an). VIE de 24 mois du 1er juin 2027 au 1er juin 2029 : démarrage pile à la fin d'études. Site agroalimentaire au Québec, rattaché au superviseur procédés et méthodes : industrialisation de nouveaux produits, essais industriels, analyse des lignes, réduction des pertes et arrêts, lean et amélioration continue, projets d'investissement, automatisation et digitalisation. Profil : ingénieur Bac+5 (génie industriel, procédés, production), première expérience en stage ou alternance (alternance Hager et mission Inde). Français natif + anglais professionnel : OK. Expiration de l'offre le 16/01/2027. Amérique du Nord, zone prioritaire.",
+  "missing": [
+   "environnement agroalimentaire (HACCP, FSSC 22000) non vu",
+   "Excel intermédiaire demandé (non mentionné dans le profil)"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "civiweb-247526-fleury-michon-rigaud-chef-projet-industriel",
+  "title": "Chef de projet industriel & excellence opérationnelle (H/F)",
+  "company": "Fleury Michon",
+  "country": "Canada",
+  "city": "Rigaud (Québec)",
+  "url": "https://mon-vie-via.businessfrance.fr/offres/247526",
+  "source": "civiweb",
+  "type": "VIE (24 mois)",
+  "salaryMin": 31791,
+  "salaryMax": 31791,
+  "currency": "EUR",
+  "benefits": "indemnité VIE 2 649,28 EUR/mois (barème non contractuel)",
+  "remote": false,
+  "lang": "français (offre rédigée en français), langue anglaise non précisée",
+  "postedAt": "2026-12-17",
+  "score": 80,
+  "scoreWhy": "Indemnité 2 649,28 EUR/mois (31 791 EUR/an). VIE de 24 mois du 1er avril 2027 au 1er avril 2029 : démarrage AVANT juin 2027 (fin d'études en juin), à négocier ou à préférer l'offre 249797 du même site qui commence en juin. Pilotage de projets d'investissement (CAPEX) jusqu'à la mise en service, installation de nouveaux équipements, industrialisation, lean et amélioration continue, automatisation. Profil : école d'ingénieur ou master 2 (mécanique accepté), première expérience en stage ou alternance en industrie. Aucune expérience longue exigée. Expiration le 16/01/2027.",
+  "missing": [
+   "démarrage avril 2027, avant la fin d'études",
+   "environnement agroalimentaire non vu"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "jobteaser-df342228-air-liquide-vie-cmms-data-analyst-petaling-jaya",
+  "title": "VIE - CMMS Data Analyst",
+  "company": "Air Liquide",
+  "country": "Malaisie",
+  "city": "Petaling Jaya (Selangor)",
+  "url": "https://www.jobteaser.com/en/job-offers/df342228-b53a-48d5-bee6-40298b0a833f-air-liquide-vie-cmms-data-analyst",
+  "source": "jobteaser",
+  "type": "VIE (jusqu'à 24 mois)",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "couverture sociale VIE, indemnité selon le pays (montant non indiqué)",
+  "remote": false,
+  "lang": "anglais professionnel",
+  "postedAt": "2026-12-18",
+  "score": 60,
+  "scoreWhy": "Indemnité non indiquée. VIE jusqu'à 24 mois, démarrage « dès que possible » : AVANT juin 2027, à signaler (alternance rompable sous préavis). Équipe maintenance/ingénierie Asie du Sud et de l'Est (ALBS Kuala Lumpur) : standardisation des données de maintenance (GMAO/CMMS), plans de maintenance préventive, pièces de rechange, préparation des arrêts (TAR), intégration GMAO-ERP. Profil : master, formation génie mécanique/procédés acceptée, pas d'années d'expérience exigées (exposition à l'analyse de données en études ou stage). Anglais professionnel : OK (TOEIC 905). Poste à forte composante données, au service de la maintenance. Asie du Sud-Est, zone prioritaire.",
+  "missing": [
+   "démarrage dès que possible (avant fin d'études)",
+   "GMAO/CMMS et analyse de données de maintenance non vues dans le profil",
+   "indemnité non indiquée"
+  ],
+  "status": "new"
+ },
+ {
+  "id": "jobteaser-7cf118f0-vinci-concessions-vie-mep-engineer-santo-domingo",
+  "title": "VIE MEP Engineer F/H",
+  "company": "VINCI Concessions (VINCI Airports, AERODOM)",
+  "country": "République dominicaine",
+  "city": "Santo Domingo (aéroport Las Américas)",
+  "url": "https://www.jobteaser.com/en/job-offers/7cf118f0-c8f2-46a5-a009-f0ae0b228b0a-vinci-concessions-vie-mep-engineer-f-h",
+  "source": "jobteaser",
+  "type": "VIE (24 mois)",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "",
+  "remote": false,
+  "lang": "non précisée (espagnol non mentionné)",
+  "postedAt": "2026-11-28",
+  "score": 42,
+  "scoreWhy": "Indemnité non indiquée. VIE de 24 mois, début le 15 janvier 2027 : AVANT juin 2027, à signaler. Projet nouveau terminal (environ 40 M USD) : achats, livraison, installation, essais et mise en service d'équipements (centrale solaire, passerelles, e-gates, contrôles sûreté), supervision des lots MEP, planning, préparation opérationnelle (ORAT). Profil ingénieur généraliste ou électromécanique Bac+5, expérience non précisée. Langues non précisées sur la page. Orientation projet bâtiment/aéroport plus que production industrielle.",
+  "missing": [
+   "démarrage 15/01/2027 (avant fin d'études)",
+   "expérience MEP/génie électrique bâtiment non vue dans le profil",
+   "langue de travail non précisée (espagnol probable sur place, non confirmé)"
+  ],
+  "status": "new"
  }
 ]
