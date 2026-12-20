@@ -1,0 +1,76 @@
+[
+ {
+  "id": "iagora-6709643-dassault-vie-ete-2027-ingenieur-production-inde",
+  "title": "VIE été 2027 - Ingénieur de production pour l'Inde F/H",
+  "company": "Dassault Aviation",
+  "country": "Inde",
+  "city": "Hyderabad (partenaires TASL/HFCL ; aussi Gurgaon, Bangalore)",
+  "url": "https://www.iagora.com/work/en/offer/VIE-india-engineering/6709643",
+  "source": "iagora",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "non indiqués sur cette page (indemnité VIE selon barème Business France)",
+  "remote": false,
+  "lang": "français, anglais (B2 minimum)",
+  "postedAt": "",
+  "score": 60,
+  "scoreWhy": "Republication de l'offre Dassault « VIE 2027 Inde » déjà listée (cidj, JobTeaser bdc6c29b), avec cette fois un départ explicite « à partir de l'été 2027 » : compatible avec la fin d'études en juin 2027. Salaire non indiqué sur cette page. Durée : 12 mois renouvelable une fois (24 mois). Deux missions : suivi de production Rafale chez le partenaire indien (SPQDC, charge/capacité, standards de travail, KPI, QRQC, 5M, plans d'actions) ou préparation d'un transfert de production (data packs, industrialisation, outillages, Integrated Master Schedule, Conwip, takt time). Anglais B2 minimum : OK (TOEIC 905). Expérience : stage ou apprentissage en gestion de production et/ou supply chain (alternance Hager à présenter). Points bloquants possibles : école d'ingénieur « spécialité aéronautique » demandée ; diplôme ou attestation définitive exigés pour le visa indien avant le départ.",
+  "missing": [
+   "spécialité aéronautique demandée (profil mécanique / smart manufacturing)",
+   "diplôme ou attestation définitive avant le départ (fin d'études juin 2027 : délai de visa à vérifier)",
+   "QRQC (à vérifier, non affirmé)",
+   "doublon possible de l'offre déjà listée (même poste republié)"
+  ]
+ },
+ {
+  "id": "iagora-6594429-forvia-injection-molding-vie-fraser",
+  "title": "Injection Molding VIE",
+  "company": "Forvia (Faurecia Interiors)",
+  "country": "États-Unis",
+  "city": "Fraser, MI (près de Detroit)",
+  "url": "https://www.iagora.com/work/en/offer/VIE-united-states-engineering/6594429",
+  "source": "iagora",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "USD",
+  "benefits": "non indiqués (indemnité VIE selon barème Business France)",
+  "remote": false,
+  "lang": "anglais",
+  "postedAt": "",
+  "score": 46,
+  "scoreWhy": "Salaire mensuel non indiqué. Durée et date de début non indiquées (VIE Forvia en général 12 mois, début souvent dès que possible : démarrage avant juin 2027 possible, à vérifier). Mission d'amélioration en injection plastique dans une usine : résolution de problèmes machine/matière/produit, SMED et changements de série, rebut, QRCI, 5S, TPM, lancements de nouveaux produits, modifications d'équipement. Profil : étudiant ou diplômé en plasturgie, polymères, métrologie, qualité ou génie mécanique (école de plasturgie type ISPA idéalement), notions de presses à injecter, GPA 3,5 ou équivalent, bon anglais : OK. Amérique du Nord, zone prioritaire. Plasturgie vue en cours (S5-S6), sans pratique de l'injection.",
+  "missing": [
+   "pratique des presses à injecter (plasturgie vue en cours seulement)",
+   "SMED, TPM, QRCI (à vérifier, non affirmés)",
+   "date de début et durée non indiquées",
+   "équivalent GPA 3,5 à justifier"
+  ]
+ },
+ {
+  "id": "jobteaser-45cb2b88-forvia-supply-chain-data-analyst-vie-plzen",
+  "title": "Supply Chain Data Analyst VIE",
+  "company": "Forvia (Seating Europe)",
+  "country": "Tchéquie",
+  "city": "Plzeň",
+  "url": "https://www.jobteaser.com/en/job-offers/45cb2b88-d6c3-4e98-b82b-5a89b77755d6-forvia-supply-chain-data-analyst-vie",
+  "source": "jobteaser",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "non indiqués (« voir le barème Business France »)",
+  "remote": false,
+  "lang": "anglais",
+  "postedAt": "2026-11-23",
+  "score": 34,
+  "scoreWhy": "Salaire mensuel non indiqué (barème VIE). Durée : 12 mois. Début : « dès que possible », donc AVANT juin 2027 (à signaler). Supply chain industrielle en division Sièges : déploiement des standards supply chain, KPI, ateliers en usine, PDCA, optimisation des stocks et des coûts. Diplôme d'ingénieur ou master en supply chain demandé (profil mécanique : décalage). Anglais obligatoire : OK. Expérience non exigée. Hors zones prioritaires (Europe).",
+  "missing": [
+   "spécialisation supply chain demandée",
+   "démarrage immédiat (avant juin 2027)",
+   "pratique des KPI supply chain et de l'analyse de données de stocks"
+  ]
+ }
+]
