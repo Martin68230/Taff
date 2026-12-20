@@ -1,0 +1,78 @@
+[
+ {
+  "id": "jobteaser-7f59d3b6-opmobility-rd-wce-engineer-vie-krakow",
+  "title": "R&D WCE Engineer - VIE",
+  "company": "OPmobility",
+  "country": "Pologne",
+  "city": "Cracovie",
+  "url": "https://www.jobteaser.com/en/job-offers/7f59d3b6-d9f8-4675-8b93-ead5fdaac941-opmobility-r-d-wce-engineer-vie",
+  "source": "jobteaser",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "EUR",
+  "benefits": "non indiqués (indemnité VIE selon barème Business France)",
+  "remote": false,
+  "lang": "anglais (une autre langue est un plus)",
+  "postedAt": "2026-12-19",
+  "score": 50,
+  "scoreWhy": "Salaire mensuel non indiqué. Durée 12 à 24 mois, début « asap » : démarrage avant juin 2027 (à signaler). Mission d'excellence opérationnelle dans l'organisation R&D : déploiement de la méthode World Class Engineering (piliers WCE), Cost Deployment, suivi des économies et des KPI, communication, lien avec qualité/PMO. Profil : diplôme d'ingénieur (génie industriel, gestion de projet ou proche), intérêt pour les systèmes de production et la performance, analyse de données/KPI, Office, anglais courant : OK (TOEIC 905). Aucune expérience chiffrée exigée. Lien avec le lean (cours). Hors zones prioritaires (Europe). Aussi publiée sur iagora (6405844).",
+  "missing": [
+   "démarrage asap (avant juin 2027)",
+   "WCE / Cost Deployment (non pratiqués)",
+   "SharePoint (atout)"
+  ]
+ },
+ {
+  "id": "iagora-6641125-alstom-vie-industrial-quality-engineer-oslo",
+  "title": "VIE - Industrial Quality Engineer NO5",
+  "company": "Alstom",
+  "country": "Norvège",
+  "city": "Oslo (dépôt du projet NO5)",
+  "url": "https://www.iagora.com/work/en/offer/VIE-norway-engineering/6641125",
+  "source": "iagora",
+  "type": "VIE",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "NOK",
+  "benefits": "non indiqués (indemnité VIE selon barème Business France)",
+  "remote": false,
+  "lang": "anglais courant, suédois apprécié",
+  "postedAt": "2026-11-30",
+  "score": 42,
+  "scoreWhy": "Salaire mensuel non indiqué. Durée et date de début non indiquées (début avant juin 2027 possible, à vérifier). Qualité industrielle sur un dépôt ferroviaire : inspection et livraison de trains neufs, non-conformités, contrôle après retouche notamment sur procédés spéciaux (soudage : lien avec l'alternance Hager), inspections client, plan d'amélioration continue. Profil : master d'ingénieur (électromécanique, électrique, électronique ou équivalent), outils qualité et résolution de problèmes, normes ISO 9001/ISO 22163, anglais courant : OK ; suédois en atout. « Passion and attitude over experience ». Hors zones prioritaires (Europe du Nord).",
+  "missing": [
+   "outils de résolution de problèmes (8D, Ishikawa : à vérifier, non affirmés)",
+   "ISO 9001 / ISO 22163 (non pratiquées)",
+   "audit qualité (atout)",
+   "date de début et durée non indiquées",
+   "suédois (atout)"
+  ]
+ },
+ {
+  "id": "linkedin-4504129063-continental-trainee-manufatura-2027-camacari",
+  "title": "Programa Trainee de Manufatura 2027",
+  "company": "Continental (Tires)",
+  "country": "Brésil",
+  "city": "Camaçari (Bahia), rotations Hanovre (Allemagne) et Jundiaí",
+  "url": "https://br.linkedin.com/jobs/view/programa-trainee-de-manufatura-2027-at-continental-4504129063",
+  "source": "linkedin",
+  "type": "CDI (programme trainee local)",
+  "salaryMin": 0,
+  "salaryMax": 0,
+  "currency": "BRL",
+  "benefits": "intéressement, mutuelle santé et dentaire, tickets alimentation, assurance vie, retraite complémentaire, transport, cantine, Wellhub",
+  "remote": false,
+  "lang": "anglais avancé ; portugais de fait (offre et programme en portugais)",
+  "postedAt": "2026-12-18",
+  "score": 36,
+  "scoreWhy": "Salaire mensuel non indiqué. Programme trainee de 2 ans dans toutes les zones de production et d'administration, à Camaçari, Hanovre et Jundiaí, puis poste d'ingénieur en manufacture. Date de début non indiquée. Exige : diplôme d'ingénieur (production, industriel, mécanique, procédés ou manufacture) obtenu, expérience en environnement de manufacture (alternance Hager à présenter), connaissance du lean (cours), expériences multiculturelles (mission en Inde), anglais avancé : OK. Freins : contrat local brésilien (permis de travail à obtenir, parrainage non mentionné), portugais implicite, diplôme seulement en juin 2027. Amérique du Sud, zone prioritaire.",
+  "missing": [
+   "portugais (implicite)",
+   "permis de travail brésilien (parrainage non mentionné)",
+   "diplôme obtenu (juin 2027)",
+   "date de début non indiquée",
+   "Power BI (souhaité)"
+  ]
+ }
+]
